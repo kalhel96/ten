@@ -1,0 +1,69 @@
+name: Check tenders
+
+on:
+  schedule:
+    - cron: "23 */2 * * *"   # every 2 hours, at 23 minutes past
+  workflow_dispatch:          # adds a "Run workflow" button
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  issues: write
+
+concurrency:
+  group: tenders
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Read eGP
+        id: read
+        continue-on-error: true
+        run: python scraper/scrape.py
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+
+      - name: Save the list
+        if: steps.read.outcome == 'success'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/data/tenders.json
+          git diff --cached --quiet || git commit -m "Update tenders"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
+
+      - name: Open an issue for new tenders
+        if: hashFiles('new_tenders.md') != ''
+        continue-on-error: true
+        run: gh issue create --title "New tenders $(date -u +'%d %b %H:%M') UTC" --body-file new_tenders.md --assignee "$GITHUB_REPOSITORY_OWNER"
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      - name: Report a failed check
+        if: steps.read.outcome != 'success'
+        run: |
+          echo "::error::eGP could not be read. The site still shows the last good list."
+          exit 1

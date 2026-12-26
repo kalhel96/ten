@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Uniform and textile tenders</title>
+<meta name="description" content="Open uniform, clothing and textile tenders from Ethiopia's eGP, checked every 2 hours.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8'%3E%3Cpath fill='%2351163f' d='M0 0h8v8H0z'/%3E%3Cpath fill='%23ffc233' d='M4 1l3 3-3 3-3-3z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@600;800&family=Noto+Sans+Ethiopic:wght@400;600;800&family=Noto+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1d0a17);--ink:light-dark(#2a0d21,#f8eaf2);--soft:light-dark(#6d5064,#cba9bd);--line:light-dark(#e3d3dc,#4a2a3e);--tint:light-dark(#faf3f7,#2a1122);--plum:#51163f;--gold:#ffc233;--red:light-dark(#c01640,#ff7d97);--teal:light-dark(#00707c,#5fd0d8)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Noto Sans","Noto Sans Ethiopic",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Gabarito,"Noto Sans Ethiopic",sans-serif;line-height:1.1;margin:0}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+button,input,select{font:inherit;color:inherit}
+button,select,.btn{min-height:44px;border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:8px 14px;cursor:pointer;text-decoration:none;color:inherit;display:inline-flex;align-items:center;gap:6px}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+header{background:var(--plum);color:#fff}
+header :focus-visible{outline-color:var(--gold)}
+.top{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:end;justify-content:space-between;padding-top:26px}
+h1{font-size:clamp(32px,5vw,50px);font-weight:800;max-width:18ch;text-wrap:balance}
+.stat{margin:8px 0 0;color:#f1d6e5}
+.top button{background:transparent;border-color:#a8779a}
+#loom{display:block;width:100%;height:270px;margin-top:14px}
+#loom text{font:13px "Noto Sans","Noto Sans Ethiopic",sans-serif;fill:#f1d6e5}
+#loom a{cursor:pointer}#loom a:hover .th,#loom a:focus .th{stroke-width:15}
+#tip{min-height:52px;margin:0;padding:4px 0 14px;color:#fff}
+.weave{height:26px;background:var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='52' height='26'%3E%3Cpath fill='%23c01640' d='M0 0h52v4H0zM0 22h52v4H0z'/%3E%3Cpath fill='%2351163f' d='M13 5l8 8-8 8-8-8z'/%3E%3Cpath fill='%23fff' d='M13 9l4 4-4 4-4-4z'/%3E%3Cpath fill='%2300707c' d='M39 5l8 8-8 8-8-8z'/%3E%3Cpath fill='%23ffc233' d='M39 9l4 4-4 4-4-4z'/%3E%3C/svg%3E") repeat-x}
+.note{background:var(--gold);color:#2a0d21;padding:12px 0}
+.bar{display:flex;flex-wrap:wrap;gap:10px;padding-block:22px 10px}
+#q{flex:1 1 240px;min-height:44px;border:1px solid var(--soft);border-radius:6px;padding:8px 12px;background:var(--bg)}
+.seg{display:flex}.seg button{border-radius:0;margin-left:-1px}.seg button:first-child{border-radius:6px 0 0 6px}.seg button:last-child{border-radius:0 6px 6px 0}
+[aria-pressed=true]{background:var(--plum)!important;color:#fff;border-color:var(--plum)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding-bottom:18px}.chips button{border-radius:22px;padding:6px 14px;font-size:15px}
+.chips b{font-weight:600;opacity:.75}
+.row,.hd{display:grid;grid-template-columns:150px minmax(0,1.6fr) minmax(0,1fr) 200px 48px;gap:18px}
+.hd{color:var(--soft);font-size:14px;border-bottom:2px solid var(--ink);padding-bottom:8px}
+.item{border-bottom:1px solid var(--line)}
+.row{padding-block:16px;align-items:start}
+.open{all:unset;cursor:pointer;display:block;font:600 18px/1.35 "Noto Sans","Noto Sans Ethiopic",sans-serif;overflow-wrap:anywhere}
+.open:hover{text-decoration:underline;text-underline-offset:3px}.open:focus-visible{outline:3px solid var(--teal)}
+.sub{color:var(--soft);font-size:14px;overflow-wrap:anywhere}
+.due{font:800 21px/1.15 Gabarito,"Noto Sans Ethiopic",sans-serif}.urgent{color:var(--red)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}.tags span{font-size:13px;padding:2px 8px;border-radius:4px;background:var(--tint);border:1px solid var(--line)}
+.tags .hot{background:var(--gold);border-color:var(--gold);color:#2a0d21}
+.star{padding:0;width:44px;justify-content:center;font-size:20px}.star[aria-pressed=true]{color:var(--gold)}
+.more{background:var(--tint);padding:20px;margin-bottom:18px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 36px}
+.more h3{font-size:18px;margin-bottom:8px}.more dl{margin:0;display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:6px 12px}.more dt{color:var(--soft)}.more dd{margin:0;overflow-wrap:anywhere}
+.more a:not(.btn){color:var(--teal)}.terms{white-space:pre-line;margin:0;max-width:70ch;overflow-wrap:anywhere}.wide{grid-column:1/-1}.acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn.main{background:var(--plum);color:#fff;border-color:var(--plum)}
+ul{margin:0;padding-left:20px}
+.empty{padding:44px 0;max-width:56ch}.empty button{margin-top:12px}
+section.closed{padding-top:44px}section.closed h2{font-size:26px;margin-bottom:10px}.closed li{margin:8px 0;overflow-wrap:anywhere}
+footer{margin-top:56px;background:var(--plum);color:#f1d6e5}footer p{margin:0;padding:24px 0;max-width:80ch}footer a{color:var(--gold)}
+@media(max-width:820px){.hd{display:none}.row{grid-template-columns:minmax(0,1fr) 48px;gap:6px 12px}.row>*{grid-column:1}.row .star{grid-column:2;grid-row:1/3}.more{grid-template-columns:minmax(0,1fr);padding:16px}#loom{height:230px}}
+@media(prefers-reduced-motion:no-preference){#loom .th{transition:stroke-width .15s}}
+@media print{header,.bar,.chips,.star,.acts,footer{display:none}}
+</style>
+</head>
+<body>
+<header><div class="in">
+  <div class="top"><div><h1 id="h1"></h1><p class="stat" id="stat"></p></div><button id="lang" type="button"></button></div>
+  <svg id="loom" role="group"></svg>
+  <p id="tip" aria-live="polite"></p>
+</div><div class="weave"></div></header>
+<div id="note" class="note" hidden><div class="in"></div></div>
+<main class="in">
+  <div class="bar">
+    <input id="q" type="search">
+    <div class="seg" role="group" id="scope"></div>
+    <select id="sort"></select>
+    <button id="csv" type="button"></button>
+  </div>
+  <div class="chips" id="chips"></div>
+  <div class="hd" id="hd"></div>
+  <div id="list"></div>
+  <section class="closed" id="closed" hidden></section>
+</main>
+<footer><div class="in"><p id="foot"></p></div></footer>
+<script>
+{
+const T={
+en:{h1:'Uniform and textile tenders',other:'አማርኛ',checked:(a,n,o)=>`${n} open here, from ${o} on eGP. Checked ${a}.`,
+ q:'Search reference, title or buyer',south:'South and Hawassa',all:'All Ethiopia',saved:'Saved',
+ sort:{deadline:'Closing soonest',new:'Newest first',sec:'Lowest bid security'},csv:'Download CSV',
+ hd:['Submission deadline','Tender','Procuring entity','Costs',''],any:'Everything',
+ cat:{uniform:'Uniforms',protocol:'Suits and protocol',sport:'Sportswear and sports items',shoes:'Shoes and socks',home:'Curtains and bedding',sewing:'Sewing services',fabric:'Fabric and flags',vehicle:'Vehicle covers',other:'Other clothing category'},
+ left:(d,h)=>d?`${d} day${d>1?'s':''} left`:h?`${h} hour${h>1?'s':''} left`:'Under 1 hour',over:'Closed',today:'now',day:d=>`${d} days`,
+ new:'New',sample:'Sample needed',key:'Key-sharing step',moved:'Deadline changed',near:'Buying for the Hawassa area',quote:'Price quote',tender:'Full tender',
+ fee:'Document fee',sec:'Bid security',none:'None',unk:'Check on eGP',birr:'birr',
+ dates:'Dates and place',deadline:'Deadline',was:'Previously',clar:'Questions until',open:'Bids opened',pub:'Published',addr:'Office',phone:'Phone',email:'Email',title:'Title on eGP',ref:'Reference no.',
+ pay:'Costs and papers',forms:'Security accepted as',docs:'Papers asked for',terms:"Buyer's conditions",noterms:'Conditions were not read. Open the tender on eGP to see them.',
+ go:'Open on eGP',cal:'Add to calendar',share:'Share on Telegram',copy:'Copy reference',copied:'Copied',save:'Save',track:'My progress',st:['Not started','Interested','Preparing','Submitted','Won','Lost'],
+ tip:'Each thread is a tender. The longer it hangs, the more time you have. Choose one to open it.',loom:'Time left for each open tender',
+ e1:'No open tenders match.',e2:'Clear the search and filters, or switch to All Ethiopia.',es:'Nothing saved yet. Use the star beside a tender to keep it here.',clear:'Clear filters',
+ stale:'The last check was more than 5 hours ago, so this list may be out of date. Look at the Actions tab of your GitHub repository.',starter:'This is a small starter list read on 26 December 2026. The full list replaces it after the first automatic check.',
+ fail:'The tender list could not be loaded. If you opened this file directly from your computer, use the published web address instead.',
+ closed:'Recently closed',wd:'Left the list before its deadline',foot:'Unofficial. This site is not run by the government. It copies public notices from ',foot2:' and can miss or misread a tender. Confirm the deadline, fee and conditions there before you bid. Saved tenders and progress stay in this browser.'},
+am:{h1:'የደንብ ልብስና የጨርቃ ጨርቅ ጨረታዎች',other:'English',checked:(a,n,o)=>`እዚህ ${n} ክፍት ጨረታዎች፣ በeGP ላይ ካሉ ${o} ውስጥ። የታየው ${a}።`,
+ q:'በመለያ ቁጥር፣ ርዕስ ወይም ገዢ ይፈልጉ',south:'ደቡብ እና ሀዋሳ',all:'መላ ኢትዮጵያ',saved:'የተቀመጡ',
+ sort:{deadline:'ቶሎ የሚዘጉ',new:'አዲስ መጀመሪያ',sec:'ዝቅተኛ ማስከበሪያ'},csv:'CSV አውርድ',
+ hd:['የማስገቢያ ቀነ ገደብ','ጨረታ','ገዢ መስሪያ ቤት','ወጪ',''],any:'ሁሉም',
+ cat:{uniform:'ደንብ ልብስ',protocol:'ሱፍና ፕሮቶኮል',sport:'የስፖርት ልብስና ዕቃ',shoes:'ጫማና ካልሲ',home:'መጋረጃና አልጋ ልብስ',sewing:'የስፌት አገልግሎት',fabric:'ጨርቅና ሰንደቅ',vehicle:'የመኪና ልብስ',other:'ሌላ የልብስ ምድብ'},
+ left:(d,h)=>d?`${d} ቀን ቀረው`:h?`${h} ሰዓት ቀረው`:'ከ1 ሰዓት በታች',over:'ተዘግቷል',today:'አሁን',day:d=>`${d} ቀን`,
+ new:'አዲስ',sample:'ናሙና ያስፈልጋል',key:'ቁልፍ ማጋራት አለ',moved:'ቀነ ገደብ ተቀይሯል',near:'ለሀዋሳ አካባቢ የሚገዛ',quote:'የዋጋ ማቅረቢያ',tender:'ሙሉ ጨረታ',
+ fee:'የሰነድ ክፍያ',sec:'የጨረታ ማስከበሪያ',none:'የለም',unk:'በeGP ላይ ይመልከቱ',birr:'ብር',
+ dates:'ቀንና ቦታ',deadline:'ቀነ ገደብ',was:'ቀድሞ የነበረው',clar:'ጥያቄ እስከ',open:'የሚከፈትበት',pub:'የወጣበት',addr:'ቢሮ',phone:'ስልክ',email:'ኢሜይል',title:'በeGP ላይ ያለው ርዕስ',ref:'መለያ ቁጥር',
+ pay:'ወጪና ሰነዶች',forms:'ተቀባይነት ያለው ማስከበሪያ',docs:'የሚጠየቁ ሰነዶች',terms:'የገዢው ሁኔታዎች',noterms:'ሁኔታዎቹ አልተነበቡም። በeGP ላይ ጨረታውን ከፍተው ይመልከቱ።',
+ go:'በeGP ላይ ክፈት',cal:'ወደ ቀን መቁጠሪያ ጨምር',share:'በቴሌግራም አጋራ',copy:'መለያ ቁጥር ቅዳ',copied:'ተቀድቷል',save:'አስቀምጥ',track:'የእኔ ሂደት',st:['አልተጀመረም','ፍላጎት አለኝ','በዝግጅት ላይ','ገብቷል','አሸንፌያለሁ','አላሸነፍኩም'],
+ tip:'እያንዳንዱ ክር አንድ ጨረታ ነው። ክሩ በረዘመ ቁጥር ብዙ ጊዜ አለዎት። ለመክፈት አንዱን ይምረጡ።',loom:'ለእያንዳንዱ ጨረታ የቀረው ጊዜ',
+ e1:'የሚመሳሰል ክፍት ጨረታ የለም።',e2:'ፍለጋውንና ማጣሪያውን ያጽዱ ወይም መላ ኢትዮጵያን ይምረጡ።',es:'እስካሁን የተቀመጠ የለም። ለማስቀመጥ ከጨረታው አጠገብ ያለውን ኮከብ ይጫኑ።',clear:'ማጣሪያ አጽዳ',
+ stale:'ከታየ ከ5 ሰዓት በላይ ሆኖታል፤ ዝርዝሩ ያረጀ ሊሆን ይችላል። በGitHub ላይ Actions የሚለውን ይመልከቱ።',starter:'ይህ በታኅሣሥ 17 ቀን 2019 ዓ.ም. የተነበበ ትንሽ መነሻ ዝርዝር ነው። ከመጀመሪያው ራስ-ሰር ፍተሻ በኋላ ሙሉው ዝርዝር ይተካዋል።',
+ fail:'ዝርዝሩን መጫን አልተቻለም። ፋይሉን ከኮምፒውተርዎ በቀጥታ ከከፈቱት፣ የታተመውን ድረ-ገጽ አድራሻ ይጠቀሙ።',
+ closed:'በቅርቡ የተዘጉ',wd:'ከቀነ ገደቡ በፊት ከዝርዝሩ ወጥቷል',foot:'ይህ ይፋዊ የመንግሥት ድረ-ገጽ አይደለም። ይፋዊ ማስታወቂያዎችን የሚቀዳው ከ',foot2:' ነው፤ ጨረታ ሊያመልጠው ወይም ሊሳሳት ይችላል። ከመጫረትዎ በፊት ቀነ ገደቡን፣ ክፍያውንና ሁኔታዎቹን እዚያ ያረጋግጡ። ያስቀመጡትና ሂደትዎ በዚህ ብራውዘር ውስጥ ብቻ ይቆያሉ።'}};
+const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}},store=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch{}};
+let D=null,failed=false,lang=load('lang','en')==='am'?'am':'en',scope='south',cat='',opened='',saved=load('saved',{}),prog=load('prog',{});
+const L=()=>T[lang],TZ={timeZone:'Africa/Addis_Ababa'};
+const hm=d=>{const [h,m]=new Intl.DateTimeFormat('en-GB',{...TZ,hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(d).split(':').map(Number);
+  // Ethiopian clock: the day starts at 6 AM, so 8:30 AM is 2:30 in the morning.
+  return `${(h+6)%12||12}:${String(m).padStart(2,'0')} ${h<6?'ሌሊት':h<12?'ጠዋት':h<18?'ከሰዓት':'ማታ'}`};
+const greg=s=>new Intl.DateTimeFormat('en-GB',{...TZ,weekday:'short',day:'numeric',month:'short',year:'numeric',hour:'numeric',minute:'2-digit',hour12:true}).format(new Date(s));
+const date=s=>{if(!s)return'';const d=new Date(s);if(lang==='en')return greg(s);
+  return new Intl.DateTimeFormat('am-ET-u-ca-ethiopic-nu-latn',{...TZ,day:'numeric',month:'long'}).format(d)+'፣ '+hm(d)};
+const ms=t=>t.deadline?new Date(t.deadline)-Date.now():Infinity,live=t=>ms(t)>0;
+const left=t=>{const m=ms(t);return m===Infinity?'':m<=0?L().over:L().left(Math.floor(m/864e5),Math.floor(m/36e5))};
+const isNew=t=>t.firstSeen&&Date.now()-new Date(t.firstSeen)<48*36e5;
+const name=t=>t.desc||t.title;
+const money=v=>v==null?L().unk:v?`${v.toLocaleString('en')} ${L().birr}`:L().none;
+const safe=u=>/^https:\/\/production\.egp\.gov\.et\//.test(u)?u:'https://production.egp.gov.et/egp/bids/all';
+const inScope=t=>scope==='all'||(scope==='saved'?saved[t.id]:t.area!=='other');
+const base=()=>{const q=$('q').value.trim().toLowerCase();return D.tenders.filter(t=>(live(t)||scope==='saved')&&inScope(t)&&(!q||[t.ref,t.title,t.desc,t.entity,t.branch,t.town].join(' ').toLowerCase().includes(q)))};
+const shown=()=>{const s=$('sort').value,r=base().filter(t=>!cat||t.cat===cat),n=t=>t.security??Infinity;
+  return r.sort((a,b)=>s==='new'?(b.firstSeen||'').localeCompare(a.firstSeen||''):(s==='sec'&&n(a)!==n(b))?(n(a)<n(b)?-1:1):(a.deadline||'9').localeCompare(b.deadline||'9'))};
+const dl=r=>'<dl>'+r.filter(x=>x[1]).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${v}</dd>`).join('')+'</dl>';
+
+function details(t){const l=L();return `<div class="more" id="more">
+<div><h3>${l.dates}</h3>${dl([[l.deadline,esc(date(t.deadline))+(lang==='am'?`<br><span class="sub">${esc(greg(t.deadline))}</span>`:'')],[l.was,t.movedFrom&&esc(date(t.movedFrom))],[l.clar,esc(date(t.clarify))],[l.open,esc(date(t.opening))],[l.pub,esc(date(t.invited))],[l.addr,esc([t.branch,t.street,t.room,t.town].filter(Boolean).join(', '))],[l.phone,t.phone&&`<a href="tel:${esc(t.phone)}">${esc(t.phone)}</a>`],[l.email,t.email&&`<a href="mailto:${esc(t.email)}">${esc(t.email)}</a>`]])}</div>
+<div><h3>${l.pay}</h3>${dl([[l.fee,money(t.fee)],[l.sec,money(t.security)],[l.forms,esc((t.forms||[]).join(', '))],[l.docs,(t.docs||[]).length&&`<ul>${t.docs.map(d=>`<li>${esc(d)}</li>`).join('')}</ul>`],[l.title,esc(t.title)],[l.ref,esc(t.ref)]])}</div>
+<div class="wide"><h3>${l.terms}</h3><p class="terms">${esc(t.terms||l.noterms)}</p></div>
+<div class="wide acts"><a class="btn main" href="${esc(safe(t.url))}" target="_blank" rel="noopener">${l.go}</a><button data-a="cal">${l.cal}</button><a class="btn" target="_blank" rel="noopener" href="https://t.me/share/url?url=${encodeURIComponent(safe(t.url))}&text=${encodeURIComponent(`${name(t)}\n${t.entity}\n${t.ref}\n${date(t.deadline)}`)}">${l.share}</a><button data-a="copy">${l.copy}</button>
+<label>${l.track} <select id="prog">${l.st.map((s,i)=>`<option value="${i}"${(prog[t.id]||0)==i?' selected':''}>${s}</option>`).join('')}</select></label></div></div>`}
+
+function row(t){const l=L(),m=ms(t),o=t.id===opened,tags=[isNew(t)&&['hot',l.new],t.sample&&['hot',l.sample],t.movedFrom&&['hot',l.moved],t.key&&['',l.key],t.area==='near'&&['',l.near],['',l.cat[t.cat]||t.cat],prog[t.id]>0&&['',l.st[prog[t.id]]]].filter(Boolean);
+return `<article class="item" data-id="${esc(t.id)}"><div class="row"><div><div class="due${m<3*864e5?' urgent':''}">${left(t)}</div><div class="sub">${esc(date(t.deadline))}</div></div>
+<div><button class="open" aria-expanded="${o}">${esc(name(t))}</button><div class="sub">${esc(t.ref)}${t.desc&&t.title.toLowerCase()!==t.desc.toLowerCase()?`<br>${esc(t.title)}`:''}</div><div class="tags">${tags.map(([c,x])=>`<span class="${c}">${esc(x)}</span>`).join('')}</div></div>
+<div>${esc(t.entity)}<div class="sub">${esc(t.town)}</div></div>
+<div class="sub">${l.fee}: ${money(t.fee)}<br>${l.sec}: ${money(t.security)}</div>
+<button class="star" aria-pressed="${!!saved[t.id]}" aria-label="${esc(l.save+' '+t.ref)}">${saved[t.id]?'★':'☆'}</button></div>${o?details(t):''}</article>`}
+
+function loom(){const s=$('loom'),l=L();s.setAttribute('aria-label',l.loom);if(!D)return;
+const W=s.clientWidth||800,H=s.clientHeight||270,r=shown().filter(t=>live(t)&&t.deadline).sort((a,b)=>a.deadline.localeCompare(b.deadline)),pad=62,top=16,max=Math.min(21,Math.max(7,...r.map(t=>Math.ceil(ms(t)/864e5)))),y=d=>top+Math.min(d,max)/max*(H-top-26),step=(W-pad-20)/Math.max(r.length,1),gap=Math.min(step,180),w=Math.max(2,Math.min(12,gap*.3)),every=max>14?7:max>7?4:2;
+let h='';for(let d=0;d<=max;d+=every)h+=`<line x1="${pad}" x2="${W}" y1="${y(d)}" y2="${y(d)}" stroke="#8b4a75" stroke-dasharray="${d?'2 6':'0'}"/><text x="0" y="${y(d)+5}">${d?l.day(d):l.today}</text>`;
+r.forEach((t,i)=>{const x=pad+gap*(i+.5),e=y(ms(t)/864e5),c=ms(t)<3*864e5?'#ff6f8c':t.area==='other'?'#7fdbe0':'#ffc233',f=Math.min(12,gap*.4);
+h+=`<a href="#" data-id="${esc(t.id)}" aria-label="${esc(name(t)+', '+t.entity+', '+left(t))}"><rect x="${x-gap/2}" y="0" width="${gap}" height="${H}" fill="transparent"/><path class="th" d="M${x} ${top}V${e}" stroke="${c}" stroke-width="${w}"/><path d="M${x} ${e-2}l${-f} 18M${x} ${e-2}l${-f/2.5} 21M${x} ${e-2}l${f/2.5} 21M${x} ${e-2}l${f} 18" stroke="${c}" stroke-width="2" fill="none"/></a>`});
+h+=`<rect x="${pad-6}" y="${top-9}" width="${W-pad+6}" height="10" rx="3" fill="#fff"/>`;s.innerHTML=h}
+
+function draw(){const l=L();document.documentElement.lang=lang;document.title=l.h1;$('h1').textContent=l.h1;$('lang').textContent=l.other;$('lang').lang=lang==='en'?'am':'en';$('q').placeholder=l.q;$('q').setAttribute('aria-label',l.q);$('csv').textContent=l.csv;$('tip').textContent=l.tip;
+const sv=$('sort').value||'deadline';$('sort').innerHTML=Object.entries(l.sort).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');$('sort').value=sv;$('sort').setAttribute('aria-label',l.sort.deadline);
+$('scope').innerHTML=['south','all','saved'].map(k=>`<button type="button" data-s="${k}" aria-pressed="${scope===k}">${l[k]}</button>`).join('');
+$('hd').innerHTML=l.hd.map(x=>`<div>${x}</div>`).join('');
+$('foot').innerHTML=`${l.foot}<a href="https://production.egp.gov.et/egp/bids/all">egp.gov.et</a>${l.foot2}`;
+const old=D&&Date.now()-new Date(D.checkedAt)>5*36e5,msg=failed&&!D?l.fail:D?.starter?l.starter:old?l.stale:'';$('note').hidden=!msg;$('note').firstElementChild.textContent=msg;
+if(D)list()}
+function list(){const l=L(),b=base(),r=shown(),n={};b.forEach(t=>n[t.cat]=(n[t.cat]||0)+1);
+$('stat').textContent=l.checked(date(D.checkedAt),r.length,D.totalOpen);
+$('chips').innerHTML=[['',l.any,b.length],...Object.keys(l.cat).filter(k=>n[k]||k===cat).map(k=>[k,l.cat[k],n[k]||0])].map(([k,v,c])=>`<button type="button" data-c="${k}" aria-pressed="${cat===k}">${v} <b>${c}</b></button>`).join('');
+$('list').innerHTML=r.length?r.map(row).join(''):`<div class="empty"><h2>${l.e1}</h2><p>${scope==='saved'?l.es:l.e2}</p><button type="button" id="clear">${l.clear}</button></div>`;
+const c=(D.closed||[]).filter(inScope).slice(0,20);$('closed').hidden=!c.length;$('closed').innerHTML=c.length?`<h2>${l.closed}</h2><ul>${c.map(t=>`<li>${esc(name(t))}, ${esc(t.entity)} <span class="sub">${esc(t.ref)}, ${esc(t.withdrawn?l.wd:date(t.deadline))}</span></li>`).join('')}</ul>`:'';loom()}
+function toggle(id,go){opened=opened===id&&!go?'':id;list();const e=[...document.querySelectorAll('.item')].find(x=>x.dataset.id===id);if(!e)return;e.querySelector('.open').focus({preventScroll:true});if(go)e.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'})}
+function file(n,type,text){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type}));a.download=n;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5e3)}
+function ics(t){const f=d=>new Date(d).toISOString().replace(/[-:]|\.\d+/g,''),x=s=>String(s).replace(/([\\;,])/g,'\\$1').replace(/\r?\n/g,'\\n'),end=+new Date(t.deadline);
+// Lines are folded on whole characters so Amharic text stays intact.
+const fold=s=>{let o='',n=0;for(const c of s){const b=new TextEncoder().encode(c).length;if(n+b>73){o+='\r\n ';n=1}o+=c;n+=b}return o};
+file(t.ref.replace(/[^\w-]/g,'_')+'.ics','text/calendar',['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//tender tracker//EN','BEGIN:VEVENT','UID:'+t.id+'@tender-tracker','DTSTAMP:'+f(Date.now()),'DTSTART:'+f(end-36e5),'DTEND:'+f(end),'SUMMARY:'+x('Bid closes: '+name(t)),'DESCRIPTION:'+x(`${t.ref}\n${t.entity}\n${safe(t.url)}`),'LOCATION:'+x([t.street,t.town].filter(Boolean).join(', ')),'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:Tender deadline','TRIGGER:-P1D','END:VALARM','END:VEVENT','END:VCALENDAR'].map(fold).join('\r\n')+'\r\n')}
+$('list').onclick=e=>{if(e.target.id==='clear'){$('q').value='';cat='';if(scope==='saved')scope='south';return draw()}
+const it=e.target.closest('.item');if(!it)return;const t=D.tenders.find(x=>x.id===it.dataset.id);
+if(e.target.closest('.open'))toggle(t.id);
+else if(e.target.closest('.star')){saved[t.id]?delete saved[t.id]:saved[t.id]=1;store('saved',saved);list();[...document.querySelectorAll('.item')].find(x=>x.dataset.id===t.id)?.querySelector('.star').focus()}
+else if(e.target.dataset.a==='cal')ics(t);
+else if(e.target.dataset.a==='copy')navigator.clipboard.writeText(t.ref).then(()=>e.target.textContent=L().copied,()=>prompt(L().ref,t.ref))};
+$('list').onchange=e=>{if(e.target.id==='prog'){prog[opened]=+e.target.value;store('prog',prog);list()}};
+$('loom').onclick=e=>{const a=e.target.closest('a');if(a){e.preventDefault();toggle(a.dataset.id,1)}};
+$('loom').onmouseover=$('loom').onfocusin=e=>{const a=e.target.closest('a');if(a){const t=D.tenders.find(x=>x.id===a.dataset.id);$('tip').textContent=`${name(t)}, ${t.entity}. ${left(t)}.`}};
+$('loom').addEventListener('focusin',$('loom').onmouseover);$('loom').onmouseleave=()=>$('tip').textContent=L().tip;
+$('scope').onclick=e=>{const b=e.target.closest('[data-s]');if(b){scope=b.dataset.s;cat='';draw()}};
+$('chips').onclick=e=>{const b=e.target.closest('[data-c]');if(b){cat=b.dataset.c;list()}};
+$('q').oninput=$('sort').onchange=()=>D&&list();
+$('lang').onclick=()=>{lang=lang==='en'?'am':'en';store('lang',lang);draw()};
+$('csv').onclick=()=>{if(!D)return;const c=v=>{v=String(v??'');if(/^[=+\-@\t\r]/.test(v)&&!/^\+\d+$/.test(v))v="'"+v;return '"'+v.replace(/"/g,'""')+'"'};
+file('tenders.csv','text/csv','\ufeff'+[['Ref. No.','Procurement title','Description','Procuring entity','Submission deadline (Ethiopia time)','Document fee (birr)','Bid security (birr)','Sample needed','Phone','Email','Link'],...shown().map(t=>[t.ref,t.title,t.desc,t.entity,greg(t.deadline),t.fee,t.security,t.sample==null?'':t.sample?'Yes':'Not mentioned',t.phone,t.email,safe(t.url)])].map(r=>r.map(c).join(',')).join('\r\n'))};
+const get=()=>fetch('data/tenders.json?t='+Date.now()).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{if(j.checkedAt!==D?.checkedAt){D=j;draw()}}).catch(()=>{failed=true;draw()});
+draw();get();setInterval(get,15*6e4);
+const ro=new ResizeObserver(loom);ro.observe($('loom'));
+}
+</script>
+</body>
+</html>

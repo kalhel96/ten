@@ -1,0 +1,22 @@
+{
+  "_help": "south_buyers: a buyer is included when its name STARTS WITH one of these (covers the 38 southern entities on eGP). near_places: other buyers are included in the south view when the town or description mentions one of these. alert_on: 'south' or 'all'.",
+  "alert_on": "south",
+  "south_buyers": [
+    "Hawassa University", "Sidama Regional", "Dilla University", "Wolaita Sodo University",
+    "Arbaminch University", "Jinka University", "Southern Ethiopia Region", "Wachamo University",
+    "Werabe University", "Wolkite University", "Central Ethiopia Regional", "Bonga University",
+    "Mizan-Tepi University", "South West Ethiopia People"
+  ],
+  "near_places": ["hawassa", "hawasa", "awassa", "sidama", "ሀዋሳ", "ሐዋሳ", "ሃዋሳ", "ሲዳማ"],
+  "category_codes": ["106"],
+  "categories": {
+    "vehicle": ["የመኪና አልባሳት", "የመኪና ወንበር", "seat cover"],
+    "home": ["\\bcurtains?\\b", "\\bbedding\\b", "\\bbed ?sheets?\\b", "\\bblankets?\\b", "\\bmattress\\w*", "\\bpillows?\\b", "\\blinens?\\b", "\\btowels?\\b", "መጋረጃ", "አንሶላ", "ብርድ ልብስ", "ፍራሽ", "ትራስ", "ፎጣ"],
+    "sport": ["\\bsports?\\b", "\\bsportswear\\b", "ስፖርት", "ስፓርት"],
+    "protocol": ["\\bprotocol\\b", "\\bsuits?\\b", "\\bgowns?\\b", "ፕሮቶኮል", "ጋዋን", "ከረቫት"],
+    "shoes": ["\\bshoes?\\b", "\\bboots?\\b", "\\bfootwear\\b", "\\bsocks?\\b", "ጫማ", "ካልሲ"],
+    "sewing": ["\\bsew\\w*", "\\btailor\\w*", "\\bembroider\\w*", "ስፌት"],
+    "uniform": ["\\buniforms?\\b", "\\bclothe?s?\\b", "\\bclothing\\b", "\\bgarments?\\b", "\\bapparel\\b", "\\bjackets?\\b", "\\bshirts?\\b", "\\bt-?shirts?\\b", "\\btrousers?\\b", "\\boveralls?\\b", "\\bjumpsuits?\\b", "\\brain ?coats?\\b", "\\w*wear\\b", "ልብስ", "አልባሳት", "ዩኒፎርም", "ሸሚዝ", "ጃኬት", "ትጥቅ"],
+    "fabric": ["\\btextiles?\\b", "\\bfabrics?\\b", "\\byarn\\b", "\\bcotton\\b", "\\bleather\\b", "\\bflags?\\b", "ጨርቃ", "ጨርቅ", "ባንዲራ", "ሰንደቅ"]
+  }
+}
