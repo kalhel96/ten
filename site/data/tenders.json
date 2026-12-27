@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-26T23:04:52Z",
+ "checkedAt": "2026-12-27T00:44:17Z",
  "starter": false,
  "totalOpen": 755,
  "tenders": [
@@ -23,6 +23,8 @@
    "phone": "+251911771111",
    "email": "meseretero@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/7bdd3ed3-3cb5-4efc-a872-93978d88a73b/open",
+   "firstSeen": "2026-12-26T14:30:00Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -31,8 +33,7 @@
    "clarify": "2026-12-28T05:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-26T14:30:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "45a5b030-21e4-4672-9b8b-5744998c9aa0",
@@ -54,6 +55,8 @@
    "phone": "+25113699894",
    "email": "yaredm2013@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/5e21aa3c-143c-4abf-afdd-575d12b70c25/open",
+   "firstSeen": "2026-12-26T05:30:00Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -67,8 +70,7 @@
    "clarify": "2026-12-27T22:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-26T05:30:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "92183796-c7b5-4092-a835-391a5a599c52",
@@ -90,6 +92,8 @@
    "phone": "+251116674731",
    "email": "belaynesh@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/18dea97f-662a-443d-9aaa-7ba5ec595352/open",
+   "firstSeen": "2026-12-25T05:30:00Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -103,8 +107,7 @@
    "clarify": "2026-12-24T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-25T05:30:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "6cc1a662-a424-49db-b342-ce6dc38dd282",
@@ -126,6 +129,8 @@
    "phone": "+251910513305",
    "email": "fininsametadula@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/b511ab34-5cfd-46bd-919b-3a1d091a2371/open",
+   "firstSeen": "2026-12-25T05:30:00Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -139,8 +144,7 @@
    "clarify": "2026-12-24T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-25T05:30:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "a4fa3d3b-1a98-459b-9cbe-5a00d2f29387",
@@ -162,6 +166,8 @@
    "phone": "+251111707902",
    "email": "info@gcs.gov.et",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/c210d254-072a-48f7-afb4-8f864c078620/open",
+   "firstSeen": "2026-12-25T05:30:00Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -175,8 +181,7 @@
    "clarify": "2026-12-24T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-25T05:30:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "d3d72a8c-b428-44b9-ae2f-37ef6dbccf39",
@@ -198,6 +203,8 @@
    "phone": "+251111540150",
    "email": "sosna@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/23594f71-52dc-4e13-8dbc-ba0c4fd7cb97/open",
+   "firstSeen": "2026-12-25T05:30:00Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -212,8 +219,7 @@
    "clarify": "2026-12-24T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-25T05:30:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "bc76edd9-5983-49c2-98a7-6a3fb2a6c94b",
@@ -272,6 +278,8 @@
    "phone": "+251921019670",
    "email": "mols.ethiopia@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/578d2411-dee7-401d-8641-1af6506a0715/open",
+   "firstSeen": "2026-12-25T11:00:00Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -282,8 +290,7 @@
    "clarify": "2026-12-25T11:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-25T11:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "2f5b3d37-c6ca-4ffc-ac76-9ec015120d41",
@@ -305,6 +312,8 @@
    "phone": "+251113573549",
    "email": "procurementteam@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/2f5b3d37-c6ca-4ffc-ac76-9ec015120d41/open",
+   "firstSeen": "2026-12-15T21:00:00Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 50000.0,
    "forms": [
@@ -315,8 +324,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-15T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "6add1780-5403-4b48-ac81-290dfe86c4c8",
@@ -338,6 +346,8 @@
    "phone": "+251911771111",
    "email": "meseretero@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/c4f9a369-da21-43aa-8885-f5949f1dd45f/open",
+   "firstSeen": "2026-12-26T14:30:00Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -353,8 +363,7 @@
    "clarify": "2026-12-28T00:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-26T14:30:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "d525539b-4b76-4f6f-87b5-e8d00370eaaa",
@@ -448,6 +457,8 @@
    "phone": "+251116463015",
    "email": "emiruzeleke233@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/e77f9d6f-15df-4c35-a35d-ddfb10e360d3/open",
+   "firstSeen": "2026-12-17T21:00:00Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 150000.0,
    "forms": [
@@ -460,8 +471,7 @@
    "clarify": "2026-12-24T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-17T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "dfd976b0-da2c-486f-b186-166d7a43d388",
@@ -483,6 +493,8 @@
    "phone": "+251947951760",
    "email": "henokasaye713@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/dfd976b0-da2c-486f-b186-166d7a43d388/open",
+   "firstSeen": "2026-12-17T21:00:00Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 50000.0,
    "forms": [
@@ -493,8 +505,7 @@
    "clarify": "2026-12-22T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-17T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "0bb7b5d9-a3cb-4912-845e-ea9f3c676258",
@@ -516,6 +527,8 @@
    "phone": "+2515517080",
    "email": "info@mowsa.gov.et",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/0bb7b5d9-a3cb-4912-845e-ea9f3c676258/open",
+   "firstSeen": "2026-12-17T21:00:00Z",
+   "movedFrom": null,
    "fee": 1000.0,
    "security": 500000.0,
    "forms": [
@@ -529,8 +542,7 @@
    "clarify": "2026-12-23T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-17T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "11cc816d-8edf-43de-a51a-016e893dfe58",
@@ -552,6 +564,8 @@
    "phone": "+25191365137",
    "email": "solast2019@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/11cc816d-8edf-43de-a51a-016e893dfe58/open",
+   "firstSeen": "2026-12-16T21:00:00Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 50000.0,
    "forms": [
@@ -564,8 +578,7 @@
    "clarify": "2026-12-21T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-16T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "bc0db9f7-2739-4142-9392-ae4cda1e16f1",
@@ -587,6 +600,8 @@
    "phone": "+251118132208",
    "email": "aa.itdb@aaca.gov.et",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/bc0db9f7-2739-4142-9392-ae4cda1e16f1/open",
+   "firstSeen": "2026-12-16T21:00:00Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 20000.0,
    "forms": [
@@ -599,8 +614,7 @@
    "clarify": "2026-12-21T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-16T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "030e2167-ec64-4f97-a39a-1cf2b5e0d3f2",
@@ -622,6 +636,8 @@
    "phone": "+251911575439",
    "email": "gulelatf@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/030e2167-ec64-4f97-a39a-1cf2b5e0d3f2/open",
+   "firstSeen": "2026-12-16T21:00:00Z",
+   "movedFrom": null,
    "fee": 300.0,
    "security": 10000.0,
    "forms": [
@@ -634,8 +650,7 @@
    "clarify": "2026-12-21T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-16T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "17104fa1-b23e-4ab2-840c-34acaec564af",
@@ -657,6 +672,8 @@
    "phone": "+251471123895",
    "email": "procurmet.ad@ju.edu.et",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/17104fa1-b23e-4ab2-840c-34acaec564af/open",
+   "firstSeen": "2026-12-16T21:00:00Z",
+   "movedFrom": null,
    "fee": 500.0,
    "security": 50000.0,
    "forms": [
@@ -670,8 +687,7 @@
    "clarify": "2026-12-21T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-16T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "f78d84e6-3b88-4bc8-95d6-4139c0ea7808",
@@ -693,6 +709,8 @@
    "phone": "+251588271169",
    "email": "injibarauniversity@inu.edu.et",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/f78d84e6-3b88-4bc8-95d6-4139c0ea7808/open",
+   "firstSeen": "2026-12-15T21:00:00Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 300000.0,
    "forms": [
@@ -705,8 +723,7 @@
    "clarify": "2026-12-20T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-15T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "27488ca7-180f-4a76-b86d-8ac4c108ddb0",
@@ -728,6 +745,8 @@
    "phone": "+251115575298",
    "email": "northwestedu2013@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/27488ca7-180f-4a76-b86d-8ac4c108ddb0/open",
+   "firstSeen": "2026-12-14T21:00:00Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 15000.0,
    "forms": [
@@ -740,8 +759,7 @@
    "clarify": "2026-12-19T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-14T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "933c98b4-8685-41f2-8e09-bcd17e07ca4d",
@@ -763,6 +781,8 @@
    "phone": "+25115581228",
    "email": "FEDERALGBCPO2019@GMAIL.COM",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/933c98b4-8685-41f2-8e09-bcd17e07ca4d/open",
+   "firstSeen": "2026-12-13T21:00:00Z",
+   "movedFrom": null,
    "fee": 400.0,
    "security": 50000.0,
    "forms": [
@@ -777,8 +797,7 @@
    "clarify": "2026-12-18T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-13T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "18277631-c6fe-4b66-a0ee-fa95e3492e2a",
@@ -800,6 +819,8 @@
    "phone": "+2515517080",
    "email": "info@mowsa.gov.et",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/18277631-c6fe-4b66-a0ee-fa95e3492e2a/open",
+   "firstSeen": "2026-12-11T21:00:00Z",
+   "movedFrom": null,
    "fee": 0.0,
    "security": 0.0,
    "forms": [],
@@ -808,8 +829,7 @@
    "clarify": "2026-12-17T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-11T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "d4817a1c-90cd-4fbc-85bf-6269293e1758",
@@ -831,6 +851,8 @@
    "phone": "+2515517080",
    "email": "info@mowsa.gov.et",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/d4817a1c-90cd-4fbc-85bf-6269293e1758/open",
+   "firstSeen": "2026-12-11T21:00:00Z",
+   "movedFrom": null,
    "fee": 0.0,
    "security": 0.0,
    "forms": [],
@@ -839,8 +861,7 @@
    "clarify": "2026-12-17T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-11T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "2140757e-405a-48ca-bfd6-a2784ce0c98a",
@@ -862,6 +883,8 @@
    "phone": "+251116733815",
    "email": "hocrecordopr@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/2140757e-405a-48ca-bfd6-a2784ce0c98a/open",
+   "firstSeen": "2026-12-07T21:00:00Z",
+   "movedFrom": null,
    "fee": 300.0,
    "security": 50000.0,
    "forms": [
@@ -874,8 +897,7 @@
    "clarify": "2026-12-19T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-07T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "2cdbdbf4-5b9e-4317-b6ca-e84a798de11c",
@@ -897,6 +919,8 @@
    "phone": "+251910050507",
    "email": "kiyaanaf53@gemail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/2cdbdbf4-5b9e-4317-b6ca-e84a798de11c/open",
+   "firstSeen": "2026-12-07T21:00:00Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 15000.0,
    "forms": [
@@ -909,8 +933,7 @@
    "clarify": "2026-12-12T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-07T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "0d2be58a-2df7-4bdb-8fa4-8e8daba4a879",
@@ -932,6 +955,8 @@
    "phone": "+251910001486",
    "email": "tsehaibekele@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/0d2be58a-2df7-4bdb-8fa4-8e8daba4a879/open",
+   "firstSeen": "2026-12-17T21:00:00Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 50000.0,
    "forms": [
@@ -944,8 +969,7 @@
    "clarify": "2026-12-22T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-17T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "3ed19a49-d74d-40ed-860d-b04bbfb61ec6",
@@ -967,6 +991,8 @@
    "phone": "+251462212647",
    "email": "ppmd@hu.edu.et",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/de7413f1-935b-410d-88a6-0cf61fca3455/open",
+   "firstSeen": "2026-12-23T05:30:00Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -980,8 +1006,7 @@
    "clarify": "2026-12-22T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-23T05:30:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "029afc44-e785-48a3-a0e1-5c61398059f9",
@@ -1003,6 +1028,8 @@
    "phone": "+251112763531",
    "email": "deribetesfaye1976@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/fb16f407-8927-4a0d-a12a-b6c99d43200b/open",
+   "firstSeen": "2026-12-21T05:30:00Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -1016,8 +1043,7 @@
    "clarify": "2026-12-21T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-21T05:30:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "2c30df01-361b-4b81-a98f-0067278efcdc",
@@ -1039,6 +1065,8 @@
    "phone": "+251929905584",
    "email": "derejeejargachew@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/5dfcc81a-0bbc-4e4a-9507-eec5f6734d8b/open",
+   "firstSeen": "2026-12-21T05:30:00Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -1052,8 +1080,7 @@
    "clarify": "2026-12-20T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-21T05:30:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "3c671492-1dc0-4ca2-8659-4ce750bd6f93",
@@ -1075,6 +1102,8 @@
    "phone": "+251913086140",
    "email": "skgebriel@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/a269acd8-0540-4827-8fe1-2f0a370af08c/open",
+   "firstSeen": "2026-12-26T10:00:00Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -1087,8 +1116,7 @@
    "clarify": "2026-12-28T05:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-26T10:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "ca7012c8-ac17-47d0-a0ef-68ad2e6e55ae",
@@ -1142,6 +1170,8 @@
    "phone": "+251578875050",
    "email": "pir@asu.edu.et",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/bb832664-9d57-4180-8096-3b11a4a600c5/open",
+   "firstSeen": "2026-12-16T21:00:00Z",
+   "movedFrom": null,
    "fee": 0.0,
    "security": 250000.0,
    "forms": [
@@ -1154,8 +1184,7 @@
    "clarify": "2026-12-21T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-16T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "67ecfd3d-59e2-41ff-94ee-8fd30d9d6840",
@@ -1177,6 +1206,8 @@
    "phone": "+251111261642",
    "email": "genethassen2000@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/67ecfd3d-59e2-41ff-94ee-8fd30d9d6840/open",
+   "firstSeen": "2026-12-01T21:00:00Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 30000.0,
    "forms": [
@@ -1188,8 +1219,7 @@
    "clarify": "2026-12-06T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-01T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "5b9f1c32-4e40-4823-9cc5-8d40ed06b6f0",
@@ -1211,6 +1241,8 @@
    "phone": "+251932002533",
    "email": "yekabagetnet2024@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/5b9f1c32-4e40-4823-9cc5-8d40ed06b6f0/open",
+   "firstSeen": "2026-12-16T21:00:00Z",
+   "movedFrom": null,
    "fee": 300.0,
    "security": 100000.0,
    "forms": [
@@ -1224,8 +1256,7 @@
    "clarify": "2026-12-23T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-16T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "3a013251-ee03-4909-9f21-d40967e8e96d",
@@ -1247,6 +1278,8 @@
    "phone": "+251910801532",
    "email": "tsigez16@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/3a013251-ee03-4909-9f21-d40967e8e96d/open",
+   "firstSeen": "2026-12-16T21:00:00Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 20000.0,
    "forms": [
@@ -1259,8 +1292,7 @@
    "clarify": "2026-12-23T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-16T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "a8aec78e-74e3-4b53-87e4-c0899ee9d3ce",
@@ -1282,6 +1314,8 @@
    "phone": "+251954833849",
    "email": "genetbirhanu12@gmai.com",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/3d684541-a984-4ae5-ae0f-06fdb0e41123/open",
+   "firstSeen": "2026-12-25T16:30:00Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -1295,8 +1329,7 @@
    "clarify": "2026-12-24T08:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-25T16:30:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "2c7f8c36-460f-4a88-871e-249ce89099af",
@@ -1391,6 +1424,8 @@
    "phone": "+251922390730",
    "email": "muludesta35@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/7270440d-056c-48f0-8bca-9bf053d1ca6e/open",
+   "firstSeen": "2026-12-17T21:00:00Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 20000.0,
    "forms": [
@@ -1401,8 +1436,7 @@
    "clarify": "2026-12-22T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-17T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "01a8640d-7e90-4cff-9d82-084a97314e1d",
@@ -1424,6 +1458,8 @@
    "phone": "+2515517080",
    "email": "info@mowsa.gov.et",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/01a8640d-7e90-4cff-9d82-084a97314e1d/open",
+   "firstSeen": "2026-12-17T21:00:00Z",
+   "movedFrom": null,
    "fee": 1000.0,
    "security": 300000.0,
    "forms": [
@@ -1437,8 +1473,7 @@
    "clarify": "2026-12-23T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-17T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "eccd899a-7b93-459f-9aa5-e5b40e3f88f6",
@@ -1460,6 +1495,8 @@
    "phone": "+251114168823",
    "email": "fantutemesgen7@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/eccd899a-7b93-459f-9aa5-e5b40e3f88f6/open",
+   "firstSeen": "2026-12-14T21:00:00Z",
+   "movedFrom": null,
    "fee": 300.0,
    "security": 100000.0,
    "forms": [
@@ -1471,8 +1508,7 @@
    "clarify": "2026-12-19T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-14T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "8cee0e3e-4a98-4d5b-ab0a-650babf8471c",
@@ -1494,6 +1530,8 @@
    "phone": "+251911113193",
    "email": "beletu_misganaw@dmu.edu.et",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/8cee0e3e-4a98-4d5b-ab0a-650babf8471c/open",
+   "firstSeen": "2026-12-13T21:00:00Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 150000.0,
    "forms": [
@@ -1506,8 +1544,7 @@
    "clarify": "2026-12-18T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-13T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "95a880bf-006c-4d71-87f7-e6b3c1fbac8e",
@@ -1529,6 +1566,8 @@
    "phone": "+251118441207",
    "email": "Gizachewmenesa@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/95a880bf-006c-4d71-87f7-e6b3c1fbac8e/open",
+   "firstSeen": "2026-12-16T21:00:00Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 30000.0,
    "forms": [
@@ -1541,8 +1580,7 @@
    "clarify": "2026-12-21T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-16T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "059e46a6-a347-45e8-a209-3428f8fc6cd4",
@@ -1564,6 +1602,8 @@
    "phone": "+251588863401",
    "email": "frehiwotbirara27@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/059e46a6-a347-45e8-a209-3428f8fc6cd4/open",
+   "firstSeen": "2026-12-15T21:00:00Z",
+   "movedFrom": null,
    "fee": 0.0,
    "security": 100000.0,
    "forms": [
@@ -1577,8 +1617,7 @@
    "clarify": "2026-12-20T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-15T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "aa48cd86-6f0c-48c9-84f2-0128c48250bb",
@@ -1600,6 +1639,8 @@
    "phone": "+251940245240",
    "email": "abebetasew549@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/aa48cd86-6f0c-48c9-84f2-0128c48250bb/open",
+   "firstSeen": "2026-12-20T21:00:00Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 13000.0,
    "forms": [
@@ -1612,8 +1653,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-20T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "ec57c7e3-5148-40ba-8ebb-7400e452e547",
@@ -1635,6 +1675,8 @@
    "phone": "+251922559455",
    "email": "kidylovly2012@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/ec57c7e3-5148-40ba-8ebb-7400e452e547/open",
+   "firstSeen": "2026-12-20T21:00:00Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 25000.0,
    "forms": [
@@ -1646,8 +1688,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-20T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "085db592-819c-47f7-9b39-a78e471edf6d",
@@ -1669,6 +1710,8 @@
    "phone": "+251116735510",
    "email": "EPUmarketingteam1@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/085db592-819c-47f7-9b39-a78e471edf6d/open",
+   "firstSeen": "2026-12-20T21:00:00Z",
+   "movedFrom": null,
    "fee": 300.0,
    "security": 200000.0,
    "forms": [
@@ -1681,8 +1724,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-20T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "00932563-7958-4d37-8c85-1c6c9fd0576e",
@@ -1704,6 +1746,8 @@
    "phone": "+251911728310",
    "email": "dadaralegese908@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/00932563-7958-4d37-8c85-1c6c9fd0576e/open",
+   "firstSeen": "2026-12-20T21:00:00Z",
+   "movedFrom": null,
    "fee": 0.0,
    "security": 100000.0,
    "forms": [
@@ -1716,8 +1760,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-20T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "af14fbba-992a-4a07-9068-5b1ddd08cad9",
@@ -1739,6 +1782,8 @@
    "phone": "+251116466445",
    "email": "info@ftvti.edu.et",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/af14fbba-992a-4a07-9068-5b1ddd08cad9/open",
+   "firstSeen": "2026-12-21T21:00:00Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 150000.0,
    "forms": [
@@ -1749,8 +1794,7 @@
    "clarify": "2026-12-26T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-21T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "4e00f9af-9e5e-4339-85ec-9e134c0f0933",
@@ -1772,6 +1816,8 @@
    "phone": "+251947020213",
    "email": "yalemashebr7@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/4e00f9af-9e5e-4339-85ec-9e134c0f0933/open",
+   "firstSeen": "2026-12-21T21:00:00Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 30000.0,
    "forms": [
@@ -1784,8 +1830,7 @@
    "clarify": "2026-12-26T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-21T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "71bca3bc-edb8-4cdf-ae4e-9a688996af6f",
@@ -1807,6 +1852,8 @@
    "phone": "+251932990363",
    "email": "nsldesign@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/71bca3bc-edb8-4cdf-ae4e-9a688996af6f/open",
+   "firstSeen": "2026-12-21T21:00:00Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 100000.0,
    "forms": [
@@ -1818,8 +1865,7 @@
    "clarify": "2026-12-26T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-21T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "7d33ee2b-89e3-44af-91e4-78265f39147c",
@@ -1841,6 +1887,8 @@
    "phone": "+251911113193",
    "email": "beletu_misganaw@dmu.edu.et",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/7d33ee2b-89e3-44af-91e4-78265f39147c/open",
+   "firstSeen": "2026-12-13T21:00:00Z",
+   "movedFrom": null,
    "fee": 300.0,
    "security": 200000.0,
    "forms": [
@@ -1853,8 +1901,7 @@
    "clarify": "2026-12-18T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-13T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "e01da1e0-c0ab-468d-8ed6-624d6ba8acc6",
@@ -1876,6 +1923,8 @@
    "phone": "+251913348590",
    "email": "jemal@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/e01da1e0-c0ab-468d-8ed6-624d6ba8acc6/open",
+   "firstSeen": "2026-12-20T21:00:00Z",
+   "movedFrom": null,
    "fee": 300.0,
    "security": 200000.0,
    "forms": [
@@ -1888,8 +1937,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-20T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "3e1281dd-fa6c-4c7b-8678-2cfda085ad4d",
@@ -1911,6 +1959,8 @@
    "phone": "+251902365951",
    "email": "jenberendalkachew@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/3e1281dd-fa6c-4c7b-8678-2cfda085ad4d/open",
+   "firstSeen": "2026-12-20T21:00:00Z",
+   "movedFrom": null,
    "fee": 300.0,
    "security": 300000.0,
    "forms": [
@@ -1922,8 +1972,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-20T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "1cbe827c-21b4-4f39-8c40-d60223f89f78",
@@ -1945,6 +1994,8 @@
    "phone": "+251333667828",
    "email": "psd@su.edu.et",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/1cbe827c-21b4-4f39-8c40-d60223f89f78/open",
+   "firstSeen": "2026-12-22T21:00:00Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 100000.0,
    "forms": [
@@ -1958,8 +2009,7 @@
    "clarify": "2026-12-27T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-22T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "75c4e037-73ff-445f-a98d-bbb7a3282bd2",
@@ -1981,6 +2031,8 @@
    "phone": "+251911079070",
    "email": "purchaseegp2016@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/75c4e037-73ff-445f-a98d-bbb7a3282bd2/open",
+   "firstSeen": "2026-12-22T21:00:00Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 200000.0,
    "forms": [
@@ -1993,8 +2045,7 @@
    "clarify": "2026-12-27T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-22T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "40dfc42c-2c43-49e1-8ebd-2d8904d7da1f",
@@ -2052,6 +2103,8 @@
    "phone": "+251916901353",
    "email": "kanashunu@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/8519fec0-f02c-40ce-bc84-68c17fd83a80/open",
+   "firstSeen": "2026-12-22T21:00:00Z",
+   "movedFrom": null,
    "fee": 300.0,
    "security": 150000.0,
    "forms": [
@@ -2064,8 +2117,7 @@
    "clarify": "2026-12-27T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-22T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "418c801a-eb5f-4b0d-93ca-69aa652b6ae9",
@@ -2087,6 +2139,8 @@
    "phone": "+251998075404",
    "email": "procurement.tcc@wu.edu.et",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/418c801a-eb5f-4b0d-93ca-69aa652b6ae9/open",
+   "firstSeen": "2026-12-21T21:00:00Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 50000.0,
    "forms": [
@@ -2099,8 +2153,7 @@
    "clarify": "2026-12-26T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-21T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "41990657-ca9c-4794-8b91-92f2a7ce5e12",
@@ -2157,6 +2210,8 @@
    "phone": "+251910280194",
    "email": "haftomluel469@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/f70a03a6-3183-4311-a1ac-4e733bff0f74/open",
+   "firstSeen": "2026-12-23T21:00:00Z",
+   "movedFrom": null,
    "fee": 300.0,
    "security": 5000.0,
    "forms": [
@@ -2168,8 +2223,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-23T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "9deae8bf-cd4c-477b-acd6-c5212a9759e2",
@@ -2225,6 +2279,8 @@
    "phone": "+251116375879",
    "email": "ppmd@dbu.edu.et",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/4ece977c-f213-43b3-baa1-86cf73cd5690/open",
+   "firstSeen": "2026-12-23T21:00:00Z",
+   "movedFrom": null,
    "fee": 300.0,
    "security": 85000.0,
    "forms": [
@@ -2238,8 +2294,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-23T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "f94e8028-fd56-4895-ba66-d810b487c352",
@@ -2261,6 +2316,8 @@
    "phone": "+251115622343",
    "email": "codeenforcementauthority1@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/f94e8028-fd56-4895-ba66-d810b487c352/open",
+   "firstSeen": "2026-12-22T21:00:00Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 68000.0,
    "forms": [
@@ -2272,8 +2329,7 @@
    "clarify": "2026-12-27T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-22T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "86d4063a-bc33-45f0-82c2-2196ea748aba",
@@ -2330,6 +2386,8 @@
    "phone": "+251921822258",
    "email": "sintewodajo65@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/334014cf-8790-47d0-aa50-89e369fac479/open",
+   "firstSeen": "2026-12-15T21:00:00Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 100000.0,
    "forms": [
@@ -2342,8 +2400,7 @@
    "clarify": "2026-12-22T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-15T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "e80d954d-e3ab-419f-817a-b5d64da3428c",
@@ -2365,6 +2422,8 @@
    "phone": "+251911127627",
    "email": "ayalaman27@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/e80d954d-e3ab-419f-817a-b5d64da3428c/open",
+   "firstSeen": "2026-12-14T21:00:00Z",
+   "movedFrom": null,
    "fee": 1500.0,
    "security": 250000.0,
    "forms": [
@@ -2376,8 +2435,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-14T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "4a2f0429-b5a5-466c-b528-ac13dd3e10a2",
@@ -2433,6 +2491,8 @@
    "phone": "+251115548264",
    "email": "mahideradmasie@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/d6aaac9c-b854-4af3-a755-e6a2ee9bc6aa/open",
+   "firstSeen": "2026-12-23T21:00:00Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 100000.0,
    "forms": [
@@ -2443,8 +2503,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-23T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "6ab78a65-1e64-4620-a7bf-c620282f0fb2",
@@ -2466,6 +2525,8 @@
    "phone": "+251911771111",
    "email": "meseretero@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/6ab78a65-1e64-4620-a7bf-c620282f0fb2/open",
+   "firstSeen": "2026-12-23T21:00:00Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 100000.0,
    "forms": [
@@ -2477,8 +2538,7 @@
    "clarify": "2026-12-30T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-23T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "85dc3a5c-353e-4382-b06f-af960fee0717",
@@ -2500,6 +2560,8 @@
    "phone": "+25111261642",
    "email": "log@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/85dc3a5c-353e-4382-b06f-af960fee0717/open",
+   "firstSeen": "2026-12-24T21:00:00Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 70000.0,
    "forms": [
@@ -2510,8 +2572,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-24T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "56e37f74-12c1-4ad1-a8bd-412fd9eeb1af",
@@ -2533,6 +2594,8 @@
    "phone": "+251914067630",
    "email": "egp@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/56e37f74-12c1-4ad1-a8bd-412fd9eeb1af/open",
+   "firstSeen": "2026-12-21T21:00:00Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 10000.0,
    "forms": [
@@ -2544,8 +2607,7 @@
    "clarify": "2026-12-26T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-21T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "7d87b987-b298-4c12-833c-e2612b5c5929",
@@ -2567,6 +2629,8 @@
    "phone": "+251948865134",
    "email": "yeshigulet1919@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/7d87b987-b298-4c12-833c-e2612b5c5929/open",
+   "firstSeen": "2026-12-24T21:00:00Z",
+   "movedFrom": null,
    "fee": 500.0,
    "security": 500000.0,
    "forms": [
@@ -2578,8 +2642,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-24T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "af636425-ce45-4631-8f47-0be8bba92a7a",
@@ -2633,6 +2696,8 @@
    "phone": "+25111261642",
    "email": "log@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/62505916-8ad3-4ef2-bba3-c31ea18c1172/open",
+   "firstSeen": "2026-12-24T21:00:00Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 50000.0,
    "forms": [
@@ -2644,8 +2709,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-24T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "2fd65fa4-8f7c-4834-9856-949160c19ce9",
@@ -2737,6 +2801,8 @@
    "phone": "+251911127627",
    "email": "ayalaman27@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/1cf048f9-be31-408b-af64-6d9986bffeba/open",
+   "firstSeen": "2026-12-20T21:00:00Z",
+   "movedFrom": null,
    "fee": 1500.0,
    "security": 600000.0,
    "forms": [
@@ -2748,8 +2814,7 @@
    "clarify": "2026-12-31T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-20T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "208c3f84-3f4d-4c78-bddf-549fb56f7b6c",
@@ -2771,6 +2836,8 @@
    "phone": "+251911127627",
    "email": "ayalaman27@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/208c3f84-3f4d-4c78-bddf-549fb56f7b6c/open",
+   "firstSeen": "2026-12-22T21:00:00Z",
+   "movedFrom": null,
    "fee": 1500.0,
    "security": 300000.0,
    "forms": [
@@ -2782,8 +2849,7 @@
    "clarify": "2027-01-02T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-12-22T21:00:00Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   },
   {
    "id": "f635ebcc-915e-4a60-aef9-19fb491a6faa",
@@ -2805,6 +2871,8 @@
    "phone": "",
    "email": "",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/96d908ca-b0a2-4256-b0f7-219c044ff63f/open",
+   "firstSeen": "2026-03-03T09:29:31Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -2818,8 +2886,7 @@
    "clarify": "2026-02-26T03:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-26T23:04:52Z",
-   "firstSeen": "2026-03-03T09:29:31Z"
+   "detailAt": "2026-12-26T23:04:52Z"
   }
  ],
  "closed": []
