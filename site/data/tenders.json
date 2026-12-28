@@ -1,118 +1,8 @@
 {
- "checkedAt": "2026-12-28T12:33:11Z",
+ "checkedAt": "2026-12-28T14:28:24Z",
  "starter": false,
- "totalOpen": 494,
+ "totalOpen": 502,
  "tenders": [
-  {
-   "id": "029afc44-e785-48a3-a0e1-5c61398059f9",
-   "ref": "SPHMMC-NCB-G-0575-2019-PUR",
-   "lot": "1",
-   "title": "Procurement of Uniforms",
-   "desc": "Procurement of D4D Dolfin",
-   "entity": "St. Paul's Hospital Millennium Medical College",
-   "branch": "Procurement Executive",
-   "area": "other",
-   "cat": "uniform",
-   "kind": "quote",
-   "deadline": "2026-12-28T13:00:00Z",
-   "opening": null,
-   "invited": "2026-12-21T05:30:00Z",
-   "town": "Addis Ababa",
-   "street": "Swaziland",
-   "room": "97",
-   "phone": "+251112763531",
-   "email": "deribetesfaye1976@gmail.com",
-   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/fb16f407-8927-4a0d-a12a-b6c99d43200b/open",
-   "firstSeen": "2026-12-21T05:30:00Z",
-   "movedFrom": "2026-12-28T08:30:00Z",
-   "fee": null,
-   "security": 0.0,
-   "forms": [],
-   "docs": [
-    "Valid Trade License",
-    "Vat Registration Certificate",
-    "Valid Tax Clearance Certificate",
-    "Business Organization Registration Certificate"
-   ],
-   "terms": "SPHMMC has The Right to cancel fully or Partially The RFQ",
-   "clarify": "2026-12-21T21:00:00Z",
-   "sample": false,
-   "key": false,
-   "detailAt": "2026-12-28T08:31:44Z"
-  },
-  {
-   "id": "5b9f1c32-4e40-4823-9cc5-8d40ed06b6f0",
-   "ref": "MEU-NCB-G-0056-2019-BID-Open-Re-bid",
-   "lot": "1",
-   "title": "Procurement of Educational Materials",
-   "desc": "Procurement of Sport Science Materials fixed and consumable 2",
-   "entity": "Mettu University",
-   "branch": "",
-   "area": "other",
-   "cat": "sport",
-   "kind": "tender",
-   "deadline": "2026-12-28T13:00:00Z",
-   "opening": "2026-12-28T14:00:00Z",
-   "invited": "2026-12-16T21:00:00Z",
-   "town": "Mattu",
-   "street": "South West",
-   "room": "Abbabor building",
-   "phone": "+251932002533",
-   "email": "yekabagetnet2024@gmail.com",
-   "url": "https://production.egp.gov.et/egp/bids/all/tendering/5b9f1c32-4e40-4823-9cc5-8d40ed06b6f0/open",
-   "firstSeen": "2026-12-16T21:00:00Z",
-   "movedFrom": null,
-   "fee": 300.0,
-   "security": 100000.0,
-   "forms": [
-    "Bank/Wire Transfer",
-    "Bank Guarantee",
-    "Letter from Small and Micro Enterprise",
-    "CPO"
-   ],
-   "docs": [],
-   "terms": "ጨረታ ማስከበሪያ 100,000 (አንድ መቶ ሺህ ብር) መቅረብ አለበት ፡፡ ዩኒቨርሲቲዉ ጨረታዉን በከፊል ወይም ሙሉ በሙሉ የመሰረዝ መብቱ የተጠበቀ ነው፡፡ አሸናፊው ድርጅት ያሸነፈበትን ዕቃዉን እስከ ተቋሙ ድረስ በማቅረብ ማስረከብ አለበት፡፡",
-   "clarify": "2026-12-23T14:00:00Z",
-   "sample": false,
-   "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
-  },
-  {
-   "id": "3a013251-ee03-4909-9f21-d40967e8e96d",
-   "ref": "AMSH-NCB-G-0067-2019-BID-Open",
-   "lot": "1",
-   "title": "Procurement of Medical Equipment and Supplies",
-   "desc": "Medical supplies*",
-   "entity": "Amanuel Mental Specialized Hospital",
-   "branch": "Purchasing Directorate",
-   "area": "other",
-   "cat": "other",
-   "kind": "tender",
-   "deadline": "2026-12-28T13:00:00Z",
-   "opening": "2026-12-28T14:00:00Z",
-   "invited": "2026-12-16T21:00:00Z",
-   "town": "ADDISABEBA",
-   "street": "ADDIS KETEMA WORDA 4",
-   "room": "71",
-   "phone": "+251910801532",
-   "email": "tsigez16@gmail.com",
-   "url": "https://production.egp.gov.et/egp/bids/all/tendering/3a013251-ee03-4909-9f21-d40967e8e96d/open",
-   "firstSeen": "2026-12-16T21:00:00Z",
-   "movedFrom": null,
-   "fee": 200.0,
-   "security": 20000.0,
-   "forms": [
-    "Letter from Small and Micro Enterprise",
-    "CPO",
-    "Bank Guarantee"
-   ],
-   "docs": [],
-   "terms": "The hospital has a right to cancel the Bid fully or partially",
-   "clarify": "2026-12-23T14:00:00Z",
-   "sample": false,
-   "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
-  },
   {
    "id": "a8aec78e-74e3-4b53-87e4-c0899ee9d3ce",
    "ref": "MOD-NCB-G-0869-2019-PUR",
@@ -148,7 +38,7 @@
    "clarify": "2026-12-24T08:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "2c7f8c36-460f-4a88-871e-249ce89099af",
@@ -185,7 +75,7 @@
    "clarify": "2026-12-23T21:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "cf6d7bb3-6248-40b9-9805-ebe6526a1abc",
@@ -221,7 +111,7 @@
    "clarify": "2026-12-29T06:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "7270440d-056c-48f0-8bca-9bf053d1ca6e",
@@ -255,7 +145,7 @@
    "clarify": "2026-12-22T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "01a8640d-7e90-4cff-9d82-084a97314e1d",
@@ -292,7 +182,7 @@
    "clarify": "2026-12-23T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "eccd899a-7b93-459f-9aa5-e5b40e3f88f6",
@@ -327,7 +217,7 @@
    "clarify": "2026-12-19T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "8cee0e3e-4a98-4d5b-ab0a-650babf8471c",
@@ -363,7 +253,7 @@
    "clarify": "2026-12-18T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "95a880bf-006c-4d71-87f7-e6b3c1fbac8e",
@@ -399,7 +289,7 @@
    "clarify": "2026-12-21T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "ca7012c8-ac17-47d0-a0ef-68ad2e6e55ae",
@@ -432,6 +322,37 @@
    "sample": true,
    "key": false,
    "detailAt": "2026-12-28T12:33:11Z"
+  },
+  {
+   "id": "a9320771-9f51-48d7-9e0b-bbf4ddf7a949",
+   "ref": "SSGI-NCB-NC-0046-2019-PUR",
+   "lot": "1",
+   "title": "Procurement of Uniforms",
+   "desc": "Purchase Requisition for Uniform Employees Sewing",
+   "entity": "Space Science and Geospatial Institute",
+   "branch": "Space Science and Geospatial Institute",
+   "area": "other",
+   "cat": "sewing",
+   "kind": "quote",
+   "deadline": "2026-12-30T05:30:00Z",
+   "opening": null,
+   "invited": "2026-12-28T05:30:00Z",
+   "town": "A.A",
+   "street": "Manlike Avenu",
+   "room": "1fllor",
+   "phone": "+25116218",
+   "email": "tsigemariamgezaha5@gmal.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/4e76eecd-37f7-43e6-87fc-94bb5df15c6a/open",
+   "fee": null,
+   "security": 0.0,
+   "forms": [],
+   "docs": [],
+   "terms": "the institution shall be cancelled the bid fully or partially",
+   "clarify": "2026-12-27T21:00:00Z",
+   "sample": false,
+   "key": false,
+   "detailAt": "2026-12-28T14:28:24Z",
+   "firstSeen": "2026-12-28T14:28:24Z"
   },
   {
    "id": "059e46a6-a347-45e8-a209-3428f8fc6cd4",
@@ -468,7 +389,44 @@
    "clarify": "2026-12-20T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
+  },
+  {
+   "id": "49fe25fc-687a-4675-8b6b-7dc7722df004",
+   "ref": "AmU-NCB-G-0316-2019-PUR",
+   "lot": "1",
+   "title": "Procurement of Uniforms",
+   "desc": "Procurement of Sport Materials for AMU Main Campus - 1 -",
+   "entity": "Arbaminch University",
+   "branch": "Procurement Admin Director",
+   "area": "south",
+   "cat": "sport",
+   "kind": "quote",
+   "deadline": "2026-12-30T07:00:00Z",
+   "opening": null,
+   "invited": "2026-12-28T13:35:00Z",
+   "town": "Arba Minch",
+   "street": "Arba Minch University Main Campus",
+   "room": "ሕ-263 B-MC-4531",
+   "phone": "+251920567766",
+   "email": "ppad@amu.edu.et",
+   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/af802d90-3929-4b97-bd55-47f515aaef4d/open",
+   "fee": null,
+   "security": 0.0,
+   "forms": [],
+   "docs": [
+    "Vat Registration Certificate",
+    "Valid Tax Clearance Certificate",
+    "Business Organization Registration Certificate",
+    "Other Documents",
+    "Valid Trade License"
+   ],
+   "terms": "ጥራቱንና የወቅቱን የገበያ ዋጋ ባገናዘበ መልኩ አሸናፊ የሆነ ድርጅት ያሸነፈበት ዕቃ በቀረበዉ ዝርዝር መግለጫ (Specification) መሰረት ጥራቱ በባለሙያ ሲረጋገጥ አርባ ምንጭ ዩኒቨርሲቲ ዋና ግቢ ዕቃ ግምጃ ቤት ገቢ መሆን ይኖርበታል፡፡\n አሸናፊ የሆነ ድርጅት የትራንስፖርት እና ጫኝ አዉራጅ ወጪ በመሸፈን አርባ ምንጭ ዩኒቨርሲቲ በማድረስ ማስረከብ ይኖርበታል፡፡\n የማይነበቡና ግልፅ ያልሆኑ መረጃዎችን ማቅረብ ከዉድድር ዉጪ ያደርጋል፡፡\n በ Egp Shoping የግዥ ዘዴ ጨረታ ወጥቶ ተወዳድሮ በተደጋጋሚ ጊዜ ያሸነፈና አዋርድ የተደረገለት ነገር ግን ለማቅረብ ፈቃደኛ ያልሆነ ተደዉሎ ስልኩን የማያነሳና ስልኩ ያልሰራ ተጫራች ቢኖር ከዉድድር ዉጪ ይደረጋል፡፡\n አሸናፊ የሆነ ደርጅት በቀረበዉ ዝርዝር መግለጫ (Specification) መሰረት የማቅረብ ግደታ አለበት፡፡\nማሳሰቢያ በተደጋጋሚ ያሸነፈበት አዋርድ ይያያዛል፡፡\n ተወዳዳሪ ድርጅት ሆኖ አሸንፎ እና አዋርድ ተደርጎሌት ያለማቅረብ አይቻልም፡፡ በዉድድሩም ባይተፍ ይመረጣል፡፡ እንደቀድመዉ በዝምታ የማይታለፍ በመሆኑ ተወዳዳሪ ድርጅቶች ዉድድር ዉስጥ ከመግባታቸዉ በፊት ለማቅረብ ሙሉ ፈቃደኛ መሆን ይኖርባቸዋል፡፡\n በዘርፉ ያልተሰማራበትን እና ያልታደሰ የንግድ ፈቃድ እና ታክስ ክሊራንስ በማቅረብ መወዳደር አይቻልም፡፡ ተወዳድሮ የተገኘ እና በግዥ በስራችን ላይ እንቅፋ የፈጠረ አስፈላጊዉ እርምጃ እንድወሰድበት ለፌዴራል ግዥ ኤጂንሲ የጥፋተኝነት ሪፖርት በማቅረብ እርምጃ እንድወሰድበት ዩኒቨርሲቲዉ ይገደዳል፡፡\n ዩኒቨርሲቲዉ የተሸለ መንገድ ካገኜ ጨረታዉን በሙሉም ሆነ በከፍል የመሰረዝ መብቱ የተጠበቀ ነዉ፡፡",
+   "clarify": "2026-12-30T07:00:00Z",
+   "sample": false,
+   "key": false,
+   "detailAt": "2026-12-28T14:28:24Z",
+   "firstSeen": "2026-12-28T14:28:24Z"
   },
   {
    "id": "aa48cd86-6f0c-48c9-84f2-0128c48250bb",
@@ -504,7 +462,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "ec57c7e3-5148-40ba-8ebb-7400e452e547",
@@ -539,7 +497,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "085db592-819c-47f7-9b39-a78e471edf6d",
@@ -575,7 +533,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "00932563-7958-4d37-8c85-1c6c9fd0576e",
@@ -611,7 +569,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "af14fbba-992a-4a07-9068-5b1ddd08cad9",
@@ -645,7 +603,7 @@
    "clarify": "2026-12-26T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "4e00f9af-9e5e-4339-85ec-9e134c0f0933",
@@ -681,7 +639,7 @@
    "clarify": "2026-12-26T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "71bca3bc-edb8-4cdf-ae4e-9a688996af6f",
@@ -716,7 +674,7 @@
    "clarify": "2026-12-26T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "7d33ee2b-89e3-44af-91e4-78265f39147c",
@@ -752,7 +710,7 @@
    "clarify": "2026-12-18T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "e01da1e0-c0ab-468d-8ed6-624d6ba8acc6",
@@ -788,7 +746,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "3e1281dd-fa6c-4c7b-8678-2cfda085ad4d",
@@ -823,7 +781,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "1cbe827c-21b4-4f39-8c40-d60223f89f78",
@@ -860,7 +818,7 @@
    "clarify": "2026-12-27T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "75c4e037-73ff-445f-a98d-bbb7a3282bd2",
@@ -896,7 +854,7 @@
    "clarify": "2026-12-27T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "40dfc42c-2c43-49e1-8ebd-2d8904d7da1f",
@@ -932,7 +890,7 @@
    "clarify": "2026-12-15T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "8519fec0-f02c-40ce-bc84-68c17fd83a80",
@@ -968,7 +926,7 @@
    "clarify": "2026-12-27T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "418c801a-eb5f-4b0d-93ca-69aa652b6ae9",
@@ -1004,7 +962,7 @@
    "clarify": "2026-12-26T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "41990657-ca9c-4794-8b91-92f2a7ce5e12",
@@ -1040,7 +998,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "f70a03a6-3183-4311-a1ac-4e733bff0f74",
@@ -1075,7 +1033,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "9deae8bf-cd4c-477b-acd6-c5212a9759e2",
@@ -1112,7 +1070,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "4ece977c-f213-43b3-baa1-86cf73cd5690",
@@ -1149,7 +1107,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "f94e8028-fd56-4895-ba66-d810b487c352",
@@ -1184,7 +1142,7 @@
    "clarify": "2026-12-27T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "86d4063a-bc33-45f0-82c2-2196ea748aba",
@@ -1219,7 +1177,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "334014cf-8790-47d0-aa50-89e369fac479",
@@ -1255,7 +1213,7 @@
    "clarify": "2026-12-22T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "e80d954d-e3ab-419f-817a-b5d64da3428c",
@@ -1290,7 +1248,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "4a2f0429-b5a5-466c-b528-ac13dd3e10a2",
@@ -1326,7 +1284,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "d6aaac9c-b854-4af3-a755-e6a2ee9bc6aa",
@@ -1360,7 +1318,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "6ab78a65-1e64-4620-a7bf-c620282f0fb2",
@@ -1395,7 +1353,7 @@
    "clarify": "2026-12-30T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "85dc3a5c-353e-4382-b06f-af960fee0717",
@@ -1429,7 +1387,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "56e37f74-12c1-4ad1-a8bd-412fd9eeb1af",
@@ -1464,7 +1422,7 @@
    "clarify": "2026-12-26T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "7d87b987-b298-4c12-833c-e2612b5c5929",
@@ -1499,7 +1457,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "af636425-ce45-4631-8f47-0be8bba92a7a",
@@ -1534,7 +1492,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "62505916-8ad3-4ef2-bba3-c31ea18c1172",
@@ -1569,7 +1527,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "7037cfdf-3fb9-445a-96b7-3bed9e630c20",
@@ -1638,7 +1596,42 @@
    "clarify": "2027-01-01T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
+  },
+  {
+   "id": "53251d5d-0667-4846-aff6-7705de1f4ba8",
+   "ref": "AADCWB-NCB-G-0024-2019-BID-Open",
+   "lot": "1",
+   "title": "Procurement of Uniforms",
+   "desc": "lot 17 PROCURUMENT OF SAFTY SHOES",
+   "entity": "Addis Ababa Design and Construction Work Bureau",
+   "branch": "Directorate of procurement and property management",
+   "area": "other",
+   "cat": "shoes",
+   "kind": "tender",
+   "deadline": "2027-01-07T07:00:00Z",
+   "opening": "2027-01-07T08:00:00Z",
+   "invited": "2026-12-27T21:00:00Z",
+   "town": "AA",
+   "street": "AA",
+   "room": "11//04",
+   "phone": "+251111541475",
+   "email": "titon@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/tendering/53251d5d-0667-4846-aff6-7705de1f4ba8/open",
+   "fee": 0.0,
+   "security": 20000.0,
+   "forms": [
+    "Letter from Small and Micro Enterprise",
+    "Bank Guarantee",
+    "CPO"
+   ],
+   "docs": [],
+   "terms": "መ/ቤቱ ጨረታውን በሙሉ ወይም በከፊል የመሰረዝ መብቱ በህግ የተጠበቀ ነው፡፡ ተጫራቾች የጨረታ ማስከበሪያ (CPO) እና ናሙና (sample) ጨረታው ከመዘጋቱ በፊት በአካል ማቅረብ ግዴታ አለባቸው እንዲሁም ተጫራቾች ጨረታው በሚከፈትበት ጊዜ Private key ጨረታው ከተከፈተበት ሰዓት ጀምሮ በ 1 ሰዓት ውስጥ መላክ አለባቸው በወቅቱ ያልላከ ከውድድር ያሰረዛል እንዲሁም በሰዓቱ ላልላከ ተጫራች ስልክ ደውለን Private key ላኩ የማንል መሆኑን በጥብቅ የምናሳስብ መሆኑን እንገልጻለን",
+   "clarify": "2027-01-01T14:00:00Z",
+   "sample": true,
+   "key": true,
+   "detailAt": "2026-12-28T14:28:24Z",
+   "firstSeen": "2026-12-28T14:28:24Z"
   },
   {
    "id": "ce5e31c6-8f96-424e-9401-34c8f937ab58",
@@ -1674,7 +1667,7 @@
    "clarify": "2027-01-04T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "1cf048f9-be31-408b-af64-6d9986bffeba",
@@ -1709,7 +1702,7 @@
    "clarify": "2026-12-31T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "208c3f84-3f4d-4c78-bddf-549fb56f7b6c",
@@ -1744,7 +1737,7 @@
    "clarify": "2027-01-02T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "f635ebcc-915e-4a60-aef9-19fb491a6faa",
@@ -1781,10 +1774,123 @@
    "clarify": "2026-02-26T03:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-28T00:45:32Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   }
  ],
  "closed": [
+  {
+   "id": "029afc44-e785-48a3-a0e1-5c61398059f9",
+   "ref": "SPHMMC-NCB-G-0575-2019-PUR",
+   "lot": "1",
+   "title": "Procurement of Uniforms",
+   "desc": "Procurement of D4D Dolfin",
+   "entity": "St. Paul's Hospital Millennium Medical College",
+   "branch": "Procurement Executive",
+   "area": "other",
+   "cat": "uniform",
+   "kind": "quote",
+   "deadline": "2026-12-28T13:00:00Z",
+   "opening": null,
+   "invited": "2026-12-21T05:30:00Z",
+   "town": "Addis Ababa",
+   "street": "Swaziland",
+   "room": "97",
+   "phone": "+251112763531",
+   "email": "deribetesfaye1976@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/fb16f407-8927-4a0d-a12a-b6c99d43200b/open",
+   "firstSeen": "2026-12-21T05:30:00Z",
+   "movedFrom": "2026-12-28T08:30:00Z",
+   "fee": null,
+   "security": 0.0,
+   "forms": [],
+   "docs": [
+    "Valid Trade License",
+    "Vat Registration Certificate",
+    "Valid Tax Clearance Certificate",
+    "Business Organization Registration Certificate"
+   ],
+   "terms": "SPHMMC has The Right to cancel fully or Partially The RFQ",
+   "clarify": "2026-12-21T21:00:00Z",
+   "sample": false,
+   "key": false,
+   "detailAt": "2026-12-28T08:31:44Z",
+   "withdrawn": false
+  },
+  {
+   "id": "5b9f1c32-4e40-4823-9cc5-8d40ed06b6f0",
+   "ref": "MEU-NCB-G-0056-2019-BID-Open-Re-bid",
+   "lot": "1",
+   "title": "Procurement of Educational Materials",
+   "desc": "Procurement of Sport Science Materials fixed and consumable 2",
+   "entity": "Mettu University",
+   "branch": "",
+   "area": "other",
+   "cat": "sport",
+   "kind": "tender",
+   "deadline": "2026-12-28T13:00:00Z",
+   "opening": "2026-12-28T14:00:00Z",
+   "invited": "2026-12-16T21:00:00Z",
+   "town": "Mattu",
+   "street": "South West",
+   "room": "Abbabor building",
+   "phone": "+251932002533",
+   "email": "yekabagetnet2024@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/tendering/5b9f1c32-4e40-4823-9cc5-8d40ed06b6f0/open",
+   "firstSeen": "2026-12-16T21:00:00Z",
+   "movedFrom": null,
+   "fee": 300.0,
+   "security": 100000.0,
+   "forms": [
+    "Bank/Wire Transfer",
+    "Bank Guarantee",
+    "Letter from Small and Micro Enterprise",
+    "CPO"
+   ],
+   "docs": [],
+   "terms": "ጨረታ ማስከበሪያ 100,000 (አንድ መቶ ሺህ ብር) መቅረብ አለበት ፡፡ ዩኒቨርሲቲዉ ጨረታዉን በከፊል ወይም ሙሉ በሙሉ የመሰረዝ መብቱ የተጠበቀ ነው፡፡ አሸናፊው ድርጅት ያሸነፈበትን ዕቃዉን እስከ ተቋሙ ድረስ በማቅረብ ማስረከብ አለበት፡፡",
+   "clarify": "2026-12-23T14:00:00Z",
+   "sample": false,
+   "key": false,
+   "detailAt": "2026-12-28T00:45:32Z",
+   "withdrawn": false
+  },
+  {
+   "id": "3a013251-ee03-4909-9f21-d40967e8e96d",
+   "ref": "AMSH-NCB-G-0067-2019-BID-Open",
+   "lot": "1",
+   "title": "Procurement of Medical Equipment and Supplies",
+   "desc": "Medical supplies*",
+   "entity": "Amanuel Mental Specialized Hospital",
+   "branch": "Purchasing Directorate",
+   "area": "other",
+   "cat": "other",
+   "kind": "tender",
+   "deadline": "2026-12-28T13:00:00Z",
+   "opening": "2026-12-28T14:00:00Z",
+   "invited": "2026-12-16T21:00:00Z",
+   "town": "ADDISABEBA",
+   "street": "ADDIS KETEMA WORDA 4",
+   "room": "71",
+   "phone": "+251910801532",
+   "email": "tsigez16@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/tendering/3a013251-ee03-4909-9f21-d40967e8e96d/open",
+   "firstSeen": "2026-12-16T21:00:00Z",
+   "movedFrom": null,
+   "fee": 200.0,
+   "security": 20000.0,
+   "forms": [
+    "Letter from Small and Micro Enterprise",
+    "CPO",
+    "Bank Guarantee"
+   ],
+   "docs": [],
+   "terms": "The hospital has a right to cancel the Bid fully or partially",
+   "clarify": "2026-12-23T14:00:00Z",
+   "sample": false,
+   "key": false,
+   "detailAt": "2026-12-28T00:45:32Z",
+   "withdrawn": false
+  },
   {
    "id": "9dae9ade-0187-4f04-bcf8-f40eaad5e57d",
    "ref": "WSU-NCB-G-0056-2019-PUR",
