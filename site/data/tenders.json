@@ -1,7 +1,7 @@
 {
- "checkedAt": "2026-12-28T14:28:24Z",
+ "checkedAt": "2026-12-28T16:28:14Z",
  "starter": false,
- "totalOpen": 502,
+ "totalOpen": 501,
  "tenders": [
   {
    "id": "a8aec78e-74e3-4b53-87e4-c0899ee9d3ce",
@@ -343,6 +343,8 @@
    "phone": "+25116218",
    "email": "tsigemariamgezaha5@gmal.com",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/4e76eecd-37f7-43e6-87fc-94bb5df15c6a/open",
+   "firstSeen": "2026-12-28T14:28:24Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -351,8 +353,7 @@
    "clarify": "2026-12-27T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-28T14:28:24Z",
-   "firstSeen": "2026-12-28T14:28:24Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "059e46a6-a347-45e8-a209-3428f8fc6cd4",
@@ -411,6 +412,8 @@
    "phone": "+251920567766",
    "email": "ppad@amu.edu.et",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/af802d90-3929-4b97-bd55-47f515aaef4d/open",
+   "firstSeen": "2026-12-28T14:28:24Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -425,8 +428,7 @@
    "clarify": "2026-12-30T07:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-28T14:28:24Z",
-   "firstSeen": "2026-12-28T14:28:24Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "aa48cd86-6f0c-48c9-84f2-0128c48250bb",
@@ -1618,6 +1620,8 @@
    "phone": "+251111541475",
    "email": "titon@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/53251d5d-0667-4846-aff6-7705de1f4ba8/open",
+   "firstSeen": "2026-12-28T14:28:24Z",
+   "movedFrom": null,
    "fee": 0.0,
    "security": 20000.0,
    "forms": [
@@ -1630,8 +1634,7 @@
    "clarify": "2027-01-01T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-28T14:28:24Z",
-   "firstSeen": "2026-12-28T14:28:24Z"
+   "detailAt": "2026-12-28T14:28:24Z"
   },
   {
    "id": "ce5e31c6-8f96-424e-9401-34c8f937ab58",
