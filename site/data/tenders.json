@@ -1,45 +1,8 @@
 {
- "checkedAt": "2026-12-29T04:38:34Z",
+ "checkedAt": "2026-12-29T06:36:22Z",
  "starter": false,
- "totalOpen": 493,
+ "totalOpen": 489,
  "tenders": [
-  {
-   "id": "2c7f8c36-460f-4a88-871e-249ce89099af",
-   "ref": "HUU-NCB-G-0945-2019-PUR",
-   "lot": "1",
-   "title": "Procurement of Uniforms",
-   "desc": "procurement of uniform (የስፖርት ትጥቅ)CMHS",
-   "entity": "Hawassa University",
-   "branch": "College of Medicine and Health Sciences",
-   "area": "south",
-   "cat": "sport",
-   "kind": "quote",
-   "deadline": "2026-12-29T05:30:00Z",
-   "opening": null,
-   "invited": "2026-12-24T05:30:00Z",
-   "town": "Hawassa",
-   "street": "Referral",
-   "room": "317",
-   "phone": "+251916834890",
-   "email": "wondemagengn@hu.edu.et",
-   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/6f115123-02cb-493a-964e-c5613937926e/open",
-   "firstSeen": "2026-12-24T05:30:00Z",
-   "movedFrom": null,
-   "fee": null,
-   "security": 0.0,
-   "forms": [],
-   "docs": [
-    "Valid Trade License",
-    "Vat Registration Certificate",
-    "Valid Tax Clearance Certificate",
-    "Business Organization Registration Certificate"
-   ],
-   "terms": "The Procuring Entity shall have the right to cancel the whole or partial of the quotation (Bid). The winner supplier shall deliver the goods at Hawassa University Collage of Medicine and health sciences the payment shall be after the delivery, evaluation & financial process. Each Bidder shall bring Sample before Bid Opening date to Hawassa University College of Medicine and health sciences Procurement Office.",
-   "clarify": "2026-12-23T21:00:00Z",
-   "sample": true,
-   "key": false,
-   "detailAt": "2026-12-29T02:41:18Z"
-  },
   {
    "id": "cf6d7bb3-6248-40b9-9805-ebe6526a1abc",
    "ref": "EHA-NCB-NC-0026-2019-PUR",
@@ -108,7 +71,7 @@
    "clarify": "2026-12-22T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-28T14:28:24Z"
+   "detailAt": "2026-12-29T06:36:22Z"
   },
   {
    "id": "01a8640d-7e90-4cff-9d82-084a97314e1d",
@@ -180,7 +143,7 @@
    "clarify": "2026-12-19T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-28T14:28:24Z"
+   "detailAt": "2026-12-29T06:36:22Z"
   },
   {
    "id": "8cee0e3e-4a98-4d5b-ab0a-650babf8471c",
@@ -252,7 +215,7 @@
    "clarify": "2026-12-21T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-28T14:28:24Z"
+   "detailAt": "2026-12-29T06:36:22Z"
   },
   {
    "id": "ca7012c8-ac17-47d0-a0ef-68ad2e6e55ae",
@@ -462,7 +425,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-28T14:28:24Z"
+   "detailAt": "2026-12-29T06:36:22Z"
   },
   {
    "id": "085db592-819c-47f7-9b39-a78e471edf6d",
@@ -535,6 +498,42 @@
    "sample": true,
    "key": true,
    "detailAt": "2026-12-29T02:41:18Z"
+  },
+  {
+   "id": "6d15eb95-2c45-4eb0-9381-d8d47ecb5165",
+   "ref": "MOD-NCB-G-0889-2019-PUR",
+   "lot": "1",
+   "title": "Procurement of Spare Parts",
+   "desc": "Sweat Proof Car Seat Cover and Car Steering Wheel Cover",
+   "entity": "Ministry of Defense",
+   "branch": "Peacekeeping Center Contigent Training School",
+   "area": "other",
+   "cat": "vehicle",
+   "kind": "quote",
+   "deadline": "2026-12-31T05:30:00Z",
+   "opening": null,
+   "invited": "2026-12-29T05:30:00Z",
+   "town": "HURSO",
+   "street": "HURSO",
+   "room": "aground r.no 26",
+   "phone": "+251254470115",
+   "email": "mulugetaayenew348@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/30007437-215e-43c8-981c-392aad118c30/open",
+   "fee": null,
+   "security": 0.0,
+   "forms": [],
+   "docs": [
+    "Valid Trade License",
+    "Vat Registration Certificate",
+    "Business Organization Registration Certificate",
+    "Other Documents"
+   ],
+   "terms": "1 ማንኛውም ተጫራች አሸናፊ መሆኑ ከተረጋገጠ እስከ መስሪያ ቤቱ ማለትም ድሬደዋ አካቢቢ የሚገኘው በሰላም ማስከበር ማዕከል የኮንቲጀንት ማሰልጠኛ ት/ቤት ሁርሶ ያስረክባል::\n2. መስሪያ ቤቱ የተሻለ ዘዴ/አማራጭ/ካገኘ ጨረታውን ሙሉ በሙሉ ወይም በከፊል የመሰረዝ መብቱ የተጠበቀ ነው፡፡",
+   "clarify": "2026-12-29T21:00:00Z",
+   "sample": false,
+   "key": false,
+   "detailAt": "2026-12-29T06:36:22Z",
+   "firstSeen": "2026-12-29T06:36:22Z"
   },
   {
    "id": "af14fbba-992a-4a07-9068-5b1ddd08cad9",
@@ -639,7 +638,7 @@
    "clarify": "2026-12-26T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2026-12-28T14:28:24Z"
+   "detailAt": "2026-12-29T06:36:22Z"
   },
   {
    "id": "7d33ee2b-89e3-44af-91e4-78265f39147c",
@@ -746,7 +745,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-28T14:28:24Z"
+   "detailAt": "2026-12-29T06:36:22Z"
   },
   {
    "id": "1cbe827c-21b4-4f39-8c40-d60223f89f78",
@@ -998,7 +997,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-28T14:28:24Z"
+   "detailAt": "2026-12-29T06:36:22Z"
   },
   {
    "id": "9deae8bf-cd4c-477b-acd6-c5212a9759e2",
@@ -1107,7 +1106,7 @@
    "clarify": "2026-12-27T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-28T14:28:24Z"
+   "detailAt": "2026-12-29T06:36:22Z"
   },
   {
    "id": "86d4063a-bc33-45f0-82c2-2196ea748aba",
@@ -1213,7 +1212,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2026-12-28T14:28:24Z"
+   "detailAt": "2026-12-29T06:36:22Z"
   },
   {
    "id": "4a2f0429-b5a5-466c-b528-ac13dd3e10a2",
@@ -1249,7 +1248,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-28T14:28:24Z"
+   "detailAt": "2026-12-29T06:36:22Z"
   },
   {
    "id": "d6aaac9c-b854-4af3-a755-e6a2ee9bc6aa",
@@ -1283,7 +1282,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-28T14:28:24Z"
+   "detailAt": "2026-12-29T06:36:22Z"
   },
   {
    "id": "6ab78a65-1e64-4620-a7bf-c620282f0fb2",
@@ -1387,7 +1386,7 @@
    "clarify": "2026-12-26T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-28T14:28:24Z"
+   "detailAt": "2026-12-29T06:36:22Z"
   },
   {
    "id": "7d87b987-b298-4c12-833c-e2612b5c5929",
@@ -1457,7 +1456,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-28T14:28:24Z"
+   "detailAt": "2026-12-29T06:36:22Z"
   },
   {
    "id": "62505916-8ad3-4ef2-bba3-c31ea18c1172",
@@ -1527,7 +1526,7 @@
    "clarify": "2027-01-01T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-28T10:27:15Z"
+   "detailAt": "2026-12-29T06:36:22Z"
   },
   {
    "id": "2fd65fa4-8f7c-4834-9856-949160c19ce9",
@@ -1597,7 +1596,7 @@
    "clarify": "2027-01-01T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-28T14:28:24Z"
+   "detailAt": "2026-12-29T06:36:22Z"
   },
   {
    "id": "ce5e31c6-8f96-424e-9401-34c8f937ab58",
@@ -1668,7 +1667,7 @@
    "clarify": "2026-12-31T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2026-12-28T14:28:24Z"
+   "detailAt": "2026-12-29T06:36:22Z"
   },
   {
    "id": "208c3f84-3f4d-4c78-bddf-549fb56f7b6c",
@@ -1703,7 +1702,7 @@
    "clarify": "2027-01-02T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2026-12-28T14:28:24Z"
+   "detailAt": "2026-12-29T06:36:22Z"
   },
   {
    "id": "f635ebcc-915e-4a60-aef9-19fb491a6faa",
@@ -1744,6 +1743,44 @@
   }
  ],
  "closed": [
+  {
+   "id": "2c7f8c36-460f-4a88-871e-249ce89099af",
+   "ref": "HUU-NCB-G-0945-2019-PUR",
+   "lot": "1",
+   "title": "Procurement of Uniforms",
+   "desc": "procurement of uniform (የስፖርት ትጥቅ)CMHS",
+   "entity": "Hawassa University",
+   "branch": "College of Medicine and Health Sciences",
+   "area": "south",
+   "cat": "sport",
+   "kind": "quote",
+   "deadline": "2026-12-29T05:30:00Z",
+   "opening": null,
+   "invited": "2026-12-24T05:30:00Z",
+   "town": "Hawassa",
+   "street": "Referral",
+   "room": "317",
+   "phone": "+251916834890",
+   "email": "wondemagengn@hu.edu.et",
+   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/6f115123-02cb-493a-964e-c5613937926e/open",
+   "firstSeen": "2026-12-24T05:30:00Z",
+   "movedFrom": null,
+   "fee": null,
+   "security": 0.0,
+   "forms": [],
+   "docs": [
+    "Valid Trade License",
+    "Vat Registration Certificate",
+    "Valid Tax Clearance Certificate",
+    "Business Organization Registration Certificate"
+   ],
+   "terms": "The Procuring Entity shall have the right to cancel the whole or partial of the quotation (Bid). The winner supplier shall deliver the goods at Hawassa University Collage of Medicine and health sciences the payment shall be after the delivery, evaluation & financial process. Each Bidder shall bring Sample before Bid Opening date to Hawassa University College of Medicine and health sciences Procurement Office.",
+   "clarify": "2026-12-23T21:00:00Z",
+   "sample": true,
+   "key": false,
+   "detailAt": "2026-12-29T02:41:18Z",
+   "withdrawn": false
+  },
   {
    "id": "a8aec78e-74e3-4b53-87e4-c0899ee9d3ce",
    "ref": "MOD-NCB-G-0869-2019-PUR",
