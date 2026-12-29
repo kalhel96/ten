@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-29T18:31:38Z",
+ "checkedAt": "2026-12-29T20:27:19Z",
  "starter": false,
  "totalOpen": 523,
  "tenders": [
@@ -179,7 +179,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-29T06:36:22Z"
+   "detailAt": "2026-12-29T20:27:19Z"
   },
   {
    "id": "085db592-819c-47f7-9b39-a78e471edf6d",
@@ -237,6 +237,8 @@
    "phone": "+251115159237",
    "email": "nala@nal.gov.et",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/3bc039b8-8f82-43ff-add1-f1ae73ecfb66/open",
+   "firstSeen": "2026-12-29T18:31:38Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -245,8 +247,7 @@
    "clarify": "2026-12-24T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z",
-   "firstSeen": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-29T18:31:38Z"
   },
   {
    "id": "68c30487-fa98-4ea9-8d44-a3b4f19e4547",
@@ -268,7 +269,8 @@
    "phone": "+251912012703",
    "email": "medintgap@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/cc50f71d-e870-4d6b-8e5e-74474ff58b44/open",
-   "firstSeen": "2026-12-29T18:31:38Z"
+   "firstSeen": "2026-12-29T18:31:38Z",
+   "movedFrom": null
   },
   {
    "id": "e8f2a867-38b7-486f-9d8e-a90fa648ca61",
@@ -290,7 +292,8 @@
    "phone": "+251912012703",
    "email": "medintgap@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/384b17fe-8918-467c-b8e7-12603f6015ea/open",
-   "firstSeen": "2026-12-29T18:31:38Z"
+   "firstSeen": "2026-12-29T18:31:38Z",
+   "movedFrom": null
   },
   {
    "id": "00932563-7958-4d37-8c85-1c6c9fd0576e",
@@ -348,6 +351,8 @@
    "phone": "+251114621731",
    "email": "mormto3@gamil.com",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/7b2d8f6a-58fc-4edd-9862-eea299dcacc7/open",
+   "firstSeen": "2026-12-29T18:31:38Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -361,8 +366,7 @@
    "clarify": "2026-12-29T12:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z",
-   "firstSeen": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-29T18:31:38Z"
   },
   {
    "id": "87a59b06-f852-469d-a440-bb7048598d1b",
@@ -384,6 +388,8 @@
    "phone": "+251112362538",
    "email": "kumela.jaleta@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/9b1d66be-e5b1-486c-b7d6-e67c69446fe4/open",
+   "firstSeen": "2026-12-29T18:31:38Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -396,8 +402,7 @@
    "clarify": "2026-12-28T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z",
-   "firstSeen": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-29T18:31:38Z"
   },
   {
    "id": "3ed19a49-d74d-40ed-860d-b04bbfb61ec6",
@@ -419,6 +424,8 @@
    "phone": "+251462212647",
    "email": "ppmd@hu.edu.et",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/de7413f1-935b-410d-88a6-0cf61fca3455/open",
+   "firstSeen": "2026-12-29T18:31:38Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -432,8 +439,7 @@
    "clarify": "2026-12-22T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z",
-   "firstSeen": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-29T18:31:38Z"
   },
   {
    "id": "6d15eb95-2c45-4eb0-9381-d8d47ecb5165",
@@ -470,7 +476,7 @@
    "clarify": "2026-12-29T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-29T06:36:22Z"
+   "detailAt": "2026-12-29T20:27:19Z"
   },
   {
    "id": "af14fbba-992a-4a07-9068-5b1ddd08cad9",
@@ -575,7 +581,7 @@
    "clarify": "2026-12-26T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2026-12-29T06:36:22Z"
+   "detailAt": "2026-12-29T20:27:19Z"
   },
   {
    "id": "7d33ee2b-89e3-44af-91e4-78265f39147c",
@@ -682,7 +688,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-29T06:36:22Z"
+   "detailAt": "2026-12-29T20:27:19Z"
   },
   {
    "id": "1cbe827c-21b4-4f39-8c40-d60223f89f78",
@@ -934,7 +940,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-29T06:36:22Z"
+   "detailAt": "2026-12-29T20:27:19Z"
   },
   {
    "id": "9deae8bf-cd4c-477b-acd6-c5212a9759e2",
@@ -1043,7 +1049,7 @@
    "clarify": "2026-12-27T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-29T06:36:22Z"
+   "detailAt": "2026-12-29T20:27:19Z"
   },
   {
    "id": "86d4063a-bc33-45f0-82c2-2196ea748aba",
@@ -1149,7 +1155,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2026-12-29T06:36:22Z"
+   "detailAt": "2026-12-29T20:27:19Z"
   },
   {
    "id": "4a2f0429-b5a5-466c-b528-ac13dd3e10a2",
@@ -1185,7 +1191,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-29T06:36:22Z"
+   "detailAt": "2026-12-29T20:27:19Z"
   },
   {
    "id": "d6aaac9c-b854-4af3-a755-e6a2ee9bc6aa",
@@ -1219,7 +1225,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-29T06:36:22Z"
+   "detailAt": "2026-12-29T20:27:19Z"
   },
   {
    "id": "6ab78a65-1e64-4620-a7bf-c620282f0fb2",
@@ -1323,7 +1329,7 @@
    "clarify": "2026-12-26T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-29T06:36:22Z"
+   "detailAt": "2026-12-29T20:27:19Z"
   },
   {
    "id": "7d87b987-b298-4c12-833c-e2612b5c5929",
@@ -1393,7 +1399,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-29T06:36:22Z"
+   "detailAt": "2026-12-29T20:27:19Z"
   },
   {
    "id": "62505916-8ad3-4ef2-bba3-c31ea18c1172",
@@ -1463,7 +1469,7 @@
    "clarify": "2027-01-01T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-29T06:36:22Z"
+   "detailAt": "2026-12-29T20:27:19Z"
   },
   {
    "id": "2fd65fa4-8f7c-4834-9856-949160c19ce9",
@@ -1519,6 +1525,8 @@
    "phone": "+251912605236",
    "email": "tefe@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/adbc3e02-27aa-409b-9950-478edfe82cd7/open",
+   "firstSeen": "2026-12-29T18:31:38Z",
+   "movedFrom": null,
    "fee": 0.0,
    "security": 50000.0,
    "forms": [
@@ -1529,8 +1537,7 @@
    "clarify": "2027-01-02T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z",
-   "firstSeen": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-29T18:31:38Z"
   },
   {
    "id": "53251d5d-0667-4846-aff6-7705de1f4ba8",
@@ -1566,7 +1573,7 @@
    "clarify": "2027-01-01T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-29T06:36:22Z"
+   "detailAt": "2026-12-29T20:27:19Z"
   },
   {
    "id": "be094f66-2702-409c-bdd0-719565925fed",
@@ -1588,6 +1595,8 @@
    "phone": "+25122240417",
    "email": "awashcustoms0@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/be094f66-2702-409c-bdd0-719565925fed/open",
+   "firstSeen": "2026-12-29T18:31:38Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 20000.0,
    "forms": [
@@ -1599,8 +1608,7 @@
    "clarify": "2027-01-02T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z",
-   "firstSeen": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-29T18:31:38Z"
   },
   {
    "id": "ce5e31c6-8f96-424e-9401-34c8f937ab58",
@@ -1671,7 +1679,7 @@
    "clarify": "2026-12-31T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2026-12-29T06:36:22Z"
+   "detailAt": "2026-12-29T20:27:19Z"
   },
   {
    "id": "208c3f84-3f4d-4c78-bddf-549fb56f7b6c",
@@ -1706,7 +1714,7 @@
    "clarify": "2027-01-02T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2026-12-29T06:36:22Z"
+   "detailAt": "2026-12-29T20:27:19Z"
   },
   {
    "id": "f635ebcc-915e-4a60-aef9-19fb491a6faa",
