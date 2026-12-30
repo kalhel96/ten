@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-30T20:26:22Z",
+ "checkedAt": "2026-12-30T22:27:24Z",
  "starter": false,
  "totalOpen": 561,
  "tenders": [
@@ -38,7 +38,7 @@
    "clarify": "2026-12-29T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-30T08:30:40Z"
+   "detailAt": "2026-12-30T22:27:24Z"
   },
   {
    "id": "5028b773-ad04-4930-9b6b-e7e8477ad895",
@@ -179,7 +179,7 @@
    "clarify": "2026-12-26T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2026-12-30T08:30:40Z"
+   "detailAt": "2026-12-30T22:27:24Z"
   },
   {
    "id": "7d33ee2b-89e3-44af-91e4-78265f39147c",
@@ -251,7 +251,7 @@
    "clarify": "2026-12-28T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-30T08:30:40Z"
+   "detailAt": "2026-12-30T22:27:24Z"
   },
   {
    "id": "26fa159e-6980-4e79-b9ce-37951beb08cc",
@@ -396,7 +396,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-30T08:30:40Z"
+   "detailAt": "2026-12-30T22:27:24Z"
   },
   {
    "id": "a23bfe82-8779-473e-b225-52e710a38fe1",
@@ -799,7 +799,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-30T08:30:40Z"
+   "detailAt": "2026-12-30T22:27:24Z"
   },
   {
    "id": "9deae8bf-cd4c-477b-acd6-c5212a9759e2",
@@ -908,7 +908,7 @@
    "clarify": "2026-12-27T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-30T08:30:40Z"
+   "detailAt": "2026-12-30T22:27:24Z"
   },
   {
    "id": "86d4063a-bc33-45f0-82c2-2196ea748aba",
@@ -1014,7 +1014,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2026-12-30T08:30:40Z"
+   "detailAt": "2026-12-30T22:27:24Z"
   },
   {
    "id": "4a2f0429-b5a5-466c-b528-ac13dd3e10a2",
@@ -1050,7 +1050,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T08:30:40Z"
+   "detailAt": "2026-12-30T22:27:24Z"
   },
   {
    "id": "d6aaac9c-b854-4af3-a755-e6a2ee9bc6aa",
@@ -1084,7 +1084,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-30T08:30:40Z"
+   "detailAt": "2026-12-30T22:27:24Z"
   },
   {
    "id": "085db592-819c-47f7-9b39-a78e471edf6d",
@@ -1120,7 +1120,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T08:30:40Z"
+   "detailAt": "2026-12-30T22:27:24Z"
   },
   {
    "id": "6ab78a65-1e64-4620-a7bf-c620282f0fb2",
@@ -1330,7 +1330,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T08:30:40Z"
+   "detailAt": "2026-12-30T22:27:24Z"
   },
   {
    "id": "62505916-8ad3-4ef2-bba3-c31ea18c1172",
@@ -1400,7 +1400,7 @@
    "clarify": "2027-01-01T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-30T08:30:40Z"
+   "detailAt": "2026-12-30T22:27:24Z"
   },
   {
    "id": "2fd65fa4-8f7c-4834-9856-949160c19ce9",
@@ -1504,7 +1504,7 @@
    "clarify": "2027-01-01T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-30T08:30:40Z"
+   "detailAt": "2026-12-30T22:27:24Z"
   },
   {
    "id": "d49bfc6c-1223-4067-865b-fc4df1bf6c31",
@@ -1540,7 +1540,7 @@
    "clarify": "2027-01-03T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T08:30:40Z"
+   "detailAt": "2026-12-30T22:27:24Z"
   },
   {
    "id": "be094f66-2702-409c-bdd0-719565925fed",
@@ -1716,7 +1716,7 @@
    "clarify": "2027-01-04T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T08:30:40Z"
+   "detailAt": "2026-12-30T22:27:24Z"
   },
   {
    "id": "ce5e31c6-8f96-424e-9401-34c8f937ab58",
@@ -1787,7 +1787,7 @@
    "clarify": "2026-12-31T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2026-12-30T08:30:40Z"
+   "detailAt": "2026-12-30T22:27:24Z"
   },
   {
    "id": "f9e1945b-fae7-4dee-8fcc-65c1134d37d4",
@@ -1892,7 +1892,7 @@
    "clarify": "2027-01-02T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2026-12-30T08:30:40Z"
+   "detailAt": "2026-12-30T22:27:24Z"
   },
   {
    "id": "80a7aa18-7eef-4fa7-b8c6-539798ee4331",
