@@ -1,7 +1,7 @@
 {
- "checkedAt": "2026-12-30T08:30:40Z",
+ "checkedAt": "2026-12-30T10:27:40Z",
  "starter": false,
- "totalOpen": 525,
+ "totalOpen": 530,
  "tenders": [
   {
    "id": "01f699e1-fda3-424b-add4-35c9cd23c9b0",
@@ -461,6 +461,8 @@
    "phone": "+251116195037",
    "email": "Menberenati@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/c0b8925e-c381-42cd-8b7d-73c9838fc168/open",
+   "firstSeen": "2026-12-30T08:30:40Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -473,8 +475,78 @@
    "clarify": "2026-12-28T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-30T08:30:40Z",
-   "firstSeen": "2026-12-30T08:30:40Z"
+   "detailAt": "2026-12-30T08:30:40Z"
+  },
+  {
+   "id": "26fa159e-6980-4e79-b9ce-37951beb08cc",
+   "ref": "NISS-NCB-G-0068-2019-PUR",
+   "lot": "1",
+   "title": "Procurement of Spare Parts",
+   "desc": "የታፒሰሪ የስፌት መኪና መርፌ & ክር",
+   "entity": "National Intelligence and Security Service",
+   "branch": "National Intelligence and Security Service",
+   "area": "other",
+   "cat": "sewing",
+   "kind": "quote",
+   "deadline": "2026-12-31T08:30:00Z",
+   "opening": null,
+   "invited": "2026-11-09T05:30:00Z",
+   "town": "Addis Ababa",
+   "street": "Kebena shell",
+   "room": "03",
+   "phone": "+25111261642",
+   "email": "log@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/94e858b9-3db4-4dc0-a385-70e7cd4c925b/open",
+   "fee": null,
+   "security": 0.0,
+   "forms": [],
+   "docs": [
+    "Valid Trade License",
+    "Vat Registration Certificate",
+    "Business Organization Registration Certificate"
+   ],
+   "terms": "1.THE INSTITUTION HAS THE RIGHT TO CANCEL THE BID FULLY OR PARTIALLY.2 THE SUPPLIER MUST SUBMIT SAMPLE ITEMS IF IT IS NECESSARY",
+   "clarify": "2026-11-18T08:30:00Z",
+   "sample": true,
+   "key": false,
+   "detailAt": "2026-12-30T10:27:40Z",
+   "firstSeen": "2026-12-30T10:27:40Z"
+  },
+  {
+   "id": "e4cb7a9e-3e46-425b-bb63-e9e611117d25",
+   "ref": "MoWE-NCB-G-0099-2019-PUR",
+   "lot": "1",
+   "title": "Procurement of Construction Materials/መጋረጃ",
+   "desc": "Purchase for መጋረጃ",
+   "entity": "Ministry of Water and Energy",
+   "branch": "Procurement Executive officer",
+   "area": "other",
+   "cat": "home",
+   "kind": "quote",
+   "deadline": "2026-12-31T10:09:03Z",
+   "opening": null,
+   "invited": "2026-12-30T05:30:00Z",
+   "town": "A.A",
+   "street": "haile g/silase road near to capital hotel",
+   "room": "2nd floor C209",
+   "phone": "+251---",
+   "email": "MOWE@GMAIL.COM",
+   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/312c4fe1-412b-4834-9bcb-5dd523b56419/open",
+   "fee": null,
+   "security": 0.0,
+   "forms": [],
+   "docs": [
+    "Valid Trade License",
+    "Vat Registration Certificate",
+    "Business Organization Registration Certificate",
+    "Other Documents"
+   ],
+   "terms": "The office reserves the right to cancel the tender in whole or in part\nthe supplier must offer Genuine parts",
+   "clarify": "2026-12-29T21:00:00Z",
+   "sample": false,
+   "key": false,
+   "detailAt": "2026-12-30T10:27:40Z",
+   "firstSeen": "2026-12-30T10:27:40Z"
   },
   {
    "id": "e01da1e0-c0ab-468d-8ed6-624d6ba8acc6",
@@ -1238,7 +1310,7 @@
    "area": "other",
    "cat": "uniform",
    "kind": "tender",
-   "deadline": "2027-01-04T16:00:00Z",
+   "deadline": "2027-01-04T13:00:00Z",
    "opening": "2027-01-04T17:00:00Z",
    "invited": "2026-12-21T21:00:00Z",
    "town": "Addis Abeba",
@@ -1248,7 +1320,7 @@
    "email": "egp@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/56e37f74-12c1-4ad1-a8bd-412fd9eeb1af/open",
    "firstSeen": "2026-12-21T21:00:00Z",
-   "movedFrom": null,
+   "movedFrom": "2027-01-04T16:00:00Z",
    "fee": 200.0,
    "security": 10000.0,
    "forms": [
@@ -1260,7 +1332,7 @@
    "clarify": "2026-12-26T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T08:30:40Z"
+   "detailAt": "2026-12-30T10:27:40Z"
   },
   {
    "id": "7d87b987-b298-4c12-833c-e2612b5c5929",
@@ -1526,6 +1598,8 @@
    "phone": "+251111300356",
    "email": "eyobmulug@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/d49bfc6c-1223-4067-865b-fc4df1bf6c31/open",
+   "firstSeen": "2026-12-30T08:30:40Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 20000.0,
    "forms": [
@@ -1538,8 +1612,7 @@
    "clarify": "2027-01-03T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T08:30:40Z",
-   "firstSeen": "2026-12-30T08:30:40Z"
+   "detailAt": "2026-12-30T08:30:40Z"
   },
   {
    "id": "be094f66-2702-409c-bdd0-719565925fed",
@@ -1577,6 +1650,40 @@
    "detailAt": "2026-12-30T06:36:46Z"
   },
   {
+   "id": "d8462ed5-60d3-45a0-ab93-a8cb12e7416d",
+   "ref": "AACATB-NCB-G-0010-2019-BID-Open",
+   "lot": "1",
+   "title": "uniform",
+   "desc": "procurement of uniform",
+   "entity": "Addis Ababa City Administration Transport Bureau",
+   "branch": "",
+   "area": "other",
+   "cat": "uniform",
+   "kind": "tender",
+   "deadline": "2027-01-08T13:00:00Z",
+   "opening": "2027-01-08T14:00:00Z",
+   "invited": "2026-12-29T21:00:00Z",
+   "town": "addis ababa",
+   "street": "megenagna 3m city mall",
+   "room": "5th floor /507",
+   "phone": "+251116393010",
+   "email": "obsenib@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/tendering/d8462ed5-60d3-45a0-ab93-a8cb12e7416d/open",
+   "fee": 200.0,
+   "security": 150000.0,
+   "forms": [
+    "Bank Guarantee",
+    "CPO"
+   ],
+   "docs": [],
+   "terms": "ቢሮ ጨረታዉን በከፊልም ሆነ ሙሉ በሙሉ የመሰረዝ መብቱ የተጠበቀ ነዉ፡፡\nሲፒኦ/cpo/ እና ናሙና/sample/ ጨረታዉ ከመዘጋቱ በፊት በተቀመጠዉ አድራሻ በአካል መቅረብ አለበት:: ጨረታዉ ከተዘጋ በኃላ የሚቀርብ ሲፒኦ/cpo/ እና ናሙና/sample/ ተቀባይነት የለዉም ፡፡",
+   "clarify": "2027-01-03T14:00:00Z",
+   "sample": true,
+   "key": false,
+   "detailAt": "2026-12-30T10:27:40Z",
+   "firstSeen": "2026-12-30T10:27:40Z"
+  },
+  {
    "id": "b04c2a4a-00f8-4d17-b7c1-fdc21a8ab855",
    "ref": "MoLS-NCB-G-0075-2019-BID-Open",
    "lot": "1",
@@ -1596,6 +1703,8 @@
    "phone": "+251922565819",
    "email": "aliyioumer19@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/b04c2a4a-00f8-4d17-b7c1-fdc21a8ab855/open",
+   "firstSeen": "2026-12-30T08:30:40Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 0.0,
    "forms": [
@@ -1607,8 +1716,7 @@
    "clarify": "2027-01-04T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T08:30:40Z",
-   "firstSeen": "2026-12-30T08:30:40Z"
+   "detailAt": "2026-12-30T08:30:40Z"
   },
   {
    "id": "ce5e31c6-8f96-424e-9401-34c8f937ab58",
@@ -1680,6 +1788,39 @@
    "sample": false,
    "key": true,
    "detailAt": "2026-12-30T08:30:40Z"
+  },
+  {
+   "id": "f9e1945b-fae7-4dee-8fcc-65c1134d37d4",
+   "ref": "RDDMH-NCB-NC-0008-2019-BID-Open",
+   "lot": "1",
+   "title": "Procurement of Uniforms",
+   "desc": "Procurement of Uniforms Sewing",
+   "entity": "Ras Desta Damitew Mimorial Hospital",
+   "branch": "",
+   "area": "other",
+   "cat": "sewing",
+   "kind": "tender",
+   "deadline": "2027-01-11T12:00:00Z",
+   "opening": "2027-01-11T13:00:00Z",
+   "invited": "2026-12-29T21:00:00Z",
+   "town": "ADDIS ABEBA",
+   "street": "around st Yohannes church",
+   "room": "ground floor",
+   "phone": "+251111112056",
+   "email": "arayab89@gimal.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/tendering/f9e1945b-fae7-4dee-8fcc-65c1134d37d4/open",
+   "fee": 200.0,
+   "security": 100000.0,
+   "forms": [
+    "CPO"
+   ],
+   "docs": [],
+   "terms": "መስሪያ ቤቱ ጨረታዉን ሙሉ በሙሉ ሆነ በክፊል የመሰረዝ መብቱ የተጠበቀ ነዉ፡፡\nአሸናፊው ድረጅት በአካል በመምጣት የሰራተኞችን ልኬት መዉሰድ አለበት፡፡(The company can cancel the tender entirely or partially. The winning organization needs to come in person to measure the employees.)",
+   "clarify": "2027-01-03T14:00:00Z",
+   "sample": false,
+   "key": false,
+   "detailAt": "2026-12-30T10:27:40Z",
+   "firstSeen": "2026-12-30T10:27:40Z"
   },
   {
    "id": "b337caab-e49d-4ec0-9923-e574d5bf55ea",
