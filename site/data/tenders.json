@@ -1,7 +1,7 @@
 {
- "checkedAt": "2026-12-30T14:29:20Z",
+ "checkedAt": "2026-12-30T16:26:52Z",
  "starter": false,
- "totalOpen": 547,
+ "totalOpen": 550,
  "tenders": [
   {
    "id": "d6e922bd-920b-4096-b322-3ac265bb30af",
@@ -531,6 +531,8 @@
    "phone": "+251946753043",
    "email": "samrawitgirma1221@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/b3518060-c442-44aa-8f93-cbe257402b59/open",
+   "firstSeen": "2026-12-30T14:29:20Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -544,8 +546,7 @@
    "clarify": "2026-12-29T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-30T14:29:20Z",
-   "firstSeen": "2026-12-30T14:29:20Z"
+   "detailAt": "2026-12-30T14:29:20Z"
   },
   {
    "id": "19acdd0f-33d0-49f8-be21-82b8033c14e8",
@@ -567,6 +568,8 @@
    "phone": "+251462212647",
    "email": "girmaali.w@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/1eeb7e8e-e818-4966-8689-14b699468fb3/open",
+   "firstSeen": "2026-12-30T14:29:20Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -581,8 +584,7 @@
    "clarify": "2026-12-29T21:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T14:29:20Z",
-   "firstSeen": "2026-12-30T14:29:20Z"
+   "detailAt": "2026-12-30T14:29:20Z"
   },
   {
    "id": "1cbe827c-21b4-4f39-8c40-d60223f89f78",
@@ -1704,6 +1706,8 @@
    "phone": "+251922693625",
    "email": "eth@mf.worldathletics.org",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/1fbca092-6fcd-45d7-bfa6-6ab1eeeecb15/open",
+   "firstSeen": "2026-12-30T14:29:20Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 100000.0,
    "forms": [
@@ -1714,8 +1718,7 @@
    "clarify": "2027-01-05T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T14:29:20Z",
-   "firstSeen": "2026-12-30T14:29:20Z"
+   "detailAt": "2026-12-30T14:29:20Z"
   },
   {
    "id": "b04c2a4a-00f8-4d17-b7c1-fdc21a8ab855",
@@ -1948,6 +1951,8 @@
    "phone": "+251911127627",
    "email": "ayalaman27@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/80a7aa18-7eef-4fa7-b8c6-539798ee4331/open",
+   "firstSeen": "2026-12-30T14:29:20Z",
+   "movedFrom": null,
    "fee": 1500.0,
    "security": 300000.0,
    "forms": [
@@ -1959,8 +1964,7 @@
    "clarify": "2027-01-09T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2026-12-30T14:29:20Z",
-   "firstSeen": "2026-12-30T14:29:20Z"
+   "detailAt": "2026-12-30T14:29:20Z"
   },
   {
    "id": "f635ebcc-915e-4a60-aef9-19fb491a6faa",
