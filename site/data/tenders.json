@@ -1,77 +1,8 @@
 {
- "checkedAt": "2026-12-30T04:30:31Z",
+ "checkedAt": "2026-12-30T06:36:46Z",
  "starter": false,
- "totalOpen": 522,
+ "totalOpen": 534,
  "tenders": [
-  {
-   "id": "a9320771-9f51-48d7-9e0b-bbf4ddf7a949",
-   "ref": "SSGI-NCB-NC-0046-2019-PUR",
-   "lot": "1",
-   "title": "Procurement of Uniforms",
-   "desc": "Purchase Requisition for Uniform Employees Sewing",
-   "entity": "Space Science and Geospatial Institute",
-   "branch": "Space Science and Geospatial Institute",
-   "area": "other",
-   "cat": "sewing",
-   "kind": "quote",
-   "deadline": "2026-12-30T05:30:00Z",
-   "opening": null,
-   "invited": "2026-12-28T05:30:00Z",
-   "town": "A.A",
-   "street": "Manlike Avenu",
-   "room": "1fllor",
-   "phone": "+25116218",
-   "email": "tsigemariamgezaha5@gmal.com",
-   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/4e76eecd-37f7-43e6-87fc-94bb5df15c6a/open",
-   "firstSeen": "2026-12-28T14:28:24Z",
-   "movedFrom": null,
-   "fee": null,
-   "security": 0.0,
-   "forms": [],
-   "docs": [],
-   "terms": "the institution shall be cancelled the bid fully or partially",
-   "clarify": "2026-12-27T21:00:00Z",
-   "sample": false,
-   "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
-  },
-  {
-   "id": "059e46a6-a347-45e8-a209-3428f8fc6cd4",
-   "ref": "MoR-NCB-NC-0295-2019-BID-Open",
-   "lot": "1",
-   "title": "Procurement of Transportation and Logistics Service",
-   "desc": "Purchase of Transport service Mor Bahir Dar Branch/ለገቢዎች ሚ/ር ባህርዳር ቅ/ጽ/ቤት ለሶስተኛ ጊዜ የወጣ ጠዋትና ማታ የሰራተኞች ማመላለሻ ትራንስፖርት አገ/ት ግዥ",
-   "entity": "Ministry of Revenue",
-   "branch": "Procurement and finance (Bahirdar)",
-   "area": "other",
-   "cat": "sport",
-   "kind": "tender",
-   "deadline": "2026-12-30T06:00:00Z",
-   "opening": "2026-12-30T07:00:00Z",
-   "invited": "2026-12-15T21:00:00Z",
-   "town": "Bahir Dar",
-   "street": "ቀበሌ 16 ኪዳነ ምህረት ቤተክርስቲያን ፍለፊት አልካን ትምህርት ቤት ጎን",
-   "room": "3rd floor room 304",
-   "phone": "+251588863401",
-   "email": "frehiwotbirara27@gmail.com",
-   "url": "https://production.egp.gov.et/egp/bids/all/tendering/059e46a6-a347-45e8-a209-3428f8fc6cd4/open",
-   "firstSeen": "2026-12-15T21:00:00Z",
-   "movedFrom": null,
-   "fee": 0.0,
-   "security": 100000.0,
-   "forms": [
-    "Bank/Wire Transfer",
-    "Bank Guarantee",
-    "Letter from Small and Micro Enterprise",
-    "CPO"
-   ],
-   "docs": [],
-   "terms": "71113 /የየብስ ትራንስፖርት እና ተዛማጅ አገልግሎቶች የሚል / 22 ሰው እና ከዚያ በላይ የመጫን አቅም ያለው መኪና ደረጃ አንድና ደረጃ ሁለት ኮስትር መኪና በመሃል ያለው ወንበር መዘርጋት የሚችል - ተጫራቾች መወዳደሪያ ዋጋ የሚሞሉት ከታክስ በፊት /Before Tax/ መሆኑ መታወቅ ይኖርበታል፡፡ - ተጫራቾች ዋጋ የምትሞሉት Bill of Material ላይ መሆኑ ይታወቅ፡፡- የጨረታ ማስከበሪያውን ጨረታው ከመከፈቱ በፊት እስካን አድርጋችሁ ካያያዛችሁት በተጨማሪ በአካል በመቅረብ ማስያዝ አለባችሁ፡፡ - አሸናፊ ተጫራቾች ውል ከመያዙ በፊት በስፔስፊኬሽኑ መሰረት ያሸነፈባቸውን መኪና በአካል በማቅረብ ለተቋሙ ጥራት አረጋጋጭ ኮሚቴ ማሳየት ይጠበቅባቸዋል፡፡ - ከትራንስፖርት አገልግሎት ክፍያ ውጭ ማነኛውም ወጭ ተቋሙ የማይሸፍን መሆኑ/ የነዳጅ፣ የሹፌር እና የመኪና ብልሽት/ መገንዘብ ይጠበቅባቸዋል፡፡ - ተቋሙ የሚፈልገው የትራንስፖርት አገልግሎት ሲሆን አገልግሎቱ ጠዋት እስከ 1፡55 ሰራተኞችን ቢሮ ማድረስ እና ከሰዓት ከ11፡05 ጀምሮ ሰራተኞችን ወደ ቤታቸው ማድረስ ይኖባቸዋል፡፡ - ሰርቪስ የመጫን አቅሙ የሰራተኛ ቁጥር ሲጨምር ቁጥሩ ሊጨምር እንደሚችል መታወቅ አለበት፡፡ - ውል ተቀባይ ስብሰባዎች በዚሁ ከተማ ከቢሮ ውጭ ሲደረጉ ማድረስና መመለስ ይጠበቅባቸዋል፡፡ - ውል ሰጭ መ/ቤት ውሉን የሚቋረጥ ከሆነ ከ1 ወር በፊት ለውል ተቀባዩ የሚያሳውቅ ሲሆን፣ ውል ተቀባዩ አገልግሎቱን ከማቋረጡ ከ3/ሶስት/ ወር በፊት ቀድሞ ለውል ሰጭ ማሳወቅ አለበት፡፡ - አሸናፊ ድርጅት አመታዊ ውል የመግባት ግዴታ ይኖርባቸዋል እንደ አስፈላጊነቱም ውሉን ማራዘም ይችላል፡፡ - መ/ቤቱ ግሽአባይ ክፍለ ከተማ ቀበሌ 08 የባ/ዳር ከተማ ውሃና ፍሳሽ ዋና መ/ቤት ጀርባ ወደ አዲሱ ቢሮ ውሉ ከመጠናቀቁ በፊት የሚገባ ከሆነ የመስመር ለውጥ ስለሚደረግ መስመሩ የሚረዝምና/የሚያጥር ከሆነ በዚሁ ልክ በድርድር ኮሚቴ ዋጋውም ላይ ተቀናሽና/ተጨማሪ የሚደረግ መሆኑ ይታወቅ፡፡ - መኪና በተለያየ ምክንያት በቋሚነት መቀየር ሲፈለግ በቅድሚያ ከማቋረጡ ከ5 ቀን በፊት ለጽ/ቤቱ አሳውቆ የሚቀየረው መኪና በቅ/ጽ/ቤቱ ጥራት አረጋጋጭ ኮሚቴ መኪናው በአካል ቀርቦ መታየት አለበት፡፡ - በአጠቃላይ በሀገራችን በልዩ ሁኔታ የነዳጅ ጭማሪ ካለና ተቋሙ አዋጭ ነው ብሎ ካመነበት አሰራሩ በሚፈቅደው መሰረት በድርድር ኮሚቴ የዋጋ ማስተካከያ የሚደረግ መሆኑን፣ - መ/ቤቱ ጨረታውን በከፊል ወይም ሙሉ በሙሉ የመሰረዝ መብቱ የተጠበቀ ነው፡፡",
-   "clarify": "2026-12-20T14:00:00Z",
-   "sample": false,
-   "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
-  },
   {
    "id": "49fe25fc-687a-4675-8b6b-7dc7722df004",
    "ref": "AmU-NCB-G-0316-2019-PUR",
@@ -108,7 +39,7 @@
    "clarify": "2026-12-30T07:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "aa48cd86-6f0c-48c9-84f2-0128c48250bb",
@@ -144,7 +75,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "ec57c7e3-5148-40ba-8ebb-7400e452e547",
@@ -215,7 +146,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "01f699e1-fda3-424b-add4-35c9cd23c9b0",
@@ -247,7 +178,7 @@
    "clarify": "2026-12-24T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "68c30487-fa98-4ea9-8d44-a3b4f19e4547",
@@ -329,7 +260,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "eddbcff0-f7f1-4229-b54e-03267dc2e179",
@@ -366,7 +297,7 @@
    "clarify": "2026-12-29T12:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "87a59b06-f852-469d-a440-bb7048598d1b",
@@ -402,7 +333,7 @@
    "clarify": "2026-12-28T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "3ed19a49-d74d-40ed-860d-b04bbfb61ec6",
@@ -439,7 +370,7 @@
    "clarify": "2026-12-22T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "6d15eb95-2c45-4eb0-9381-d8d47ecb5165",
@@ -479,6 +410,41 @@
    "detailAt": "2026-12-29T20:27:19Z"
   },
   {
+   "id": "5028b773-ad04-4930-9b6b-e7e8477ad895",
+   "ref": "ARU-NCB-G-0069-2019-PUR",
+   "lot": "1",
+   "title": "Requisition of Car cloth (የተለያዩ የመኪና ልብሶች Rivo Vehicle)2",
+   "desc": "Requisition of Car cloth (የተለያዩ የመኪና ልብሶች Rivo Vehicle)2",
+   "entity": "Arsi University",
+   "branch": "Education & behavioral science",
+   "area": "other",
+   "cat": "uniform",
+   "kind": "quote",
+   "deadline": "2026-12-31T06:07:34Z",
+   "opening": null,
+   "invited": "2026-12-30T05:30:00Z",
+   "town": "Asella",
+   "street": "Arsi university",
+   "room": "07",
+   "phone": "+251911079070",
+   "email": "purchaseegp2016@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/536d14a5-bbd4-4c21-96a1-d633854c59e0/open",
+   "fee": null,
+   "security": 0.0,
+   "forms": [],
+   "docs": [
+    "Valid Trade License",
+    "Vat Registration Certificate",
+    "Business Organization Registration Certificate"
+   ],
+   "terms": "The institution has the right to cancel the quotation",
+   "clarify": "2026-12-30T05:30:00Z",
+   "sample": false,
+   "key": false,
+   "detailAt": "2026-12-30T06:36:46Z",
+   "firstSeen": "2026-12-30T06:36:46Z"
+  },
+  {
    "id": "af14fbba-992a-4a07-9068-5b1ddd08cad9",
    "ref": "FTVETI-NCB-G-0070-2019-BID-Open",
    "lot": "1",
@@ -510,7 +476,7 @@
    "clarify": "2026-12-26T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "4e00f9af-9e5e-4339-85ec-9e134c0f0933",
@@ -546,7 +512,7 @@
    "clarify": "2026-12-26T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "71bca3bc-edb8-4cdf-ae4e-9a688996af6f",
@@ -617,7 +583,7 @@
    "clarify": "2026-12-18T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "e01da1e0-c0ab-468d-8ed6-624d6ba8acc6",
@@ -653,7 +619,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "3e1281dd-fa6c-4c7b-8678-2cfda085ad4d",
@@ -691,6 +657,43 @@
    "detailAt": "2026-12-29T20:27:19Z"
   },
   {
+   "id": "a23bfe82-8779-473e-b225-52e710a38fe1",
+   "ref": "HUU-NCB-G-1006-2019-PUR",
+   "lot": "1",
+   "title": "Procurement of Sport Materials",
+   "desc": "First-Class Sinker Shoes & Sport Bag. //MC//",
+   "entity": "Hawassa University",
+   "branch": "Hawassa University",
+   "area": "south",
+   "cat": "sport",
+   "kind": "quote",
+   "deadline": "2026-12-31T14:00:00Z",
+   "opening": null,
+   "invited": "2026-12-30T05:30:00Z",
+   "town": "Hawassa",
+   "street": "Addis to Moyale",
+   "room": "1st Floor, Block 133, Room No.03",
+   "phone": "+251462212647",
+   "email": "girmaali.w@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/9593dba4-7389-403d-a9e2-adcc10b0045e/open",
+   "fee": null,
+   "security": 0.0,
+   "forms": [],
+   "docs": [
+    "Valid Trade License",
+    "Vat Registration Certificate",
+    "Valid Tax Clearance Certificate",
+    "Business Organization Registration Certificate",
+    "Other Documents"
+   ],
+   "terms": "Hawassa University reserves the right to accept or reject any or all bids\nSample of the First Class Sinker Shoes & Sport Bag for Sport Festival Shall be to Hawassa University Main Campus still closing Date,\n Sample Selection will be done according to the given Specification & goes to financial evaluation!\nThe winner Supplier Shall Deliver the Goods at Hawassa University Main Campus Store.\n Payment is after Delivery, Technical evaluation & Financial Processing",
+   "clarify": "2026-12-30T13:00:00Z",
+   "sample": true,
+   "key": false,
+   "detailAt": "2026-12-30T06:36:46Z",
+   "firstSeen": "2026-12-30T06:36:46Z"
+  },
+  {
    "id": "1cbe827c-21b4-4f39-8c40-d60223f89f78",
    "ref": "SU-NCB-G-0041-2019-BID-Open",
    "lot": "1",
@@ -725,7 +728,7 @@
    "clarify": "2026-12-27T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "75c4e037-73ff-445f-a98d-bbb7a3282bd2",
@@ -761,7 +764,7 @@
    "clarify": "2026-12-27T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "40dfc42c-2c43-49e1-8ebd-2d8904d7da1f",
@@ -797,7 +800,7 @@
    "clarify": "2026-12-15T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "8519fec0-f02c-40ce-bc84-68c17fd83a80",
@@ -833,7 +836,7 @@
    "clarify": "2026-12-27T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "418c801a-eb5f-4b0d-93ca-69aa652b6ae9",
@@ -869,7 +872,7 @@
    "clarify": "2026-12-26T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "41990657-ca9c-4794-8b91-92f2a7ce5e12",
@@ -905,7 +908,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "f70a03a6-3183-4311-a1ac-4e733bff0f74",
@@ -977,7 +980,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "4ece977c-f213-43b3-baa1-86cf73cd5690",
@@ -1014,7 +1017,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "f94e8028-fd56-4895-ba66-d810b487c352",
@@ -1084,7 +1087,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "334014cf-8790-47d0-aa50-89e369fac479",
@@ -1120,7 +1123,7 @@
    "clarify": "2026-12-22T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "e80d954d-e3ab-419f-817a-b5d64da3428c",
@@ -1260,7 +1263,7 @@
    "clarify": "2026-12-30T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "85dc3a5c-353e-4382-b06f-af960fee0717",
@@ -1294,7 +1297,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "56e37f74-12c1-4ad1-a8bd-412fd9eeb1af",
@@ -1364,7 +1367,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "af636425-ce45-4631-8f47-0be8bba92a7a",
@@ -1434,7 +1437,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "7037cfdf-3fb9-445a-96b7-3bed9e630c20",
@@ -1503,7 +1506,7 @@
    "clarify": "2027-01-01T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "adbc3e02-27aa-409b-9950-478edfe82cd7",
@@ -1537,7 +1540,7 @@
    "clarify": "2027-01-02T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "53251d5d-0667-4846-aff6-7705de1f4ba8",
@@ -1608,7 +1611,7 @@
    "clarify": "2027-01-02T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "ce5e31c6-8f96-424e-9401-34c8f937ab58",
@@ -1644,7 +1647,7 @@
    "clarify": "2027-01-04T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "1cf048f9-be31-408b-af64-6d9986bffeba",
@@ -1680,6 +1683,41 @@
    "sample": false,
    "key": true,
    "detailAt": "2026-12-29T20:27:19Z"
+  },
+  {
+   "id": "b337caab-e49d-4ec0-9923-e574d5bf55ea",
+   "ref": "HUU-NCB-G-0070-2019-BID-Open",
+   "lot": "1",
+   "title": "Procurement of Uniforms",
+   "desc": "Safety Shoes, Caterpillar or Omaga safety or Responder or Solid gear/vibrant/ equivalent.",
+   "entity": "Hawassa University",
+   "branch": "Hawassa University",
+   "area": "south",
+   "cat": "shoes",
+   "kind": "tender",
+   "deadline": "2027-01-11T13:00:00Z",
+   "opening": "2027-01-11T14:00:00Z",
+   "invited": "2026-12-29T21:00:00Z",
+   "town": "Hawassa",
+   "street": "Addis to Moyale",
+   "room": "1st Floor, Block 133, Room No.03",
+   "phone": "+251462212647",
+   "email": "girmaali.w@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/tendering/b337caab-e49d-4ec0-9923-e574d5bf55ea/open",
+   "fee": 200.0,
+   "security": 30000.0,
+   "forms": [
+    "Letter from Small and Micro Enterprise",
+    "CPO",
+    "Bank Guarantee"
+   ],
+   "docs": [],
+   "terms": "Hawassa University reserves the right to accept or reject any or all bids\nSample of the Safety Shoes Shall be to Hawassa University Main Campus still closing Date,\n Sample Selection will be done according to the given Specification & goes to financial evaluation!\nThe Supplier must attach the Bid Security & bring the original Bid Security to Hawassa University Main Campus Procurement Executive office still closing Date,\nThe winner Supplier Shall Deliver the Goods at Hawassa University Main Campus Store.\n Payment is after Delivery, Technical evaluation & Financial Processing",
+   "clarify": "2027-01-03T14:00:00Z",
+   "sample": true,
+   "key": false,
+   "detailAt": "2026-12-30T06:36:46Z",
+   "firstSeen": "2026-12-30T06:36:46Z"
   },
   {
    "id": "208c3f84-3f4d-4c78-bddf-549fb56f7b6c",
@@ -1751,10 +1789,81 @@
    "clarify": "2026-02-26T03:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-29T18:31:38Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   }
  ],
  "closed": [
+  {
+   "id": "a9320771-9f51-48d7-9e0b-bbf4ddf7a949",
+   "ref": "SSGI-NCB-NC-0046-2019-PUR",
+   "lot": "1",
+   "title": "Procurement of Uniforms",
+   "desc": "Purchase Requisition for Uniform Employees Sewing",
+   "entity": "Space Science and Geospatial Institute",
+   "branch": "Space Science and Geospatial Institute",
+   "area": "other",
+   "cat": "sewing",
+   "kind": "quote",
+   "deadline": "2026-12-30T05:30:00Z",
+   "opening": null,
+   "invited": "2026-12-28T05:30:00Z",
+   "town": "A.A",
+   "street": "Manlike Avenu",
+   "room": "1fllor",
+   "phone": "+25116218",
+   "email": "tsigemariamgezaha5@gmal.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/4e76eecd-37f7-43e6-87fc-94bb5df15c6a/open",
+   "firstSeen": "2026-12-28T14:28:24Z",
+   "movedFrom": null,
+   "fee": null,
+   "security": 0.0,
+   "forms": [],
+   "docs": [],
+   "terms": "the institution shall be cancelled the bid fully or partially",
+   "clarify": "2026-12-27T21:00:00Z",
+   "sample": false,
+   "key": false,
+   "detailAt": "2026-12-29T18:31:38Z",
+   "withdrawn": false
+  },
+  {
+   "id": "059e46a6-a347-45e8-a209-3428f8fc6cd4",
+   "ref": "MoR-NCB-NC-0295-2019-BID-Open",
+   "lot": "1",
+   "title": "Procurement of Transportation and Logistics Service",
+   "desc": "Purchase of Transport service Mor Bahir Dar Branch/ለገቢዎች ሚ/ር ባህርዳር ቅ/ጽ/ቤት ለሶስተኛ ጊዜ የወጣ ጠዋትና ማታ የሰራተኞች ማመላለሻ ትራንስፖርት አገ/ት ግዥ",
+   "entity": "Ministry of Revenue",
+   "branch": "Procurement and finance (Bahirdar)",
+   "area": "other",
+   "cat": "sport",
+   "kind": "tender",
+   "deadline": "2026-12-30T06:00:00Z",
+   "opening": "2026-12-30T07:00:00Z",
+   "invited": "2026-12-15T21:00:00Z",
+   "town": "Bahir Dar",
+   "street": "ቀበሌ 16 ኪዳነ ምህረት ቤተክርስቲያን ፍለፊት አልካን ትምህርት ቤት ጎን",
+   "room": "3rd floor room 304",
+   "phone": "+251588863401",
+   "email": "frehiwotbirara27@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/tendering/059e46a6-a347-45e8-a209-3428f8fc6cd4/open",
+   "firstSeen": "2026-12-15T21:00:00Z",
+   "movedFrom": null,
+   "fee": 0.0,
+   "security": 100000.0,
+   "forms": [
+    "Bank/Wire Transfer",
+    "Bank Guarantee",
+    "Letter from Small and Micro Enterprise",
+    "CPO"
+   ],
+   "docs": [],
+   "terms": "71113 /የየብስ ትራንስፖርት እና ተዛማጅ አገልግሎቶች የሚል / 22 ሰው እና ከዚያ በላይ የመጫን አቅም ያለው መኪና ደረጃ አንድና ደረጃ ሁለት ኮስትር መኪና በመሃል ያለው ወንበር መዘርጋት የሚችል - ተጫራቾች መወዳደሪያ ዋጋ የሚሞሉት ከታክስ በፊት /Before Tax/ መሆኑ መታወቅ ይኖርበታል፡፡ - ተጫራቾች ዋጋ የምትሞሉት Bill of Material ላይ መሆኑ ይታወቅ፡፡- የጨረታ ማስከበሪያውን ጨረታው ከመከፈቱ በፊት እስካን አድርጋችሁ ካያያዛችሁት በተጨማሪ በአካል በመቅረብ ማስያዝ አለባችሁ፡፡ - አሸናፊ ተጫራቾች ውል ከመያዙ በፊት በስፔስፊኬሽኑ መሰረት ያሸነፈባቸውን መኪና በአካል በማቅረብ ለተቋሙ ጥራት አረጋጋጭ ኮሚቴ ማሳየት ይጠበቅባቸዋል፡፡ - ከትራንስፖርት አገልግሎት ክፍያ ውጭ ማነኛውም ወጭ ተቋሙ የማይሸፍን መሆኑ/ የነዳጅ፣ የሹፌር እና የመኪና ብልሽት/ መገንዘብ ይጠበቅባቸዋል፡፡ - ተቋሙ የሚፈልገው የትራንስፖርት አገልግሎት ሲሆን አገልግሎቱ ጠዋት እስከ 1፡55 ሰራተኞችን ቢሮ ማድረስ እና ከሰዓት ከ11፡05 ጀምሮ ሰራተኞችን ወደ ቤታቸው ማድረስ ይኖባቸዋል፡፡ - ሰርቪስ የመጫን አቅሙ የሰራተኛ ቁጥር ሲጨምር ቁጥሩ ሊጨምር እንደሚችል መታወቅ አለበት፡፡ - ውል ተቀባይ ስብሰባዎች በዚሁ ከተማ ከቢሮ ውጭ ሲደረጉ ማድረስና መመለስ ይጠበቅባቸዋል፡፡ - ውል ሰጭ መ/ቤት ውሉን የሚቋረጥ ከሆነ ከ1 ወር በፊት ለውል ተቀባዩ የሚያሳውቅ ሲሆን፣ ውል ተቀባዩ አገልግሎቱን ከማቋረጡ ከ3/ሶስት/ ወር በፊት ቀድሞ ለውል ሰጭ ማሳወቅ አለበት፡፡ - አሸናፊ ድርጅት አመታዊ ውል የመግባት ግዴታ ይኖርባቸዋል እንደ አስፈላጊነቱም ውሉን ማራዘም ይችላል፡፡ - መ/ቤቱ ግሽአባይ ክፍለ ከተማ ቀበሌ 08 የባ/ዳር ከተማ ውሃና ፍሳሽ ዋና መ/ቤት ጀርባ ወደ አዲሱ ቢሮ ውሉ ከመጠናቀቁ በፊት የሚገባ ከሆነ የመስመር ለውጥ ስለሚደረግ መስመሩ የሚረዝምና/የሚያጥር ከሆነ በዚሁ ልክ በድርድር ኮሚቴ ዋጋውም ላይ ተቀናሽና/ተጨማሪ የሚደረግ መሆኑ ይታወቅ፡፡ - መኪና በተለያየ ምክንያት በቋሚነት መቀየር ሲፈለግ በቅድሚያ ከማቋረጡ ከ5 ቀን በፊት ለጽ/ቤቱ አሳውቆ የሚቀየረው መኪና በቅ/ጽ/ቤቱ ጥራት አረጋጋጭ ኮሚቴ መኪናው በአካል ቀርቦ መታየት አለበት፡፡ - በአጠቃላይ በሀገራችን በልዩ ሁኔታ የነዳጅ ጭማሪ ካለና ተቋሙ አዋጭ ነው ብሎ ካመነበት አሰራሩ በሚፈቅደው መሰረት በድርድር ኮሚቴ የዋጋ ማስተካከያ የሚደረግ መሆኑን፣ - መ/ቤቱ ጨረታውን በከፊል ወይም ሙሉ በሙሉ የመሰረዝ መብቱ የተጠበቀ ነው፡፡",
+   "clarify": "2026-12-20T14:00:00Z",
+   "sample": false,
+   "key": false,
+   "detailAt": "2026-12-29T18:31:38Z",
+   "withdrawn": false
+  },
   {
    "id": "cf6d7bb3-6248-40b9-9805-ebe6526a1abc",
    "ref": "EHA-NCB-NC-0026-2019-PUR",
