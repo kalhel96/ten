@@ -1,153 +1,8 @@
 {
- "checkedAt": "2026-12-30T06:36:46Z",
+ "checkedAt": "2026-12-30T08:30:40Z",
  "starter": false,
- "totalOpen": 534,
+ "totalOpen": 525,
  "tenders": [
-  {
-   "id": "49fe25fc-687a-4675-8b6b-7dc7722df004",
-   "ref": "AmU-NCB-G-0316-2019-PUR",
-   "lot": "1",
-   "title": "Procurement of Uniforms",
-   "desc": "Procurement of Sport Materials for AMU Main Campus - 1 -",
-   "entity": "Arbaminch University",
-   "branch": "Procurement Admin Director",
-   "area": "south",
-   "cat": "sport",
-   "kind": "quote",
-   "deadline": "2026-12-30T07:00:00Z",
-   "opening": null,
-   "invited": "2026-12-28T13:35:00Z",
-   "town": "Arba Minch",
-   "street": "Arba Minch University Main Campus",
-   "room": "ሕ-263 B-MC-4531",
-   "phone": "+251920567766",
-   "email": "ppad@amu.edu.et",
-   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/af802d90-3929-4b97-bd55-47f515aaef4d/open",
-   "firstSeen": "2026-12-28T14:28:24Z",
-   "movedFrom": null,
-   "fee": null,
-   "security": 0.0,
-   "forms": [],
-   "docs": [
-    "Vat Registration Certificate",
-    "Valid Tax Clearance Certificate",
-    "Business Organization Registration Certificate",
-    "Other Documents",
-    "Valid Trade License"
-   ],
-   "terms": "ጥራቱንና የወቅቱን የገበያ ዋጋ ባገናዘበ መልኩ አሸናፊ የሆነ ድርጅት ያሸነፈበት ዕቃ በቀረበዉ ዝርዝር መግለጫ (Specification) መሰረት ጥራቱ በባለሙያ ሲረጋገጥ አርባ ምንጭ ዩኒቨርሲቲ ዋና ግቢ ዕቃ ግምጃ ቤት ገቢ መሆን ይኖርበታል፡፡\n አሸናፊ የሆነ ድርጅት የትራንስፖርት እና ጫኝ አዉራጅ ወጪ በመሸፈን አርባ ምንጭ ዩኒቨርሲቲ በማድረስ ማስረከብ ይኖርበታል፡፡\n የማይነበቡና ግልፅ ያልሆኑ መረጃዎችን ማቅረብ ከዉድድር ዉጪ ያደርጋል፡፡\n በ Egp Shoping የግዥ ዘዴ ጨረታ ወጥቶ ተወዳድሮ በተደጋጋሚ ጊዜ ያሸነፈና አዋርድ የተደረገለት ነገር ግን ለማቅረብ ፈቃደኛ ያልሆነ ተደዉሎ ስልኩን የማያነሳና ስልኩ ያልሰራ ተጫራች ቢኖር ከዉድድር ዉጪ ይደረጋል፡፡\n አሸናፊ የሆነ ደርጅት በቀረበዉ ዝርዝር መግለጫ (Specification) መሰረት የማቅረብ ግደታ አለበት፡፡\nማሳሰቢያ በተደጋጋሚ ያሸነፈበት አዋርድ ይያያዛል፡፡\n ተወዳዳሪ ድርጅት ሆኖ አሸንፎ እና አዋርድ ተደርጎሌት ያለማቅረብ አይቻልም፡፡ በዉድድሩም ባይተፍ ይመረጣል፡፡ እንደቀድመዉ በዝምታ የማይታለፍ በመሆኑ ተወዳዳሪ ድርጅቶች ዉድድር ዉስጥ ከመግባታቸዉ በፊት ለማቅረብ ሙሉ ፈቃደኛ መሆን ይኖርባቸዋል፡፡\n በዘርፉ ያልተሰማራበትን እና ያልታደሰ የንግድ ፈቃድ እና ታክስ ክሊራንስ በማቅረብ መወዳደር አይቻልም፡፡ ተወዳድሮ የተገኘ እና በግዥ በስራችን ላይ እንቅፋ የፈጠረ አስፈላጊዉ እርምጃ እንድወሰድበት ለፌዴራል ግዥ ኤጂንሲ የጥፋተኝነት ሪፖርት በማቅረብ እርምጃ እንድወሰድበት ዩኒቨርሲቲዉ ይገደዳል፡፡\n ዩኒቨርሲቲዉ የተሸለ መንገድ ካገኜ ጨረታዉን በሙሉም ሆነ በከፍል የመሰረዝ መብቱ የተጠበቀ ነዉ፡፡",
-   "clarify": "2026-12-30T07:00:00Z",
-   "sample": false,
-   "key": false,
-   "detailAt": "2026-12-30T06:36:46Z"
-  },
-  {
-   "id": "aa48cd86-6f0c-48c9-84f2-0128c48250bb",
-   "ref": "MOD-NCB-G-1082-2019-BID-Open",
-   "lot": "1",
-   "title": "Procurement of Uniforms",
-   "desc": "Procurement of Uniforms S.N",
-   "entity": "Ministry of Defense",
-   "branch": "",
-   "area": "near",
-   "cat": "uniform",
-   "kind": "tender",
-   "deadline": "2026-12-30T07:00:00Z",
-   "opening": "2026-12-30T08:00:00Z",
-   "invited": "2026-12-20T21:00:00Z",
-   "town": "hawassa",
-   "street": "shashamanne to hawassa",
-   "room": "7",
-   "phone": "+251940245240",
-   "email": "abebetasew549@gmail.com",
-   "url": "https://production.egp.gov.et/egp/bids/all/tendering/aa48cd86-6f0c-48c9-84f2-0128c48250bb/open",
-   "firstSeen": "2026-12-20T21:00:00Z",
-   "movedFrom": null,
-   "fee": 200.0,
-   "security": 13000.0,
-   "forms": [
-    "Letter from Small and Micro Enterprise",
-    "CPO",
-    "Bank Guarantee"
-   ],
-   "docs": [],
-   "terms": "The procuring entity has the right to cancel the bid fully or partially and supplier must be deliver the item to toga south command HQ store",
-   "clarify": "2026-12-25T14:00:00Z",
-   "sample": false,
-   "key": false,
-   "detailAt": "2026-12-30T06:36:46Z"
-  },
-  {
-   "id": "ec57c7e3-5148-40ba-8ebb-7400e452e547",
-   "ref": "NSLSC-NCB-G-0060-2019-BID-Open",
-   "lot": "1",
-   "title": "Procurement of Uniforms",
-   "desc": "Procurement of Uniforms",
-   "entity": "Nefas Silk Lafto Sub City",
-   "branch": "",
-   "area": "other",
-   "cat": "uniform",
-   "kind": "tender",
-   "deadline": "2026-12-30T07:00:00Z",
-   "opening": "2026-12-30T08:00:00Z",
-   "invited": "2026-12-20T21:00:00Z",
-   "town": "AA",
-   "street": "NIFAS SILK LAFTO SUBCITY GARMENT",
-   "room": "FLOOR/09",
-   "phone": "+251922559455",
-   "email": "kidylovly2012@gmail.com",
-   "url": "https://production.egp.gov.et/egp/bids/all/tendering/ec57c7e3-5148-40ba-8ebb-7400e452e547/open",
-   "firstSeen": "2026-12-20T21:00:00Z",
-   "movedFrom": null,
-   "fee": 200.0,
-   "security": 25000.0,
-   "forms": [
-    "CPO",
-    "Letter from Small and Micro Enterprise"
-   ],
-   "docs": [],
-   "terms": "ተቀማች ጨረታዉን በሙሉም ሆነ በከፊል የመሰረዝ መብቱ የተጠበቀ ነዉ::\nጨረታ ከመከፈቱ በፊት ለሁሉም አይተሞች ሳምፕል መቅረብ አለበት::",
-   "clarify": "2026-12-25T14:00:00Z",
-   "sample": true,
-   "key": false,
-   "detailAt": "2026-12-29T20:27:19Z"
-  },
-  {
-   "id": "085db592-819c-47f7-9b39-a78e471edf6d",
-   "ref": "EPU-NCB-G-0030-2019-BID-Open",
-   "lot": "1",
-   "title": "Procurement of Sport Materials",
-   "desc": "Procurement of Sport Materials",
-   "entity": "Ethiopian Police University",
-   "branch": "Vise President for Training",
-   "area": "other",
-   "cat": "sport",
-   "kind": "tender",
-   "deadline": "2026-12-30T08:00:00Z",
-   "opening": "2026-12-30T09:00:00Z",
-   "invited": "2026-12-20T21:00:00Z",
-   "town": "Sendafa",
-   "street": "Sendafa",
-   "room": "02",
-   "phone": "+251116735510",
-   "email": "EPUmarketingteam1@gmail.com",
-   "url": "https://production.egp.gov.et/egp/bids/all/tendering/085db592-819c-47f7-9b39-a78e471edf6d/open",
-   "firstSeen": "2026-12-20T21:00:00Z",
-   "movedFrom": null,
-   "fee": 300.0,
-   "security": 200000.0,
-   "forms": [
-    "Letter from Small and Micro Enterprise",
-    "Bank Guarantee",
-    "CPO"
-   ],
-   "docs": [],
-   "terms": "1) አሸናፊው ድርጅት ያሸነፈባቸውን የስፖርት አልባሳት ን በራሱ ትራንስፖርት ሰንዳፋ ከተማ የኢትዮጵያ ፖሊስ ዩኒቨርሲቲ ግምጃ ቤት ማቅረብ አለበት፡፡\n2) ተጫራቾች በሁኔታ ሊይ ያልተመሰረተ (Unconditional BID bond Bank Guarantee) ዋናውን የጨረታ ማስከበሪያ ጨረታው ከመከፈቱ ከአንድ ቀን በፊት ኢትዮጵያ ፖሊስ ዩኒቨርሲቲ አስተዳደር ህንፃ ቢሮ ቁጥር 02 በአካል ማቅረብ የሚጠበቅባችሁ ሲሆን ይህን የጨረታ ማስከበሪያ ዋስትና ስካን በማድረግ በE-GP ሲስተም ሊይ ከጨረታ ሰነዳችሁ ጋር ማያያዝ ይጠበቅባችኋል፡፡\n3) ድርጅቶች ለመወዳደሪያነት የምታቀርቡትን ናሙና አይነቱን በመጥቀስ በጨረታ ሰነዱ (specific requirement) ውስጥ በተቀመጠው የናሙና ማስረከቢያ ፎርም ላይ በመሙላት ማቅረብ አለባችሁ ፤ካልሆነ የማናስተናግዳችሁ መሆኑን እንገልጻለን፡፡\n4) ጨረታው ሲከፈት በሰዓቱ ኪኮድ ሸር ያላደረገ ተጫራች በኋላ ለሚመጣው ችግር መስሪያ ቤታችን ሀላፊነቱን አይወስድም፡፡\n5) አሸናፊው ድርጅት የሚያቀርበው የስፖርት አልባሳት ን ጥራት ያለው መሆን አለበት፡፡ አንዳንድ እቃዎች የተለየ መገለጫ ስላላቸው ቴክኒካል ስፔካቸውን ማየት ይጠበቅባችኋል፡፡\n6) ከጥቃቅንና አነስታኛ ተቋም የጨረታ ማስከበሪያ የድጋፍ ደብዳቤ የምታመጡ ድርጅቶች የምታመጡት ደብዳቤ በ2017ዓ.ም በወጣው የግዥ መመረያ መሰረት ከአደራጃችሁ ተቋም በትክክል የተጻፈ፣ የግንኙነት አድራሻ ያለው፣ በደብዳቤው ላይ የጨረታው አይነት /የጨረታ መለያ ቁጥሩ/ እና የገንዘቡ መጠን መገለጽ አለበት፡፡",
-   "clarify": "2026-12-25T14:00:00Z",
-   "sample": true,
-   "key": false,
-   "detailAt": "2026-12-30T06:36:46Z"
-  },
   {
    "id": "01f699e1-fda3-424b-add4-35c9cd23c9b0",
    "ref": "EALS-NCB-G-0031-2019-PUR",
@@ -407,7 +262,7 @@
    "clarify": "2026-12-29T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-29T20:27:19Z"
+   "detailAt": "2026-12-30T08:30:40Z"
   },
   {
    "id": "5028b773-ad04-4930-9b6b-e7e8477ad895",
@@ -429,6 +284,8 @@
    "phone": "+251911079070",
    "email": "purchaseegp2016@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/536d14a5-bbd4-4c21-96a1-d633854c59e0/open",
+   "firstSeen": "2026-12-30T06:36:46Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -441,8 +298,7 @@
    "clarify": "2026-12-30T05:30:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-30T06:36:46Z",
-   "firstSeen": "2026-12-30T06:36:46Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "af14fbba-992a-4a07-9068-5b1ddd08cad9",
@@ -547,7 +403,7 @@
    "clarify": "2026-12-26T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2026-12-29T20:27:19Z"
+   "detailAt": "2026-12-30T08:30:40Z"
   },
   {
    "id": "7d33ee2b-89e3-44af-91e4-78265f39147c",
@@ -584,6 +440,41 @@
    "sample": true,
    "key": false,
    "detailAt": "2026-12-30T06:36:46Z"
+  },
+  {
+   "id": "d39ab6e9-9718-4fc2-b80c-f1afbfeabeff",
+   "ref": "AACRA-NCB-G-0873-2019-PUR",
+   "lot": "1",
+   "title": "Procurement of Spare Parts",
+   "desc": "ሻተር መጋረጃ ለቢሮ አገልግሎት80m2 S.R NO 284372",
+   "entity": "Addis Ababa Road Authority",
+   "branch": "Equipment Maintenance and Administration Directorate",
+   "area": "other",
+   "cat": "home",
+   "kind": "quote",
+   "deadline": "2026-12-31T07:49:57Z",
+   "opening": null,
+   "invited": "2026-12-29T05:30:00Z",
+   "town": "Addis Ababa",
+   "street": "AK/K/ SUBCITY in front of ANBESA depo",
+   "room": "1 Foor",
+   "phone": "+251116195037",
+   "email": "Menberenati@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/c0b8925e-c381-42cd-8b7d-73c9838fc168/open",
+   "fee": null,
+   "security": 0.0,
+   "forms": [],
+   "docs": [
+    "Valid Trade License",
+    "Valid Tax Clearance Certificate",
+    "Business Organization Registration Certificate"
+   ],
+   "terms": "ባለስልጣን መስሪያ ቤቱ ጨረታውን በሙሉም ሆነ በከፊል የመሰረዝ መብቱ የተጠበቀ ነው፡፡ አሸናፈው /አቅራበው ድርጅት እቃውን የባለስልጣን መስሪያ ቤት አቃቂ ቃሊቲ አንበሳ ጋራዥ ዲፖ ፊት ለፊት የሚገኘው የአዲስ አበባ ከተማ መንገዶች ባለስልጣን የመሳሪዎች ጥገና አስተዳደር ስቶር ወሰዶ የማስረከብ ግዴታ አለበት፡፡\nበተጨማሪም አቅራቢው የሚያቀርባቸው መለዋወጫዎች በቴክኒክ ኮሚቴ ታይቶ በተጠየቀው መሰረት መስፈርቱን ካለሟላ መለዋወጫው ውድቅ ይደረጋል ፡፡\nስልክ ቁጥር 0116195037",
+   "clarify": "2026-12-28T21:00:00Z",
+   "sample": false,
+   "key": false,
+   "detailAt": "2026-12-30T08:30:40Z",
+   "firstSeen": "2026-12-30T08:30:40Z"
   },
   {
    "id": "e01da1e0-c0ab-468d-8ed6-624d6ba8acc6",
@@ -654,7 +545,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-29T20:27:19Z"
+   "detailAt": "2026-12-30T08:30:40Z"
   },
   {
    "id": "a23bfe82-8779-473e-b225-52e710a38fe1",
@@ -676,6 +567,8 @@
    "phone": "+251462212647",
    "email": "girmaali.w@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/9593dba4-7389-403d-a9e2-adcc10b0045e/open",
+   "firstSeen": "2026-12-30T06:36:46Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -690,8 +583,7 @@
    "clarify": "2026-12-30T13:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T06:36:46Z",
-   "firstSeen": "2026-12-30T06:36:46Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "1cbe827c-21b4-4f39-8c40-d60223f89f78",
@@ -943,7 +835,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-29T20:27:19Z"
+   "detailAt": "2026-12-30T08:30:40Z"
   },
   {
    "id": "9deae8bf-cd4c-477b-acd6-c5212a9759e2",
@@ -1052,7 +944,7 @@
    "clarify": "2026-12-27T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-29T20:27:19Z"
+   "detailAt": "2026-12-30T08:30:40Z"
   },
   {
    "id": "86d4063a-bc33-45f0-82c2-2196ea748aba",
@@ -1158,7 +1050,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2026-12-29T20:27:19Z"
+   "detailAt": "2026-12-30T08:30:40Z"
   },
   {
    "id": "4a2f0429-b5a5-466c-b528-ac13dd3e10a2",
@@ -1194,7 +1086,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-29T20:27:19Z"
+   "detailAt": "2026-12-30T08:30:40Z"
   },
   {
    "id": "d6aaac9c-b854-4af3-a755-e6a2ee9bc6aa",
@@ -1228,7 +1120,43 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-29T20:27:19Z"
+   "detailAt": "2026-12-30T08:30:40Z"
+  },
+  {
+   "id": "085db592-819c-47f7-9b39-a78e471edf6d",
+   "ref": "EPU-NCB-G-0030-2019-BID-Open",
+   "lot": "1",
+   "title": "Procurement of Sport Materials",
+   "desc": "Procurement of Sport Materials",
+   "entity": "Ethiopian Police University",
+   "branch": "Vise President for Training",
+   "area": "other",
+   "cat": "sport",
+   "kind": "tender",
+   "deadline": "2027-01-04T08:00:00Z",
+   "opening": "2027-01-04T09:00:00Z",
+   "invited": "2026-12-20T21:00:00Z",
+   "town": "Sendafa",
+   "street": "Sendafa",
+   "room": "02",
+   "phone": "+251116735510",
+   "email": "EPUmarketingteam1@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/tendering/085db592-819c-47f7-9b39-a78e471edf6d/open",
+   "firstSeen": "2026-12-20T21:00:00Z",
+   "movedFrom": "2026-12-30T08:00:00Z",
+   "fee": 300.0,
+   "security": 200000.0,
+   "forms": [
+    "Letter from Small and Micro Enterprise",
+    "Bank Guarantee",
+    "CPO"
+   ],
+   "docs": [],
+   "terms": "1) አሸናፊው ድርጅት ያሸነፈባቸውን የስፖርት አልባሳት ን በራሱ ትራንስፖርት ሰንዳፋ ከተማ የኢትዮጵያ ፖሊስ ዩኒቨርሲቲ ግምጃ ቤት ማቅረብ አለበት፡፡\n2) ተጫራቾች በሁኔታ ሊይ ያልተመሰረተ (Unconditional BID bond Bank Guarantee) ዋናውን የጨረታ ማስከበሪያ ጨረታው ከመከፈቱ ከአንድ ቀን በፊት ኢትዮጵያ ፖሊስ ዩኒቨርሲቲ አስተዳደር ህንፃ ቢሮ ቁጥር 02 በአካል ማቅረብ የሚጠበቅባችሁ ሲሆን ይህን የጨረታ ማስከበሪያ ዋስትና ስካን በማድረግ በE-GP ሲስተም ሊይ ከጨረታ ሰነዳችሁ ጋር ማያያዝ ይጠበቅባችኋል፡፡\n3) ድርጅቶች ለመወዳደሪያነት የምታቀርቡትን ናሙና አይነቱን በመጥቀስ በጨረታ ሰነዱ (specific requirement) ውስጥ በተቀመጠው የናሙና ማስረከቢያ ፎርም ላይ በመሙላት ማቅረብ አለባችሁ ፤ካልሆነ የማናስተናግዳችሁ መሆኑን እንገልጻለን፡፡\n4) ጨረታው ሲከፈት በሰዓቱ ኪኮድ ሸር ያላደረገ ተጫራች በኋላ ለሚመጣው ችግር መስሪያ ቤታችን ሀላፊነቱን አይወስድም፡፡\n5) አሸናፊው ድርጅት የሚያቀርበው የስፖርት አልባሳት ን ጥራት ያለው መሆን አለበት፡፡ አንዳንድ እቃዎች የተለየ መገለጫ ስላላቸው ቴክኒካል ስፔካቸውን ማየት ይጠበቅባችኋል፡፡\n6) ከጥቃቅንና አነስታኛ ተቋም የጨረታ ማስከበሪያ የድጋፍ ደብዳቤ የምታመጡ ድርጅቶች የምታመጡት ደብዳቤ በ2017ዓ.ም በወጣው የግዥ መመረያ መሰረት ከአደራጃችሁ ተቋም በትክክል የተጻፈ፣ የግንኙነት አድራሻ ያለው፣ በደብዳቤው ላይ የጨረታው አይነት /የጨረታ መለያ ቁጥሩ/ እና የገንዘቡ መጠን መገለጽ አለበት፡፡",
+   "clarify": "2026-12-25T14:00:00Z",
+   "sample": true,
+   "key": false,
+   "detailAt": "2026-12-30T08:30:40Z"
   },
   {
    "id": "6ab78a65-1e64-4620-a7bf-c620282f0fb2",
@@ -1332,7 +1260,7 @@
    "clarify": "2026-12-26T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-29T20:27:19Z"
+   "detailAt": "2026-12-30T08:30:40Z"
   },
   {
    "id": "7d87b987-b298-4c12-833c-e2612b5c5929",
@@ -1402,7 +1330,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-29T20:27:19Z"
+   "detailAt": "2026-12-30T08:30:40Z"
   },
   {
    "id": "62505916-8ad3-4ef2-bba3-c31ea18c1172",
@@ -1472,7 +1400,7 @@
    "clarify": "2027-01-01T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-29T20:27:19Z"
+   "detailAt": "2026-12-30T08:30:40Z"
   },
   {
    "id": "2fd65fa4-8f7c-4834-9856-949160c19ce9",
@@ -1576,7 +1504,42 @@
    "clarify": "2027-01-01T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-29T20:27:19Z"
+   "detailAt": "2026-12-30T08:30:40Z"
+  },
+  {
+   "id": "d49bfc6c-1223-4067-865b-fc4df1bf6c31",
+   "ref": "HoPR-NCB-G-0035-2019-BID-Open",
+   "lot": "1",
+   "title": "Procurement of Uniforms",
+   "desc": "Procurement of 2nd round women and men Traditional cloth high quality sample is mandatory",
+   "entity": "Houses of Peoples Representative",
+   "branch": "",
+   "area": "other",
+   "cat": "uniform",
+   "kind": "tender",
+   "deadline": "2027-01-08T07:00:00Z",
+   "opening": "2027-01-08T08:00:00Z",
+   "invited": "2026-12-29T21:00:00Z",
+   "town": "4kilo",
+   "street": "a.a",
+   "room": "2nd floor room no. 46",
+   "phone": "+251111300356",
+   "email": "eyobmulug@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/tendering/d49bfc6c-1223-4067-865b-fc4df1bf6c31/open",
+   "fee": 200.0,
+   "security": 20000.0,
+   "forms": [
+    "Letter from Small and Micro Enterprise",
+    "CPO",
+    "Bank Guarantee"
+   ],
+   "docs": [],
+   "terms": "1. The House of Peoples' Representatives has the right of fully or partially to reject the bid\n2. Sample is mandatory\n3. አቅራቢ ድርጅቶች፡ ስራው ሲያልቅ ተቋሙ ድረስ ዕቃውን ማድረስ",
+   "clarify": "2027-01-03T14:00:00Z",
+   "sample": true,
+   "key": false,
+   "detailAt": "2026-12-30T08:30:40Z",
+   "firstSeen": "2026-12-30T08:30:40Z"
   },
   {
    "id": "be094f66-2702-409c-bdd0-719565925fed",
@@ -1612,6 +1575,40 @@
    "sample": true,
    "key": false,
    "detailAt": "2026-12-30T06:36:46Z"
+  },
+  {
+   "id": "b04c2a4a-00f8-4d17-b7c1-fdc21a8ab855",
+   "ref": "MoLS-NCB-G-0075-2019-BID-Open",
+   "lot": "1",
+   "title": "Procurement of Uniforms",
+   "desc": "Procurement of Uniforms(መጋረጃ) of Agarfa A.T.V.E.T. College",
+   "entity": "Ministry of Labor and Skills",
+   "branch": "Agarfa ATVET",
+   "area": "other",
+   "cat": "home",
+   "kind": "tender",
+   "deadline": "2027-01-11T11:00:00Z",
+   "opening": "2027-01-11T12:00:00Z",
+   "invited": "2026-12-29T21:00:00Z",
+   "town": "Agarfa",
+   "street": "Bale robe agarfa",
+   "room": "4",
+   "phone": "+251922565819",
+   "email": "aliyioumer19@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/tendering/b04c2a4a-00f8-4d17-b7c1-fdc21a8ab855/open",
+   "fee": 200.0,
+   "security": 0.0,
+   "forms": [
+    "Letter from Small and Micro Enterprise",
+    "CPO"
+   ],
+   "docs": [],
+   "terms": "ማሳሰቢያ ለተጫራቾች፡-\n- ተጫራቾች ለሚጫረቱባቸው መጋረጃ ናሙናዎችን ከጨረታ መክፈቻው ቀንና ሠዓት በፊት አዲስ አበባ 22/ሃያ ሁለት/ አካባቢ ከአዲስ ሕይወት ሆስፒታል ፊት ለፊት የሚገኘው አላጌ የግብርና ኮሌጅ ቅጥር ግቢ ውስጥ የሚገኘው የኮሌጃችን(አጋርፋ ግ/ቴ/ሙ/ት/ትና ሥ/ኮሌጅ) ጉዳይ አስፈጻሚ ጽ/ቤት በመቅረብ ማስረከብ ይኖርባቸዋል፡፡\n- በጨረታው አሸናፊ የሚሆኑ ተጫራቾች የአሸነፈውን መጋረጃ የማስጫኛና ማስወረጃ ወጪዎችን በመሸፈን አዲስ አበባ 22/ሃያ ሁለት/ አካባቢ ከአዲስ ሕይወት ሆስፒታል ፊትለፊት በሚገኘው አላጌ የግብርና ኮሌጅ ቅጥር ግቢ ውስጥ በሚገኘው የኮሌጃችን(አጋርፋ ግ/ቴ/ሙ/ት/ትና ሥ/ኮሌጅ) ግምጃ ቤት ድረስ በማቅረብ ማስረከብ ይኖርባቸዋል፡፡\n- በጨረታው አሸናፊ የሚሆነው ድርጅት የአሸነፈውን መጋረጃ ባሌ-አጋርፋ የሚገኘው ኮሌጃችን ማለትም አጋርፋ የግብርና ቴክኒክና ሙያ ትምህርትና ሥልጠና ኮሌጅ ድረስ በመምጣት መጋረጃውን መግጠም ይኖርበታል፤\n- ማንኛውም ተጫራች ለሚጫረታቸው ዕቃዎች በሁኔታ ላይ ያልተመሰረተ የጨረታ ማስከበሪያ ብር 9000.00(ዘጠኝ ሺህ) ብቻ የባንክ ዋስትና(C.P.O)በአጋርፋ የግብርና ቴክኒክና ሙያ ትምህርትና ሥልጠና ኮሌጅ ስም በማዘጋጀት ማቅረብ አለበት፡፡\n- የጨረታው አሸናፊ ያልሆኑ ተወዳዳሪዎች ለጨረታ ዋስትና ያስያዙት የባንክ ዋስትና(CPO) የጨረታ ውጤት ከተገለጸ 7(ሰባት) ቀን በኋላ አሸናፊ ድርጅቶች ውሉን እንደፈረሙ ተመላሽ ይደረግላቸዋል፡፡\n- የጨረታው አሸናፊዎች የአሸነፉባቸውን ዕቃዎች የርክክብ ማጠናቀቂያ ጊዜያቸው በአጭር ጊዜ ውስጥ ሲሆን በውል ስምምነት ውስጥ የሚገለጽ ይሆናል፡፡\n- ኮሌጁ የተሻለ መንገድ ከአገኘ ጨረታውን ሙሉ በሙሉ ወይም በከፊል የመሰረዝ መብቱ የተጠበቀ ነው፡፡\nተጫራቾች ማብራሪያ ቢፈልጉ፡- - 0949957011 አቶ አሳልፍ ትርፌ ወይም\n-0922565819 አቶ አልይ ዑመር በመደወል ማብራሪያ መጠይቅ ይችላሉ፡፡",
+   "clarify": "2027-01-04T14:00:00Z",
+   "sample": true,
+   "key": false,
+   "detailAt": "2026-12-30T08:30:40Z",
+   "firstSeen": "2026-12-30T08:30:40Z"
   },
   {
    "id": "ce5e31c6-8f96-424e-9401-34c8f937ab58",
@@ -1682,7 +1679,7 @@
    "clarify": "2026-12-31T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2026-12-29T20:27:19Z"
+   "detailAt": "2026-12-30T08:30:40Z"
   },
   {
    "id": "b337caab-e49d-4ec0-9923-e574d5bf55ea",
@@ -1704,6 +1701,8 @@
    "phone": "+251462212647",
    "email": "girmaali.w@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/b337caab-e49d-4ec0-9923-e574d5bf55ea/open",
+   "firstSeen": "2026-12-30T06:36:46Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 30000.0,
    "forms": [
@@ -1716,8 +1715,7 @@
    "clarify": "2027-01-03T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T06:36:46Z",
-   "firstSeen": "2026-12-30T06:36:46Z"
+   "detailAt": "2026-12-30T06:36:46Z"
   },
   {
    "id": "208c3f84-3f4d-4c78-bddf-549fb56f7b6c",
@@ -1752,7 +1750,7 @@
    "clarify": "2027-01-02T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2026-12-29T20:27:19Z"
+   "detailAt": "2026-12-30T08:30:40Z"
   },
   {
    "id": "f635ebcc-915e-4a60-aef9-19fb491a6faa",
@@ -1793,6 +1791,118 @@
   }
  ],
  "closed": [
+  {
+   "id": "49fe25fc-687a-4675-8b6b-7dc7722df004",
+   "ref": "AmU-NCB-G-0316-2019-PUR",
+   "lot": "1",
+   "title": "Procurement of Uniforms",
+   "desc": "Procurement of Sport Materials for AMU Main Campus - 1 -",
+   "entity": "Arbaminch University",
+   "branch": "Procurement Admin Director",
+   "area": "south",
+   "cat": "sport",
+   "kind": "quote",
+   "deadline": "2026-12-30T07:00:00Z",
+   "opening": null,
+   "invited": "2026-12-28T13:35:00Z",
+   "town": "Arba Minch",
+   "street": "Arba Minch University Main Campus",
+   "room": "ሕ-263 B-MC-4531",
+   "phone": "+251920567766",
+   "email": "ppad@amu.edu.et",
+   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/af802d90-3929-4b97-bd55-47f515aaef4d/open",
+   "firstSeen": "2026-12-28T14:28:24Z",
+   "movedFrom": null,
+   "fee": null,
+   "security": 0.0,
+   "forms": [],
+   "docs": [
+    "Vat Registration Certificate",
+    "Valid Tax Clearance Certificate",
+    "Business Organization Registration Certificate",
+    "Other Documents",
+    "Valid Trade License"
+   ],
+   "terms": "ጥራቱንና የወቅቱን የገበያ ዋጋ ባገናዘበ መልኩ አሸናፊ የሆነ ድርጅት ያሸነፈበት ዕቃ በቀረበዉ ዝርዝር መግለጫ (Specification) መሰረት ጥራቱ በባለሙያ ሲረጋገጥ አርባ ምንጭ ዩኒቨርሲቲ ዋና ግቢ ዕቃ ግምጃ ቤት ገቢ መሆን ይኖርበታል፡፡\n አሸናፊ የሆነ ድርጅት የትራንስፖርት እና ጫኝ አዉራጅ ወጪ በመሸፈን አርባ ምንጭ ዩኒቨርሲቲ በማድረስ ማስረከብ ይኖርበታል፡፡\n የማይነበቡና ግልፅ ያልሆኑ መረጃዎችን ማቅረብ ከዉድድር ዉጪ ያደርጋል፡፡\n በ Egp Shoping የግዥ ዘዴ ጨረታ ወጥቶ ተወዳድሮ በተደጋጋሚ ጊዜ ያሸነፈና አዋርድ የተደረገለት ነገር ግን ለማቅረብ ፈቃደኛ ያልሆነ ተደዉሎ ስልኩን የማያነሳና ስልኩ ያልሰራ ተጫራች ቢኖር ከዉድድር ዉጪ ይደረጋል፡፡\n አሸናፊ የሆነ ደርጅት በቀረበዉ ዝርዝር መግለጫ (Specification) መሰረት የማቅረብ ግደታ አለበት፡፡\nማሳሰቢያ በተደጋጋሚ ያሸነፈበት አዋርድ ይያያዛል፡፡\n ተወዳዳሪ ድርጅት ሆኖ አሸንፎ እና አዋርድ ተደርጎሌት ያለማቅረብ አይቻልም፡፡ በዉድድሩም ባይተፍ ይመረጣል፡፡ እንደቀድመዉ በዝምታ የማይታለፍ በመሆኑ ተወዳዳሪ ድርጅቶች ዉድድር ዉስጥ ከመግባታቸዉ በፊት ለማቅረብ ሙሉ ፈቃደኛ መሆን ይኖርባቸዋል፡፡\n በዘርፉ ያልተሰማራበትን እና ያልታደሰ የንግድ ፈቃድ እና ታክስ ክሊራንስ በማቅረብ መወዳደር አይቻልም፡፡ ተወዳድሮ የተገኘ እና በግዥ በስራችን ላይ እንቅፋ የፈጠረ አስፈላጊዉ እርምጃ እንድወሰድበት ለፌዴራል ግዥ ኤጂንሲ የጥፋተኝነት ሪፖርት በማቅረብ እርምጃ እንድወሰድበት ዩኒቨርሲቲዉ ይገደዳል፡፡\n ዩኒቨርሲቲዉ የተሸለ መንገድ ካገኜ ጨረታዉን በሙሉም ሆነ በከፍል የመሰረዝ መብቱ የተጠበቀ ነዉ፡፡",
+   "clarify": "2026-12-30T07:00:00Z",
+   "sample": false,
+   "key": false,
+   "detailAt": "2026-12-30T06:36:46Z",
+   "withdrawn": false
+  },
+  {
+   "id": "aa48cd86-6f0c-48c9-84f2-0128c48250bb",
+   "ref": "MOD-NCB-G-1082-2019-BID-Open",
+   "lot": "1",
+   "title": "Procurement of Uniforms",
+   "desc": "Procurement of Uniforms S.N",
+   "entity": "Ministry of Defense",
+   "branch": "",
+   "area": "near",
+   "cat": "uniform",
+   "kind": "tender",
+   "deadline": "2026-12-30T07:00:00Z",
+   "opening": "2026-12-30T08:00:00Z",
+   "invited": "2026-12-20T21:00:00Z",
+   "town": "hawassa",
+   "street": "shashamanne to hawassa",
+   "room": "7",
+   "phone": "+251940245240",
+   "email": "abebetasew549@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/tendering/aa48cd86-6f0c-48c9-84f2-0128c48250bb/open",
+   "firstSeen": "2026-12-20T21:00:00Z",
+   "movedFrom": null,
+   "fee": 200.0,
+   "security": 13000.0,
+   "forms": [
+    "Letter from Small and Micro Enterprise",
+    "CPO",
+    "Bank Guarantee"
+   ],
+   "docs": [],
+   "terms": "The procuring entity has the right to cancel the bid fully or partially and supplier must be deliver the item to toga south command HQ store",
+   "clarify": "2026-12-25T14:00:00Z",
+   "sample": false,
+   "key": false,
+   "detailAt": "2026-12-30T06:36:46Z",
+   "withdrawn": false
+  },
+  {
+   "id": "ec57c7e3-5148-40ba-8ebb-7400e452e547",
+   "ref": "NSLSC-NCB-G-0060-2019-BID-Open",
+   "lot": "1",
+   "title": "Procurement of Uniforms",
+   "desc": "Procurement of Uniforms",
+   "entity": "Nefas Silk Lafto Sub City",
+   "branch": "",
+   "area": "other",
+   "cat": "uniform",
+   "kind": "tender",
+   "deadline": "2026-12-30T07:00:00Z",
+   "opening": "2026-12-30T08:00:00Z",
+   "invited": "2026-12-20T21:00:00Z",
+   "town": "AA",
+   "street": "NIFAS SILK LAFTO SUBCITY GARMENT",
+   "room": "FLOOR/09",
+   "phone": "+251922559455",
+   "email": "kidylovly2012@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/tendering/ec57c7e3-5148-40ba-8ebb-7400e452e547/open",
+   "firstSeen": "2026-12-20T21:00:00Z",
+   "movedFrom": null,
+   "fee": 200.0,
+   "security": 25000.0,
+   "forms": [
+    "CPO",
+    "Letter from Small and Micro Enterprise"
+   ],
+   "docs": [],
+   "terms": "ተቀማች ጨረታዉን በሙሉም ሆነ በከፊል የመሰረዝ መብቱ የተጠበቀ ነዉ::\nጨረታ ከመከፈቱ በፊት ለሁሉም አይተሞች ሳምፕል መቅረብ አለበት::",
+   "clarify": "2026-12-25T14:00:00Z",
+   "sample": true,
+   "key": false,
+   "detailAt": "2026-12-29T20:27:19Z",
+   "withdrawn": false
+  },
   {
    "id": "a9320771-9f51-48d7-9e0b-bbf4ddf7a949",
    "ref": "SSGI-NCB-NC-0046-2019-PUR",
