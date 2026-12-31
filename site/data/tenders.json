@@ -1,7 +1,7 @@
 {
- "checkedAt": "2026-12-30T22:27:24Z",
+ "checkedAt": "2026-12-31T00:40:44Z",
  "starter": false,
- "totalOpen": 561,
+ "totalOpen": 562,
  "tenders": [
   {
    "id": "6d15eb95-2c45-4eb0-9381-d8d47ecb5165",
@@ -287,7 +287,7 @@
    "clarify": "2026-11-18T08:30:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T10:27:40Z"
+   "detailAt": "2026-12-31T00:40:44Z"
   },
   {
    "id": "3ed19a49-d74d-40ed-860d-b04bbfb61ec6",
@@ -324,7 +324,7 @@
    "clarify": "2026-12-22T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-30T12:33:04Z"
+   "detailAt": "2026-12-31T00:40:44Z"
   },
   {
    "id": "e4cb7a9e-3e46-425b-bb63-e9e611117d25",
@@ -361,7 +361,7 @@
    "clarify": "2026-12-29T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-30T10:27:40Z"
+   "detailAt": "2026-12-31T00:40:44Z"
   },
   {
    "id": "3e1281dd-fa6c-4c7b-8678-2cfda085ad4d",
@@ -472,7 +472,7 @@
    "clarify": "2026-12-30T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T12:33:04Z"
+   "detailAt": "2026-12-31T00:40:44Z"
   },
   {
    "id": "69fc9587-df4b-4fad-938b-9cc574fb0dae",
@@ -1260,7 +1260,7 @@
    "clarify": "2026-12-26T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T10:27:40Z"
+   "detailAt": "2026-12-31T00:40:44Z"
   },
   {
    "id": "7d87b987-b298-4c12-833c-e2612b5c5929",
@@ -1610,7 +1610,7 @@
    "clarify": "2027-01-03T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T10:27:40Z"
+   "detailAt": "2026-12-31T00:40:44Z"
   },
   {
    "id": "05bdb755-4e44-41f5-aa9d-357886bfdc7f",
@@ -1647,7 +1647,7 @@
    "clarify": "2027-01-08T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T12:33:04Z"
+   "detailAt": "2026-12-31T00:40:44Z"
   },
   {
    "id": "1fbca092-6fcd-45d7-bfa6-6ab1eeeecb15",
@@ -1821,7 +1821,7 @@
    "clarify": "2027-01-03T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-30T10:27:40Z"
+   "detailAt": "2026-12-31T00:40:44Z"
   },
   {
    "id": "b337caab-e49d-4ec0-9923-e574d5bf55ea",
