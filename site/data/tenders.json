@@ -1,221 +1,8 @@
 {
- "checkedAt": "2026-12-31T06:37:43Z",
+ "checkedAt": "2026-12-31T08:30:13Z",
  "starter": false,
- "totalOpen": 557,
+ "totalOpen": 524,
  "tenders": [
-  {
-   "id": "af14fbba-992a-4a07-9068-5b1ddd08cad9",
-   "ref": "FTVETI-NCB-G-0070-2019-BID-Open",
-   "lot": "1",
-   "title": "Procurement of Sport Materials",
-   "desc": "Procurement of Sport Materials 004",
-   "entity": "Federal Technical and Vocational Education and Training Institute",
-   "branch": "",
-   "area": "other",
-   "cat": "sport",
-   "kind": "tender",
-   "deadline": "2026-12-31T07:00:00Z",
-   "opening": "2026-12-31T08:00:00Z",
-   "invited": "2026-12-21T21:00:00Z",
-   "town": "AA",
-   "street": "lamberet",
-   "room": "01",
-   "phone": "+251116466445",
-   "email": "info@ftvti.edu.et",
-   "url": "https://production.egp.gov.et/egp/bids/all/tendering/af14fbba-992a-4a07-9068-5b1ddd08cad9/open",
-   "firstSeen": "2026-12-21T21:00:00Z",
-   "movedFrom": null,
-   "fee": 200.0,
-   "security": 150000.0,
-   "forms": [
-    "Bank Guarantee"
-   ],
-   "docs": [],
-   "terms": "ጨረታውን ሙሉ በሙሉ ወይም በከፊል የመሰረዝ መብቱ የተጠበቀ ነው፡፡\nCPO ባካል ማምጣት ግድ ነው፡፡\nናሙና ማምጣት ግድ ነው፡፡\nkey share በስዓቱ ማድረግ አለባችሁ፡፡",
-   "clarify": "2026-12-26T14:00:00Z",
-   "sample": true,
-   "key": true,
-   "detailAt": "2026-12-30T20:26:22Z"
-  },
-  {
-   "id": "4e00f9af-9e5e-4339-85ec-9e134c0f0933",
-   "ref": "MOD-NCB-G-1094-2019-BID-Open",
-   "lot": "1",
-   "title": "Procurement of Sanitary Items",
-   "desc": "Procurement of sanitary materials M.S.C 55/መከ/መቻል ስፖርት ክለብ የፅዳት ዕቃዎች ግዥ 55",
-   "entity": "Ministry of Defense",
-   "branch": "",
-   "area": "other",
-   "cat": "sport",
-   "kind": "tender",
-   "deadline": "2026-12-31T07:00:00Z",
-   "opening": "2026-12-31T08:00:00Z",
-   "invited": "2026-12-21T21:00:00Z",
-   "town": "A.A",
-   "street": "janmeda",
-   "room": "--",
-   "phone": "+251947020213",
-   "email": "yalemashebr7@gmail.com",
-   "url": "https://production.egp.gov.et/egp/bids/all/tendering/4e00f9af-9e5e-4339-85ec-9e134c0f0933/open",
-   "firstSeen": "2026-12-21T21:00:00Z",
-   "movedFrom": null,
-   "fee": 200.0,
-   "security": 30000.0,
-   "forms": [
-    "Letter from Small and Micro Enterprise",
-    "Bank Guarantee",
-    "CPO"
-   ],
-   "docs": [],
-   "terms": "መስራቤቱ ጨረታውን ሙሉ በሙሉ ወይም በከፊል የመሰረዝ መብቱ የተጠበቀ ነው፡፡ተጫራቾች ስፒኦ ማቅረብ አለባቸው፡፡ለምታቀርቡት ዕቃ ጥራት ያለው መሆን አለበት",
-   "clarify": "2026-12-26T14:00:00Z",
-   "sample": false,
-   "key": false,
-   "detailAt": "2026-12-30T20:26:22Z"
-  },
-  {
-   "id": "71bca3bc-edb8-4cdf-ae4e-9a688996af6f",
-   "ref": "NSLSC-NCB-G-0062-2019-BID-Open",
-   "lot": "1",
-   "title": "Procurement of Uniforms",
-   "desc": "Procurement of Uniforms",
-   "entity": "Nefas Silk Lafto Sub City",
-   "branch": "",
-   "area": "other",
-   "cat": "uniform",
-   "kind": "tender",
-   "deadline": "2026-12-31T07:00:00Z",
-   "opening": "2026-12-31T08:00:00Z",
-   "invited": "2026-12-21T21:00:00Z",
-   "town": "Addis Abeba",
-   "street": "n/s/l/s/city d/c/w/office",
-   "room": "5th floor",
-   "phone": "+251932990363",
-   "email": "nsldesign@gmail.com",
-   "url": "https://production.egp.gov.et/egp/bids/all/tendering/71bca3bc-edb8-4cdf-ae4e-9a688996af6f/open",
-   "firstSeen": "2026-12-21T21:00:00Z",
-   "movedFrom": null,
-   "fee": 200.0,
-   "security": 100000.0,
-   "forms": [
-    "Letter from Small and Micro Enterprise",
-    "Bank Guarantee"
-   ],
-   "docs": [],
-   "terms": "• ማንኛውም ተጫራች ጨረታው እንደተዘጋ የመጫረቻ ቁልፉን /Key share/ እስከ መዝግያ ሰአት መላክ አለባቸው በተጨማሪም ሲ.ፒ.ኦ / በአካል / ቢሮ ድረስ ማቅረብ አለባቸው እነዚህን መረጃዎች ሳያሟላ የሚመጣ ማኛውንም ተጫራች የማናስተናግድ መሆኑን እናሳውቃለን ፡፡መስርያ ቤቱ ጨረታውን በከፊልም ይሁን ሙሉ ለሙሉ የመረዝ መብቱ የተጠበቀ ፡፡",
-   "clarify": "2026-12-26T14:00:00Z",
-   "sample": false,
-   "key": true,
-   "detailAt": "2026-12-30T22:27:24Z"
-  },
-  {
-   "id": "7d33ee2b-89e3-44af-91e4-78265f39147c",
-   "ref": "DMU-NCB-G-0020-2019-BID-Open",
-   "lot": "1",
-   "title": "Procurement of Uniforms",
-   "desc": "ለደብረ ማርቆስ ዩኒቨርስቲ የተለያዩ ክፍሎች የጫማ ግዥ",
-   "entity": "Debremarkos University",
-   "branch": "Procurement Directorete Main Campus",
-   "area": "other",
-   "cat": "shoes",
-   "kind": "tender",
-   "deadline": "2026-12-31T07:00:00Z",
-   "opening": "2026-12-31T08:00:00Z",
-   "invited": "2026-12-13T21:00:00Z",
-   "town": "Debre markos",
-   "street": "Hadds Almayhue",
-   "room": "Tewodros Bekaffa Building G+0 Office No. 12",
-   "phone": "+251911113193",
-   "email": "beletu_misganaw@dmu.edu.et",
-   "url": "https://production.egp.gov.et/egp/bids/all/tendering/7d33ee2b-89e3-44af-91e4-78265f39147c/open",
-   "firstSeen": "2026-12-13T21:00:00Z",
-   "movedFrom": null,
-   "fee": 300.0,
-   "security": 200000.0,
-   "forms": [
-    "Bank Guarantee",
-    "Letter from Small and Micro Enterprise",
-    "CPO"
-   ],
-   "docs": [],
-   "terms": "ማሣሰቢያ፡- - ዩኒቨርሲቲው የተሻለ አማራጭ ካገኘ ጨረታውን በከፊልም ሆነ በሙሉ የመሰረዝ መብቱ የተጠበቀ ነው፡፡ - የጨረታ ማስከበሪያ(200,000.00) ቢድ ቦንድ/CPO፤ ጥቃቅን አነስተኛ ለሆኑ ከሚመለከተው መስሪያ ቤት የዋስትና ደብዳቤ ላይ የጨረታው ሎት ተጠቅሶ እና የዋስትናው የብር መጠን ተካቶ የጨረታው ጊዜ ከመጠናቀቁ አንድ ቀን አስቀድመው ደ/ማርቆስ ዩኒቨርሲቲ (ዋና ካምፓስ) ግዥ ክፍል ቴዎድሮስ በካፋ ህንፃ G+0 ቢሮ ቁጥር 12 ማቅረብ ይኖርበታል 2. የደንብ ልብሱን ናሙናሙ ደብረ ማርቆስ ዩኒቨርስቲ ባቀረበው መሰረት ነው",
-   "clarify": "2026-12-18T14:00:00Z",
-   "sample": true,
-   "key": false,
-   "detailAt": "2026-12-30T20:26:22Z"
-  },
-  {
-   "id": "d39ab6e9-9718-4fc2-b80c-f1afbfeabeff",
-   "ref": "AACRA-NCB-G-0873-2019-PUR",
-   "lot": "1",
-   "title": "Procurement of Spare Parts",
-   "desc": "ሻተር መጋረጃ ለቢሮ አገልግሎት80m2 S.R NO 284372",
-   "entity": "Addis Ababa Road Authority",
-   "branch": "Equipment Maintenance and Administration Directorate",
-   "area": "other",
-   "cat": "home",
-   "kind": "quote",
-   "deadline": "2026-12-31T07:49:57Z",
-   "opening": null,
-   "invited": "2026-12-29T05:30:00Z",
-   "town": "Addis Ababa",
-   "street": "AK/K/ SUBCITY in front of ANBESA depo",
-   "room": "1 Foor",
-   "phone": "+251116195037",
-   "email": "Menberenati@gmail.com",
-   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/c0b8925e-c381-42cd-8b7d-73c9838fc168/open",
-   "firstSeen": "2026-12-30T08:30:40Z",
-   "movedFrom": null,
-   "fee": null,
-   "security": 0.0,
-   "forms": [],
-   "docs": [
-    "Valid Trade License",
-    "Valid Tax Clearance Certificate",
-    "Business Organization Registration Certificate"
-   ],
-   "terms": "ባለስልጣን መስሪያ ቤቱ ጨረታውን በሙሉም ሆነ በከፊል የመሰረዝ መብቱ የተጠበቀ ነው፡፡ አሸናፈው /አቅራበው ድርጅት እቃውን የባለስልጣን መስሪያ ቤት አቃቂ ቃሊቲ አንበሳ ጋራዥ ዲፖ ፊት ለፊት የሚገኘው የአዲስ አበባ ከተማ መንገዶች ባለስልጣን የመሳሪዎች ጥገና አስተዳደር ስቶር ወሰዶ የማስረከብ ግዴታ አለበት፡፡\nበተጨማሪም አቅራቢው የሚያቀርባቸው መለዋወጫዎች በቴክኒክ ኮሚቴ ታይቶ በተጠየቀው መሰረት መስፈርቱን ካለሟላ መለዋወጫው ውድቅ ይደረጋል ፡፡\nስልክ ቁጥር 0116195037",
-   "clarify": "2026-12-28T21:00:00Z",
-   "sample": false,
-   "key": false,
-   "detailAt": "2026-12-30T22:27:24Z"
-  },
-  {
-   "id": "26fa159e-6980-4e79-b9ce-37951beb08cc",
-   "ref": "NISS-NCB-G-0068-2019-PUR",
-   "lot": "1",
-   "title": "Procurement of Spare Parts",
-   "desc": "የታፒሰሪ የስፌት መኪና መርፌ & ክር",
-   "entity": "National Intelligence and Security Service",
-   "branch": "National Intelligence and Security Service",
-   "area": "other",
-   "cat": "sewing",
-   "kind": "quote",
-   "deadline": "2026-12-31T08:30:00Z",
-   "opening": null,
-   "invited": "2026-11-09T05:30:00Z",
-   "town": "Addis Ababa",
-   "street": "Kebena shell",
-   "room": "03",
-   "phone": "+25111261642",
-   "email": "log@gmail.com",
-   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/94e858b9-3db4-4dc0-a385-70e7cd4c925b/open",
-   "firstSeen": "2026-12-30T10:27:40Z",
-   "movedFrom": null,
-   "fee": null,
-   "security": 0.0,
-   "forms": [],
-   "docs": [
-    "Valid Trade License",
-    "Vat Registration Certificate",
-    "Business Organization Registration Certificate"
-   ],
-   "terms": "1.THE INSTITUTION HAS THE RIGHT TO CANCEL THE BID FULLY OR PARTIALLY.2 THE SUPPLIER MUST SUBMIT SAMPLE ITEMS IF IT IS NECESSARY",
-   "clarify": "2026-11-18T08:30:00Z",
-   "sample": true,
-   "key": false,
-   "detailAt": "2026-12-31T00:40:44Z"
-  },
   {
    "id": "3ed19a49-d74d-40ed-860d-b04bbfb61ec6",
    "ref": "HUU-NCB-G-0948-2019-PUR",
@@ -361,7 +148,7 @@
    "clarify": "2026-12-30T13:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T20:26:22Z"
+   "detailAt": "2026-12-31T08:30:13Z"
   },
   {
    "id": "74b004d7-c835-423f-bdc7-9c4c6f9b27a6",
@@ -511,7 +298,7 @@
    "clarify": "2026-12-27T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-30T20:26:22Z"
+   "detailAt": "2026-12-31T08:30:13Z"
   },
   {
    "id": "75c4e037-73ff-445f-a98d-bbb7a3282bd2",
@@ -547,7 +334,29 @@
    "clarify": "2026-12-27T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-30T20:26:22Z"
+   "detailAt": "2026-12-31T08:30:13Z"
+  },
+  {
+   "id": "009f5f01-12f8-45a6-a726-d6ae068126e3",
+   "ref": "ACSH-NCB-G-0166-2019-PUR",
+   "lot": "1",
+   "title": "Procurement of Uniforms",
+   "desc": "Purchase of plastic shoes (ኤርገንዶ)",
+   "entity": "Alert Comprhensive Specialized Hospital",
+   "branch": "Purchasing Executive",
+   "area": "other",
+   "cat": "shoes",
+   "kind": "quote",
+   "deadline": "2027-01-01T07:40:50Z",
+   "opening": null,
+   "invited": "2026-12-30T05:30:00Z",
+   "town": "",
+   "street": "",
+   "room": "",
+   "phone": "",
+   "email": "tg@ail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/c14b5914-d5e5-447e-ac80-e3056e08dce4/open",
+   "firstSeen": "2026-12-31T08:30:13Z"
   },
   {
    "id": "40dfc42c-2c43-49e1-8ebd-2d8904d7da1f",
@@ -583,7 +392,7 @@
    "clarify": "2026-12-15T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T20:26:22Z"
+   "detailAt": "2026-12-31T08:30:13Z"
   },
   {
    "id": "8519fec0-f02c-40ce-bc84-68c17fd83a80",
@@ -619,7 +428,7 @@
    "clarify": "2026-12-27T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-30T20:26:22Z"
+   "detailAt": "2026-12-31T08:30:13Z"
   },
   {
    "id": "418c801a-eb5f-4b0d-93ca-69aa652b6ae9",
@@ -655,7 +464,7 @@
    "clarify": "2026-12-26T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-30T20:26:22Z"
+   "detailAt": "2026-12-31T08:30:13Z"
   },
   {
    "id": "41990657-ca9c-4794-8b91-92f2a7ce5e12",
@@ -691,7 +500,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-30T20:26:22Z"
+   "detailAt": "2026-12-31T08:30:13Z"
   },
   {
    "id": "f70a03a6-3183-4311-a1ac-4e733bff0f74",
@@ -763,7 +572,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-30T20:26:22Z"
+   "detailAt": "2026-12-31T08:30:13Z"
   },
   {
    "id": "4ece977c-f213-43b3-baa1-86cf73cd5690",
@@ -800,7 +609,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T20:26:22Z"
+   "detailAt": "2026-12-31T08:30:13Z"
   },
   {
    "id": "f94e8028-fd56-4895-ba66-d810b487c352",
@@ -870,7 +679,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-30T20:26:22Z"
+   "detailAt": "2026-12-31T08:30:13Z"
   },
   {
    "id": "334014cf-8790-47d0-aa50-89e369fac479",
@@ -906,7 +715,7 @@
    "clarify": "2026-12-22T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-30T20:26:22Z"
+   "detailAt": "2026-12-31T08:30:13Z"
   },
   {
    "id": "e80d954d-e3ab-419f-817a-b5d64da3428c",
@@ -1082,7 +891,7 @@
    "clarify": "2026-12-30T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T20:26:22Z"
+   "detailAt": "2026-12-31T08:30:13Z"
   },
   {
    "id": "e01da1e0-c0ab-468d-8ed6-624d6ba8acc6",
@@ -1152,7 +961,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T20:26:22Z"
+   "detailAt": "2026-12-31T08:30:13Z"
   },
   {
    "id": "56e37f74-12c1-4ad1-a8bd-412fd9eeb1af",
@@ -1222,7 +1031,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-30T20:26:22Z"
+   "detailAt": "2026-12-31T08:30:13Z"
   },
   {
    "id": "af636425-ce45-4631-8f47-0be8bba92a7a",
@@ -1292,7 +1101,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T20:26:22Z"
+   "detailAt": "2026-12-31T08:30:13Z"
   },
   {
    "id": "7037cfdf-3fb9-445a-96b7-3bed9e630c20",
@@ -1361,7 +1170,7 @@
    "clarify": "2027-01-01T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-30T20:26:22Z"
+   "detailAt": "2026-12-31T08:30:13Z"
   },
   {
    "id": "adbc3e02-27aa-409b-9950-478edfe82cd7",
@@ -1395,7 +1204,7 @@
    "clarify": "2027-01-02T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-30T20:26:22Z"
+   "detailAt": "2026-12-31T08:30:13Z"
   },
   {
    "id": "53251d5d-0667-4846-aff6-7705de1f4ba8",
@@ -1502,7 +1311,7 @@
    "clarify": "2027-01-02T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T20:26:22Z"
+   "detailAt": "2026-12-31T08:30:13Z"
   },
   {
    "id": "d8462ed5-60d3-45a0-ab93-a8cb12e7416d",
@@ -1611,6 +1420,40 @@
    "detailAt": "2026-12-31T02:30:31Z"
   },
   {
+   "id": "b5e15bf7-d94c-4a03-9f67-d6ccb566610a",
+   "ref": "AACGC&A.B-NCB-NC-0005-2019-BID-Open",
+   "lot": "1",
+   "title": "Procurement of Transportation and Logistics Service",
+   "desc": "በከተማ ውስጥ የትራንስፖርት አገልግሎት የሚሰጡ የመኪና ኪራይ",
+   "entity": "Addis Ababa City Government Culture And Arts Bureau",
+   "branch": "",
+   "area": "other",
+   "cat": "sport",
+   "kind": "tender",
+   "deadline": "2027-01-11T11:00:00Z",
+   "opening": "2027-01-11T12:00:00Z",
+   "invited": "2026-12-30T21:00:00Z",
+   "town": "AA",
+   "street": "Addis Abeba arada giyorgis benin road",
+   "room": "7th /703room",
+   "phone": "+251919851631",
+   "email": "belaytse6@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/tendering/b5e15bf7-d94c-4a03-9f67-d6ccb566610a/open",
+   "fee": 200.0,
+   "security": 10000.0,
+   "forms": [
+    "CPO",
+    "Bank Guarantee"
+   ],
+   "docs": [],
+   "terms": "Addis Ababa culture and Tourism bureau have a right to cancel tender fully and partially",
+   "clarify": "2027-01-04T14:00:00Z",
+   "sample": false,
+   "key": false,
+   "detailAt": "2026-12-31T08:30:13Z",
+   "firstSeen": "2026-12-31T08:30:13Z"
+  },
+  {
    "id": "b04c2a4a-00f8-4d17-b7c1-fdc21a8ab855",
    "ref": "MoLS-NCB-G-0075-2019-BID-Open",
    "lot": "1",
@@ -1679,7 +1522,7 @@
    "clarify": "2027-01-04T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T20:26:22Z"
+   "detailAt": "2026-12-31T08:30:13Z"
   },
   {
    "id": "1cf048f9-be31-408b-af64-6d9986bffeba",
@@ -1784,7 +1627,7 @@
    "clarify": "2027-01-03T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T20:26:22Z"
+   "detailAt": "2026-12-31T08:30:13Z"
   },
   {
    "id": "208c3f84-3f4d-4c78-bddf-549fb56f7b6c",
@@ -1891,10 +1734,229 @@
    "clarify": "2026-02-26T03:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-30T20:26:22Z"
+   "detailAt": "2026-12-31T08:30:13Z"
   }
  ],
  "closed": [
+  {
+   "id": "af14fbba-992a-4a07-9068-5b1ddd08cad9",
+   "ref": "FTVETI-NCB-G-0070-2019-BID-Open",
+   "lot": "1",
+   "title": "Procurement of Sport Materials",
+   "desc": "Procurement of Sport Materials 004",
+   "entity": "Federal Technical and Vocational Education and Training Institute",
+   "branch": "",
+   "area": "other",
+   "cat": "sport",
+   "kind": "tender",
+   "deadline": "2026-12-31T07:00:00Z",
+   "opening": "2026-12-31T08:00:00Z",
+   "invited": "2026-12-21T21:00:00Z",
+   "town": "AA",
+   "street": "lamberet",
+   "room": "01",
+   "phone": "+251116466445",
+   "email": "info@ftvti.edu.et",
+   "url": "https://production.egp.gov.et/egp/bids/all/tendering/af14fbba-992a-4a07-9068-5b1ddd08cad9/open",
+   "firstSeen": "2026-12-21T21:00:00Z",
+   "movedFrom": null,
+   "fee": 200.0,
+   "security": 150000.0,
+   "forms": [
+    "Bank Guarantee"
+   ],
+   "docs": [],
+   "terms": "ጨረታውን ሙሉ በሙሉ ወይም በከፊል የመሰረዝ መብቱ የተጠበቀ ነው፡፡\nCPO ባካል ማምጣት ግድ ነው፡፡\nናሙና ማምጣት ግድ ነው፡፡\nkey share በስዓቱ ማድረግ አለባችሁ፡፡",
+   "clarify": "2026-12-26T14:00:00Z",
+   "sample": true,
+   "key": true,
+   "detailAt": "2026-12-30T20:26:22Z",
+   "withdrawn": false
+  },
+  {
+   "id": "4e00f9af-9e5e-4339-85ec-9e134c0f0933",
+   "ref": "MOD-NCB-G-1094-2019-BID-Open",
+   "lot": "1",
+   "title": "Procurement of Sanitary Items",
+   "desc": "Procurement of sanitary materials M.S.C 55/መከ/መቻል ስፖርት ክለብ የፅዳት ዕቃዎች ግዥ 55",
+   "entity": "Ministry of Defense",
+   "branch": "",
+   "area": "other",
+   "cat": "sport",
+   "kind": "tender",
+   "deadline": "2026-12-31T07:00:00Z",
+   "opening": "2026-12-31T08:00:00Z",
+   "invited": "2026-12-21T21:00:00Z",
+   "town": "A.A",
+   "street": "janmeda",
+   "room": "--",
+   "phone": "+251947020213",
+   "email": "yalemashebr7@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/tendering/4e00f9af-9e5e-4339-85ec-9e134c0f0933/open",
+   "firstSeen": "2026-12-21T21:00:00Z",
+   "movedFrom": null,
+   "fee": 200.0,
+   "security": 30000.0,
+   "forms": [
+    "Letter from Small and Micro Enterprise",
+    "Bank Guarantee",
+    "CPO"
+   ],
+   "docs": [],
+   "terms": "መስራቤቱ ጨረታውን ሙሉ በሙሉ ወይም በከፊል የመሰረዝ መብቱ የተጠበቀ ነው፡፡ተጫራቾች ስፒኦ ማቅረብ አለባቸው፡፡ለምታቀርቡት ዕቃ ጥራት ያለው መሆን አለበት",
+   "clarify": "2026-12-26T14:00:00Z",
+   "sample": false,
+   "key": false,
+   "detailAt": "2026-12-30T20:26:22Z",
+   "withdrawn": false
+  },
+  {
+   "id": "71bca3bc-edb8-4cdf-ae4e-9a688996af6f",
+   "ref": "NSLSC-NCB-G-0062-2019-BID-Open",
+   "lot": "1",
+   "title": "Procurement of Uniforms",
+   "desc": "Procurement of Uniforms",
+   "entity": "Nefas Silk Lafto Sub City",
+   "branch": "",
+   "area": "other",
+   "cat": "uniform",
+   "kind": "tender",
+   "deadline": "2026-12-31T07:00:00Z",
+   "opening": "2026-12-31T08:00:00Z",
+   "invited": "2026-12-21T21:00:00Z",
+   "town": "Addis Abeba",
+   "street": "n/s/l/s/city d/c/w/office",
+   "room": "5th floor",
+   "phone": "+251932990363",
+   "email": "nsldesign@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/tendering/71bca3bc-edb8-4cdf-ae4e-9a688996af6f/open",
+   "firstSeen": "2026-12-21T21:00:00Z",
+   "movedFrom": null,
+   "fee": 200.0,
+   "security": 100000.0,
+   "forms": [
+    "Letter from Small and Micro Enterprise",
+    "Bank Guarantee"
+   ],
+   "docs": [],
+   "terms": "• ማንኛውም ተጫራች ጨረታው እንደተዘጋ የመጫረቻ ቁልፉን /Key share/ እስከ መዝግያ ሰአት መላክ አለባቸው በተጨማሪም ሲ.ፒ.ኦ / በአካል / ቢሮ ድረስ ማቅረብ አለባቸው እነዚህን መረጃዎች ሳያሟላ የሚመጣ ማኛውንም ተጫራች የማናስተናግድ መሆኑን እናሳውቃለን ፡፡መስርያ ቤቱ ጨረታውን በከፊልም ይሁን ሙሉ ለሙሉ የመረዝ መብቱ የተጠበቀ ፡፡",
+   "clarify": "2026-12-26T14:00:00Z",
+   "sample": false,
+   "key": true,
+   "detailAt": "2026-12-30T22:27:24Z",
+   "withdrawn": false
+  },
+  {
+   "id": "7d33ee2b-89e3-44af-91e4-78265f39147c",
+   "ref": "DMU-NCB-G-0020-2019-BID-Open",
+   "lot": "1",
+   "title": "Procurement of Uniforms",
+   "desc": "ለደብረ ማርቆስ ዩኒቨርስቲ የተለያዩ ክፍሎች የጫማ ግዥ",
+   "entity": "Debremarkos University",
+   "branch": "Procurement Directorete Main Campus",
+   "area": "other",
+   "cat": "shoes",
+   "kind": "tender",
+   "deadline": "2026-12-31T07:00:00Z",
+   "opening": "2026-12-31T08:00:00Z",
+   "invited": "2026-12-13T21:00:00Z",
+   "town": "Debre markos",
+   "street": "Hadds Almayhue",
+   "room": "Tewodros Bekaffa Building G+0 Office No. 12",
+   "phone": "+251911113193",
+   "email": "beletu_misganaw@dmu.edu.et",
+   "url": "https://production.egp.gov.et/egp/bids/all/tendering/7d33ee2b-89e3-44af-91e4-78265f39147c/open",
+   "firstSeen": "2026-12-13T21:00:00Z",
+   "movedFrom": null,
+   "fee": 300.0,
+   "security": 200000.0,
+   "forms": [
+    "Bank Guarantee",
+    "Letter from Small and Micro Enterprise",
+    "CPO"
+   ],
+   "docs": [],
+   "terms": "ማሣሰቢያ፡- - ዩኒቨርሲቲው የተሻለ አማራጭ ካገኘ ጨረታውን በከፊልም ሆነ በሙሉ የመሰረዝ መብቱ የተጠበቀ ነው፡፡ - የጨረታ ማስከበሪያ(200,000.00) ቢድ ቦንድ/CPO፤ ጥቃቅን አነስተኛ ለሆኑ ከሚመለከተው መስሪያ ቤት የዋስትና ደብዳቤ ላይ የጨረታው ሎት ተጠቅሶ እና የዋስትናው የብር መጠን ተካቶ የጨረታው ጊዜ ከመጠናቀቁ አንድ ቀን አስቀድመው ደ/ማርቆስ ዩኒቨርሲቲ (ዋና ካምፓስ) ግዥ ክፍል ቴዎድሮስ በካፋ ህንፃ G+0 ቢሮ ቁጥር 12 ማቅረብ ይኖርበታል 2. የደንብ ልብሱን ናሙናሙ ደብረ ማርቆስ ዩኒቨርስቲ ባቀረበው መሰረት ነው",
+   "clarify": "2026-12-18T14:00:00Z",
+   "sample": true,
+   "key": false,
+   "detailAt": "2026-12-30T20:26:22Z",
+   "withdrawn": false
+  },
+  {
+   "id": "d39ab6e9-9718-4fc2-b80c-f1afbfeabeff",
+   "ref": "AACRA-NCB-G-0873-2019-PUR",
+   "lot": "1",
+   "title": "Procurement of Spare Parts",
+   "desc": "ሻተር መጋረጃ ለቢሮ አገልግሎት80m2 S.R NO 284372",
+   "entity": "Addis Ababa Road Authority",
+   "branch": "Equipment Maintenance and Administration Directorate",
+   "area": "other",
+   "cat": "home",
+   "kind": "quote",
+   "deadline": "2026-12-31T07:49:57Z",
+   "opening": null,
+   "invited": "2026-12-29T05:30:00Z",
+   "town": "Addis Ababa",
+   "street": "AK/K/ SUBCITY in front of ANBESA depo",
+   "room": "1 Foor",
+   "phone": "+251116195037",
+   "email": "Menberenati@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/c0b8925e-c381-42cd-8b7d-73c9838fc168/open",
+   "firstSeen": "2026-12-30T08:30:40Z",
+   "movedFrom": null,
+   "fee": null,
+   "security": 0.0,
+   "forms": [],
+   "docs": [
+    "Valid Trade License",
+    "Valid Tax Clearance Certificate",
+    "Business Organization Registration Certificate"
+   ],
+   "terms": "ባለስልጣን መስሪያ ቤቱ ጨረታውን በሙሉም ሆነ በከፊል የመሰረዝ መብቱ የተጠበቀ ነው፡፡ አሸናፈው /አቅራበው ድርጅት እቃውን የባለስልጣን መስሪያ ቤት አቃቂ ቃሊቲ አንበሳ ጋራዥ ዲፖ ፊት ለፊት የሚገኘው የአዲስ አበባ ከተማ መንገዶች ባለስልጣን የመሳሪዎች ጥገና አስተዳደር ስቶር ወሰዶ የማስረከብ ግዴታ አለበት፡፡\nበተጨማሪም አቅራቢው የሚያቀርባቸው መለዋወጫዎች በቴክኒክ ኮሚቴ ታይቶ በተጠየቀው መሰረት መስፈርቱን ካለሟላ መለዋወጫው ውድቅ ይደረጋል ፡፡\nስልክ ቁጥር 0116195037",
+   "clarify": "2026-12-28T21:00:00Z",
+   "sample": false,
+   "key": false,
+   "detailAt": "2026-12-30T22:27:24Z",
+   "withdrawn": false
+  },
+  {
+   "id": "26fa159e-6980-4e79-b9ce-37951beb08cc",
+   "ref": "NISS-NCB-G-0068-2019-PUR",
+   "lot": "1",
+   "title": "Procurement of Spare Parts",
+   "desc": "የታፒሰሪ የስፌት መኪና መርፌ & ክር",
+   "entity": "National Intelligence and Security Service",
+   "branch": "National Intelligence and Security Service",
+   "area": "other",
+   "cat": "sewing",
+   "kind": "quote",
+   "deadline": "2026-12-31T08:30:00Z",
+   "opening": null,
+   "invited": "2026-11-09T05:30:00Z",
+   "town": "Addis Ababa",
+   "street": "Kebena shell",
+   "room": "03",
+   "phone": "+25111261642",
+   "email": "log@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/94e858b9-3db4-4dc0-a385-70e7cd4c925b/open",
+   "firstSeen": "2026-12-30T10:27:40Z",
+   "movedFrom": null,
+   "fee": null,
+   "security": 0.0,
+   "forms": [],
+   "docs": [
+    "Valid Trade License",
+    "Vat Registration Certificate",
+    "Business Organization Registration Certificate"
+   ],
+   "terms": "1.THE INSTITUTION HAS THE RIGHT TO CANCEL THE BID FULLY OR PARTIALLY.2 THE SUPPLIER MUST SUBMIT SAMPLE ITEMS IF IT IS NECESSARY",
+   "clarify": "2026-11-18T08:30:00Z",
+   "sample": true,
+   "key": false,
+   "detailAt": "2026-12-31T00:40:44Z",
+   "withdrawn": false
+  },
   {
    "id": "6d15eb95-2c45-4eb0-9381-d8d47ecb5165",
    "ref": "MOD-NCB-G-0889-2019-PUR",
