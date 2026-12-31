@@ -1,7 +1,7 @@
 {
- "checkedAt": "2026-12-31T14:28:09Z",
+ "checkedAt": "2026-12-31T16:28:23Z",
  "starter": false,
- "totalOpen": 547,
+ "totalOpen": 545,
  "tenders": [
   {
    "id": "69fc9587-df4b-4fad-938b-9cc574fb0dae",
@@ -38,7 +38,7 @@
    "clarify": "2026-12-29T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-31T02:30:31Z"
+   "detailAt": "2026-12-31T16:28:23Z"
   },
   {
    "id": "19acdd0f-33d0-49f8-be21-82b8033c14e8",
@@ -76,7 +76,7 @@
    "clarify": "2026-12-29T21:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-31T02:30:31Z"
+   "detailAt": "2026-12-31T16:28:23Z"
   },
   {
    "id": "1cbe827c-21b4-4f39-8c40-d60223f89f78",
@@ -495,6 +495,8 @@
    "phone": "+251911530078",
    "email": "kidylovly2012@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/79186055-f1ab-44d5-bb35-d03e01ee0ee8/open",
+   "firstSeen": "2026-12-31T14:28:09Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -508,8 +510,7 @@
    "clarify": "2027-01-04T00:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-31T14:28:09Z",
-   "firstSeen": "2026-12-31T14:28:09Z"
+   "detailAt": "2026-12-31T14:28:09Z"
   },
   {
    "id": "41990657-ca9c-4794-8b91-92f2a7ce5e12",
@@ -972,7 +973,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-31T02:30:31Z"
+   "detailAt": "2026-12-31T16:28:23Z"
   },
   {
    "id": "85dc3a5c-353e-4382-b06f-af960fee0717",
@@ -1557,6 +1558,8 @@
    "phone": "+251116461530",
    "email": "pur@epsu.edu.et",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/35e2d17f-18f2-4428-a929-d187635969af/open",
+   "firstSeen": "2026-12-31T14:28:09Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 50000.0,
    "forms": [
@@ -1569,8 +1572,7 @@
    "clarify": "2027-01-08T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-31T14:28:09Z",
-   "firstSeen": "2026-12-31T14:28:09Z"
+   "detailAt": "2026-12-31T14:28:09Z"
   },
   {
    "id": "8213b9dc-fbe0-4cd2-8a45-f375e301c8a7",
@@ -1639,7 +1641,7 @@
    "clarify": "2027-01-05T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-31T02:30:31Z"
+   "detailAt": "2026-12-31T16:28:23Z"
   },
   {
    "id": "b5e15bf7-d94c-4a03-9f67-d6ccb566610a",
@@ -1850,7 +1852,7 @@
    "clarify": "2027-01-09T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2026-12-31T02:30:31Z"
+   "detailAt": "2026-12-31T16:28:23Z"
   },
   {
    "id": "f635ebcc-915e-4a60-aef9-19fb491a6faa",
