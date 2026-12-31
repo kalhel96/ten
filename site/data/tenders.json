@@ -1,7 +1,7 @@
 {
- "checkedAt": "2026-12-31T10:26:43Z",
+ "checkedAt": "2026-12-31T12:32:16Z",
  "starter": false,
- "totalOpen": 527,
+ "totalOpen": 543,
  "tenders": [
   {
    "id": "3e1281dd-fa6c-4c7b-8678-2cfda085ad4d",
@@ -36,7 +36,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-30T22:27:24Z"
+   "detailAt": "2026-12-31T12:32:16Z"
   },
   {
    "id": "a23bfe82-8779-473e-b225-52e710a38fe1",
@@ -341,6 +341,8 @@
    "phone": "+251912012703",
    "email": "medintgap@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/a31d52d5-e638-4ac3-91f4-cbea4c70949a/open",
+   "firstSeen": "2026-12-31T10:26:43Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -353,8 +355,7 @@
    "clarify": "2026-12-29T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-31T10:26:43Z",
-   "firstSeen": "2026-12-31T10:26:43Z"
+   "detailAt": "2026-12-31T10:26:43Z"
   },
   {
    "id": "68c30487-fa98-4ea9-8d44-a3b4f19e4547",
@@ -376,7 +377,66 @@
    "phone": "+251912012703",
    "email": "medintgap@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/a0307c29-b435-4089-ab5d-d7f4f2b34efe/open",
-   "firstSeen": "2026-12-31T10:26:43Z"
+   "firstSeen": "2026-12-31T10:26:43Z",
+   "movedFrom": null
+  },
+  {
+   "id": "feb3c407-c4e9-4f7d-9f1d-ea11ffe5b298",
+   "ref": "FTAC-NCB-G-0025-2019-PUR",
+   "lot": "1",
+   "title": "Procurement of Uniforms",
+   "desc": "Procurement of Uniforms",
+   "entity": "Federal Tax Appeal Commission",
+   "branch": "Procurement and Finance Directorate",
+   "area": "other",
+   "cat": "uniform",
+   "kind": "quote",
+   "deadline": "2027-01-01T11:01:25Z",
+   "opening": null,
+   "invited": "2026-12-31T05:30:00Z",
+   "town": "Addis Ababa",
+   "street": "Piassa",
+   "room": "Arada Court in front of Soramba Hotel",
+   "phone": "+251920908229",
+   "email": "wondimenehtse@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/ea1650f5-c50f-47c4-bfde-b760731cf16b/open",
+   "fee": null,
+   "security": 0.0,
+   "forms": [],
+   "docs": [
+    "Valid Trade License",
+    "Vat Registration Certificate",
+    "Business Organization Registration Certificate",
+    "Other Documents"
+   ],
+   "terms": "The commission has right to cancel the shopping purchase fully or partially.",
+   "clarify": "2027-01-01T11:00:00Z",
+   "sample": false,
+   "key": false,
+   "detailAt": "2026-12-31T12:32:16Z",
+   "firstSeen": "2026-12-31T12:32:16Z"
+  },
+  {
+   "id": "20beec14-8732-4ca0-81b8-2118982b92bb",
+   "ref": "ACSH-NCB-G-0204-2019-PUR",
+   "lot": "1",
+   "title": "Purchase of diiferent types of Uniform (Mr)",
+   "desc": "Purchase of diiferent types of Uniform (Mr)",
+   "entity": "Alert Comprhensive Specialized Hospital",
+   "branch": "Purchasing Executive",
+   "area": "other",
+   "cat": "uniform",
+   "kind": "quote",
+   "deadline": "2027-01-01T11:28:10Z",
+   "opening": null,
+   "invited": "2026-12-17T05:30:00Z",
+   "town": "A.A",
+   "street": "Zenebework square",
+   "room": "3rd",
+   "phone": "+251113471601",
+   "email": "mg@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/918f8584-56c9-4fdc-b51d-d6970d87efe7/open",
+   "firstSeen": "2026-12-31T12:32:16Z"
   },
   {
    "id": "8519fec0-f02c-40ce-bc84-68c17fd83a80",
@@ -451,6 +511,78 @@
    "detailAt": "2026-12-31T08:30:13Z"
   },
   {
+   "id": "dcd6b4b3-5da3-445d-a790-6e17094bac8a",
+   "ref": "ASTU-NCB-G-0339-2019-PUR",
+   "lot": "1",
+   "title": "Procurement of Sanitary Items",
+   "desc": "ፎጣ (90X50cm) የሆነ ትልቁ ግዢ",
+   "entity": "Adama Science and Technology University",
+   "branch": "Administration and Development v/p division",
+   "area": "other",
+   "cat": "home",
+   "kind": "quote",
+   "deadline": "2027-01-04T05:30:00Z",
+   "opening": null,
+   "invited": "2026-12-31T05:30:00Z",
+   "town": "Adama",
+   "street": "ADSTU",
+   "room": "106",
+   "phone": "+251221110090",
+   "email": "kumawaktola@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/b4dfaf48-247b-4b8e-91ab-fa793cab1594/open",
+   "fee": null,
+   "security": 0.0,
+   "forms": [],
+   "docs": [
+    "Valid Trade License",
+    "Vat Registration Certificate",
+    "Business Organization Registration Certificate",
+    "Other Documents"
+   ],
+   "terms": "The Institution has The right to cancel RFQ Partially or Fully\nDelivery Place at Adama Science & Technology University",
+   "clarify": "2026-12-30T21:00:00Z",
+   "sample": false,
+   "key": false,
+   "detailAt": "2026-12-31T12:32:16Z",
+   "firstSeen": "2026-12-31T12:32:16Z"
+  },
+  {
+   "id": "7c2a271c-74d3-4572-b805-a541068c297d",
+   "ref": "ASTU-NCB-G-0340-2019-PUR",
+   "lot": "1",
+   "title": "Procurement of Uniforms",
+   "desc": "ከፊት ሽፍን የሆነ የሞግዚት ነጠላ ጫማ (የሴቶች)",
+   "entity": "Adama Science and Technology University",
+   "branch": "Administration and Development v/p division",
+   "area": "other",
+   "cat": "shoes",
+   "kind": "quote",
+   "deadline": "2027-01-04T05:30:00Z",
+   "opening": null,
+   "invited": "2026-12-31T05:30:00Z",
+   "town": "Adama",
+   "street": "ADSTU",
+   "room": "106",
+   "phone": "+251221110090",
+   "email": "kumawaktola@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/6280d361-2b27-47a2-998c-2c4afd5db35d/open",
+   "fee": null,
+   "security": 0.0,
+   "forms": [],
+   "docs": [
+    "Valid Trade License",
+    "Vat Registration Certificate",
+    "Business Organization Registration Certificate",
+    "Other Documents"
+   ],
+   "terms": "The Institution has The right to cancel RFQ Partially or Fully\nDelivery Place at Adama Science & Technology University",
+   "clarify": "2026-12-30T21:00:00Z",
+   "sample": false,
+   "key": false,
+   "detailAt": "2026-12-31T12:32:16Z",
+   "firstSeen": "2026-12-31T12:32:16Z"
+  },
+  {
    "id": "41990657-ca9c-4794-8b91-92f2a7ce5e12",
    "ref": "OSU-NCB-G-0023-2019-BID-Open",
    "lot": "1",
@@ -519,7 +651,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-30T22:27:24Z"
+   "detailAt": "2026-12-31T12:32:16Z"
   },
   {
    "id": "9deae8bf-cd4c-477b-acd6-c5212a9759e2",
@@ -628,7 +760,7 @@
    "clarify": "2026-12-27T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-30T22:27:24Z"
+   "detailAt": "2026-12-31T12:32:16Z"
   },
   {
    "id": "86d4063a-bc33-45f0-82c2-2196ea748aba",
@@ -734,7 +866,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2026-12-30T22:27:24Z"
+   "detailAt": "2026-12-31T12:32:16Z"
   },
   {
    "id": "4a2f0429-b5a5-466c-b528-ac13dd3e10a2",
@@ -770,7 +902,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T22:27:24Z"
+   "detailAt": "2026-12-31T12:32:16Z"
   },
   {
    "id": "d6aaac9c-b854-4af3-a755-e6a2ee9bc6aa",
@@ -804,7 +936,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-30T22:27:24Z"
+   "detailAt": "2026-12-31T12:32:16Z"
   },
   {
    "id": "085db592-819c-47f7-9b39-a78e471edf6d",
@@ -840,7 +972,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T22:27:24Z"
+   "detailAt": "2026-12-31T12:32:16Z"
   },
   {
    "id": "6ab78a65-1e64-4620-a7bf-c620282f0fb2",
@@ -1050,7 +1182,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T22:27:24Z"
+   "detailAt": "2026-12-31T12:32:16Z"
   },
   {
    "id": "62505916-8ad3-4ef2-bba3-c31ea18c1172",
@@ -1120,7 +1252,7 @@
    "clarify": "2027-01-01T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-30T22:27:24Z"
+   "detailAt": "2026-12-31T12:32:16Z"
   },
   {
    "id": "2fd65fa4-8f7c-4834-9856-949160c19ce9",
@@ -1224,7 +1356,7 @@
    "clarify": "2027-01-01T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2026-12-30T22:27:24Z"
+   "detailAt": "2026-12-31T12:32:16Z"
   },
   {
    "id": "d49bfc6c-1223-4067-865b-fc4df1bf6c31",
@@ -1260,7 +1392,7 @@
    "clarify": "2027-01-03T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T22:27:24Z"
+   "detailAt": "2026-12-31T12:32:16Z"
   },
   {
    "id": "be094f66-2702-409c-bdd0-719565925fed",
@@ -1389,6 +1521,8 @@
    "phone": "+251911875321",
    "email": "hb2728290@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/abcd0351-eb62-428c-9f73-923f7d693bca/open",
+   "firstSeen": "2026-12-31T10:26:43Z",
+   "movedFrom": null,
    "fee": 0.0,
    "security": 50000.0,
    "forms": [
@@ -1401,8 +1535,7 @@
    "clarify": "2027-01-04T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-31T10:26:43Z",
-   "firstSeen": "2026-12-31T10:26:43Z"
+   "detailAt": "2026-12-31T10:26:43Z"
   },
   {
    "id": "6ea8a31a-efd2-4b86-9763-b583f6ab7c9a",
@@ -1424,6 +1557,8 @@
    "phone": "+251930959696",
    "email": "fanosedemie@gemi.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/6ea8a31a-efd2-4b86-9763-b583f6ab7c9a/open",
+   "firstSeen": "2026-12-31T10:26:43Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 15000.0,
    "forms": [
@@ -1436,8 +1571,75 @@
    "clarify": "2027-01-04T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-31T10:26:43Z",
-   "firstSeen": "2026-12-31T10:26:43Z"
+   "detailAt": "2026-12-31T10:26:43Z"
+  },
+  {
+   "id": "d3a5d5f6-96cd-4bc7-ade7-d1a837d28932",
+   "ref": "PSSSA-NCB-G-0006-2019-BID-Open",
+   "lot": "1",
+   "title": "Procurement of Uniforms",
+   "desc": "Procurement of Uniforms",
+   "entity": "Public Servant Social Security Administration",
+   "branch": "",
+   "area": "other",
+   "cat": "uniform",
+   "kind": "tender",
+   "deadline": "2027-01-11T07:00:00Z",
+   "opening": "2027-01-11T08:00:00Z",
+   "invited": "2026-12-30T21:00:00Z",
+   "town": "addis ababa",
+   "street": "nigst eleni street",
+   "room": "1st floor 313",
+   "phone": "+251111232709",
+   "email": "mekashageteneh88@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/tendering/d3a5d5f6-96cd-4bc7-ade7-d1a837d28932/open",
+   "fee": 200.0,
+   "security": 10000.0,
+   "forms": [
+    "Letter from Small and Micro Enterprise",
+    "CPO"
+   ],
+   "docs": [],
+   "terms": "መስሪያ ቤቱ የተሻለ አማራጭ ካገኘ ጨረታውን ሙሉበሙሉ ወይም በከፊል የመሰረዝ መብቱ የተጠበቀ ነው፡፡\nተጨራቾች ለሚጫረቱበት እያንዳንዱ እቃ ሳምፕል ማቅረብ ግዴታ ነው",
+   "clarify": "2027-01-04T14:00:00Z",
+   "sample": true,
+   "key": false,
+   "detailAt": "2026-12-31T12:32:16Z",
+   "firstSeen": "2026-12-31T12:32:16Z"
+  },
+  {
+   "id": "8213b9dc-fbe0-4cd2-8a45-f375e301c8a7",
+   "ref": "AACBOWCSAB-NCB-G-0045-2019-BID-Open",
+   "lot": "1",
+   "title": "procurement of Uniforms",
+   "desc": "procurement of Uniforms",
+   "entity": "Addis Ababa City Administration Women, Children and Social Affairs Bureau",
+   "branch": "Addis Ababa City Administration Women, Children and Social Affairs Bureau",
+   "area": "other",
+   "cat": "uniform",
+   "kind": "tender",
+   "deadline": "2027-01-11T07:00:00Z",
+   "opening": "2027-01-11T08:00:00Z",
+   "invited": "2026-12-30T21:00:00Z",
+   "town": "Arada piassa",
+   "street": "DEJACH WUBE",
+   "room": "2nd floor",
+   "phone": "+251927212765",
+   "email": "meserte2127@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/tendering/8213b9dc-fbe0-4cd2-8a45-f375e301c8a7/open",
+   "fee": 200.0,
+   "security": 50000.0,
+   "forms": [
+    "Letter from Small and Micro Enterprise",
+    "CPO"
+   ],
+   "docs": [],
+   "terms": "ተጫራቾች ናሙና በአካል ማቅረብ ግዴታ አለባቸው ሲፒኦ በአካል ማቅረብ ግዴታ አለባቸው ቢሮው አማራጭ ካገኘ ጨረታውን ሙሉ በሙሉ ወይንም በከፊል የመሰረዝ መብት አለው",
+   "clarify": "2027-01-04T14:00:00Z",
+   "sample": true,
+   "key": false,
+   "detailAt": "2026-12-31T12:32:16Z",
+   "firstSeen": "2026-12-31T12:32:16Z"
   },
   {
    "id": "1fbca092-6fcd-45d7-bfa6-6ab1eeeecb15",
@@ -1541,7 +1743,7 @@
    "clarify": "2027-01-04T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-30T22:27:24Z"
+   "detailAt": "2026-12-31T12:32:16Z"
   },
   {
    "id": "ce5e31c6-8f96-424e-9401-34c8f937ab58",
