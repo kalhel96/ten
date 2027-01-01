@@ -1,7 +1,7 @@
 {
- "checkedAt": "2027-01-01T14:27:01Z",
+ "checkedAt": "2027-01-01T16:27:04Z",
  "starter": false,
- "totalOpen": 559,
+ "totalOpen": 565,
  "tenders": [
   {
    "id": "4497fee2-437a-451d-8496-62a399001583",
@@ -187,7 +187,7 @@
    "clarify": "2027-01-04T00:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-01T02:30:28Z"
+   "detailAt": "2027-01-01T16:27:04Z"
   },
   {
    "id": "4c8ad58a-610d-41de-be80-248a60245abb",
@@ -941,7 +941,7 @@
    "clarify": "2026-12-26T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-01T02:30:28Z"
+   "detailAt": "2027-01-01T16:27:04Z"
   },
   {
    "id": "7d87b987-b298-4c12-833c-e2612b5c5929",
@@ -1291,7 +1291,7 @@
    "clarify": "2027-01-03T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-01T02:30:28Z"
+   "detailAt": "2027-01-01T16:27:04Z"
   },
   {
    "id": "05bdb755-4e44-41f5-aa9d-357886bfdc7f",
@@ -1328,7 +1328,7 @@
    "clarify": "2027-01-08T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-01T02:30:28Z"
+   "detailAt": "2027-01-01T16:27:04Z"
   },
   {
    "id": "abcd0351-eb62-428c-9f73-923f7d693bca",
@@ -1422,6 +1422,8 @@
    "phone": "+251966666611",
    "email": "eysaco@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/6325f524-f4f6-4595-95df-b33836a78168/open",
+   "firstSeen": "2027-01-01T14:27:01Z",
+   "movedFrom": null,
    "fee": 500.0,
    "security": 500000.0,
    "forms": [
@@ -1432,8 +1434,7 @@
    "clarify": "2027-01-02T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-01T14:27:01Z",
-   "firstSeen": "2027-01-01T14:27:01Z"
+   "detailAt": "2027-01-01T14:27:01Z"
   },
   {
    "id": "d3a5d5f6-96cd-4bc7-ade7-d1a837d28932",
@@ -1504,7 +1505,7 @@
    "clarify": "2027-01-08T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-01T02:30:28Z"
+   "detailAt": "2027-01-01T16:27:04Z"
   },
   {
    "id": "8213b9dc-fbe0-4cd2-8a45-f375e301c8a7",
@@ -1750,7 +1751,7 @@
    "clarify": "2027-01-03T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-01T02:30:28Z"
+   "detailAt": "2027-01-01T16:27:04Z"
   },
   {
    "id": "b337caab-e49d-4ec0-9923-e574d5bf55ea",
