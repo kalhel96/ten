@@ -1,118 +1,8 @@
 {
- "checkedAt": "2027-01-01T12:33:11Z",
+ "checkedAt": "2027-01-01T14:27:01Z",
  "starter": false,
- "totalOpen": 543,
+ "totalOpen": 559,
  "tenders": [
-  {
-   "id": "8519fec0-f02c-40ce-bc84-68c17fd83a80",
-   "ref": "BRU-NCB-G-0022-2019-BID-Open",
-   "lot": "1",
-   "title": "Procurement of Sport Materials",
-   "desc": "Procurement of Sport Materials",
-   "entity": "Borana Universty",
-   "branch": "",
-   "area": "other",
-   "cat": "sport",
-   "kind": "tender",
-   "deadline": "2027-01-01T13:00:00Z",
-   "opening": "2027-01-01T14:00:00Z",
-   "invited": "2026-12-22T21:00:00Z",
-   "town": "yabalo",
-   "street": "yabalo",
-   "room": "21",
-   "phone": "+251916901353",
-   "email": "kanashunu@gmail.com",
-   "url": "https://production.egp.gov.et/egp/bids/all/tendering/8519fec0-f02c-40ce-bc84-68c17fd83a80/open",
-   "firstSeen": "2026-12-22T21:00:00Z",
-   "movedFrom": null,
-   "fee": 300.0,
-   "security": 150000.0,
-   "forms": [
-    "Bank Guarantee",
-    "Letter from Small and Micro Enterprise",
-    "CPO"
-   ],
-   "docs": [],
-   "terms": "1. the public body has a right to cancel this bid in wholly or partial\n2. the candidates have to present his original cpo to the Borana University procurement office before the closing date",
-   "clarify": "2026-12-27T14:00:00Z",
-   "sample": false,
-   "key": false,
-   "detailAt": "2027-01-01T12:33:11Z"
-  },
-  {
-   "id": "418c801a-eb5f-4b0d-93ca-69aa652b6ae9",
-   "ref": "WU-NCB-G-0168-2019-BID-Open-Re-bid",
-   "lot": "1",
-   "title": "Procurement of Uniforms",
-   "desc": "ለሰራተኞች አገልግሎት የሚውል ደንብ ልብስ ግዥ",
-   "entity": "Wollo University",
-   "branch": "",
-   "area": "other",
-   "cat": "uniform",
-   "kind": "tender",
-   "deadline": "2027-01-01T13:00:00Z",
-   "opening": "2027-01-01T14:00:00Z",
-   "invited": "2026-12-21T21:00:00Z",
-   "town": "Dessie",
-   "street": "Tita",
-   "room": "31",
-   "phone": "+251998075404",
-   "email": "procurement.tcc@wu.edu.et",
-   "url": "https://production.egp.gov.et/egp/bids/all/tendering/418c801a-eb5f-4b0d-93ca-69aa652b6ae9/open",
-   "firstSeen": "2026-12-21T21:00:00Z",
-   "movedFrom": null,
-   "fee": 200.0,
-   "security": 50000.0,
-   "forms": [
-    "Bank Guarantee",
-    "Letter from Small and Micro Enterprise",
-    "CPO"
-   ],
-   "docs": [],
-   "terms": "8. ማሳሰቢያ 1. ከላይ በተጠቀሰው የዕቃ ዝርዝር መሰረት አሸናፊው ድርጅት የማጓጓዣ ወጪውን ሸፍኖ ወሎ ዩኒቨርሲቲ ህክምናና ጤና ሳይንስ ኮሌጅ ልዕለ ህክምና ካምፓስ ግዥ ቡድን ቢሮ ቁጥር 31 ድረስ ማቅረብ ይጠበቅበታል። 2. አሸናፊው ድርጅት ዩኒቨርሲቲው በሚመድበው ባለሙያ የዕቃውን ትክክለኛነት አስመርምሮ ያስረክባል፡፡ 3. ዩኒቨርሲቲው ካስቀመጠው ስፔስፊኬሽን (መስፈርት) ውጪ መሙላት ተቀባይነት የለውም። 4. ተጫራቾች ዋጋ ሲሞሉ ቫቱን ካላሳዩ ቫት እንደጨመሩ ተደርጎ ይወሰዳል። 5. ሁሉም ተጫራች ጨረታው ከመከፈቱ ከአንድ ቀን በፊት ሲፔኦ በአካል ቢሮ ቁጥር 31 ማቅረብ አለባቸው። 6. ስለጨረታው ማብራሪያ መጠየቅ የሚቻለው በሲስተም ብቻ ነው። 7. የጥቃቅንና አነስተኛ ተወዳዳሪዎች በዘርፉ ካደራጃችሁ ማህበር ማስረጃ ማቅረብ አለባችሁ 8. ዩኒቨርሲቲው ጨረታውን ሙሉ በሙሉ ወይም በከፊል የመሰረዝ መብቱ የተጠበቀ ነው።",
-   "clarify": "2026-12-26T14:00:00Z",
-   "sample": false,
-   "key": false,
-   "detailAt": "2027-01-01T12:33:11Z"
-  },
-  {
-   "id": "74b004d7-c835-423f-bdc7-9c4c6f9b27a6",
-   "ref": "HUU-NCB-G-1008-2019-PUR",
-   "lot": "1",
-   "title": "Procurement of Uniforms",
-   "desc": "Safety Shoes & Safety Jacket",
-   "entity": "Hawassa University",
-   "branch": "Hawassa University",
-   "area": "south",
-   "cat": "shoes",
-   "kind": "quote",
-   "deadline": "2027-01-01T17:00:00Z",
-   "opening": null,
-   "invited": "2026-12-30T05:30:00Z",
-   "town": "Hawassa",
-   "street": "Addis to Moyale",
-   "room": "1st Floor, Block 133, Room No.03",
-   "phone": "+251462212647",
-   "email": "girmaali.w@gmail.com",
-   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/9b596c6a-b759-4190-841f-36981191b711/open",
-   "firstSeen": "2027-01-01T08:30:24Z",
-   "movedFrom": null,
-   "fee": null,
-   "security": 0.0,
-   "forms": [],
-   "docs": [
-    "Valid Trade License",
-    "Vat Registration Certificate",
-    "Valid Tax Clearance Certificate",
-    "Business Organization Registration Certificate",
-    "Other Documents"
-   ],
-   "terms": "Hawassa University reserves the right to accept or reject any or all bids\nSample of the Original Safety Shoes & Safety Jacket Shall be to Hawassa University Main Campus still closing Date,\n Sample Selection will be done according to the given Specification & goes to financial evaluation!\nThe winner Supplier Shall Deliver the Goods at Hawassa University Main Campus Store.\n Payment is after Delivery, Technical evaluation & Financial Processing",
-   "clarify": "2026-12-30T14:00:00Z",
-   "sample": true,
-   "key": false,
-   "detailAt": "2027-01-01T08:30:24Z"
-  },
   {
    "id": "4497fee2-437a-451d-8496-62a399001583",
    "ref": "RG-NCB-G-0033-2019-PUR",
@@ -133,6 +23,8 @@
    "phone": "+251958450338",
    "email": "-republicanguard11@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/f3ac7b01-bfd4-40a6-99e2-5b99bf53208f/open",
+   "firstSeen": "2027-01-01T12:33:11Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -146,8 +38,7 @@
    "clarify": "2027-01-01T12:20:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-01T12:33:11Z",
-   "firstSeen": "2027-01-01T12:33:11Z"
+   "detailAt": "2027-01-01T12:33:11Z"
   },
   {
    "id": "dcd6b4b3-5da3-445d-a790-6e17094bac8a",
@@ -184,7 +75,7 @@
    "clarify": "2026-12-30T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-01T00:46:28Z"
+   "detailAt": "2027-01-01T14:27:01Z"
   },
   {
    "id": "7c2a271c-74d3-4572-b805-a541068c297d",
@@ -221,7 +112,7 @@
    "clarify": "2026-12-30T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-01T00:46:28Z"
+   "detailAt": "2027-01-01T14:27:01Z"
   },
   {
    "id": "1ab7c2a7-695c-47cb-80e5-f9823f4ad1e5",
@@ -403,7 +294,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-01T00:46:28Z"
+   "detailAt": "2027-01-01T14:27:01Z"
   },
   {
    "id": "9deae8bf-cd4c-477b-acd6-c5212a9759e2",
@@ -548,7 +439,7 @@
    "clarify": "2026-12-27T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2027-01-01T00:46:28Z"
+   "detailAt": "2027-01-01T14:27:01Z"
   },
   {
    "id": "86d4063a-bc33-45f0-82c2-2196ea748aba",
@@ -654,7 +545,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2027-01-01T00:46:28Z"
+   "detailAt": "2027-01-01T14:27:01Z"
   },
   {
    "id": "4a2f0429-b5a5-466c-b528-ac13dd3e10a2",
@@ -690,7 +581,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-01T00:46:28Z"
+   "detailAt": "2027-01-01T14:27:01Z"
   },
   {
    "id": "d6aaac9c-b854-4af3-a755-e6a2ee9bc6aa",
@@ -724,7 +615,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2027-01-01T00:46:28Z"
+   "detailAt": "2027-01-01T14:27:01Z"
   },
   {
    "id": "085db592-819c-47f7-9b39-a78e471edf6d",
@@ -760,7 +651,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-01T00:46:28Z"
+   "detailAt": "2027-01-01T14:27:01Z"
   },
   {
    "id": "dfabb307-d2c4-4514-9fc8-d28839417500",
@@ -873,6 +764,44 @@
    "sample": false,
    "key": false,
    "detailAt": "2027-01-01T10:26:37Z"
+  },
+  {
+   "id": "74b004d7-c835-423f-bdc7-9c4c6f9b27a6",
+   "ref": "HUU-NCB-G-1008-2019-PUR",
+   "lot": "1",
+   "title": "Procurement of Uniforms",
+   "desc": "Safety Shoes & Safety Jacket",
+   "entity": "Hawassa University",
+   "branch": "Hawassa University",
+   "area": "south",
+   "cat": "shoes",
+   "kind": "quote",
+   "deadline": "2027-01-04T09:00:00Z",
+   "opening": null,
+   "invited": "2026-12-30T05:30:00Z",
+   "town": "Hawassa",
+   "street": "Addis to Moyale",
+   "room": "1st Floor, Block 133, Room No.03",
+   "phone": "+251462212647",
+   "email": "girmaali.w@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/9b596c6a-b759-4190-841f-36981191b711/open",
+   "firstSeen": "2027-01-01T08:30:24Z",
+   "movedFrom": "2027-01-01T17:00:00Z",
+   "fee": null,
+   "security": 0.0,
+   "forms": [],
+   "docs": [
+    "Valid Trade License",
+    "Vat Registration Certificate",
+    "Valid Tax Clearance Certificate",
+    "Business Organization Registration Certificate",
+    "Other Documents"
+   ],
+   "terms": "Hawassa University reserves the right to accept or reject any or all bids\nSample of the Original Safety Shoes & Safety Jacket Shall be to Hawassa University Main Campus still closing Date,\n Sample Selection will be done according to the given Specification & goes to financial evaluation!\nThe winner Supplier Shall Deliver the Goods at Hawassa University Main Campus Store.\n Payment is after Delivery, Technical evaluation & Financial Processing",
+   "clarify": "2026-12-30T14:00:00Z",
+   "sample": true,
+   "key": false,
+   "detailAt": "2027-01-01T14:27:01Z"
   },
   {
    "id": "6ab78a65-1e64-4620-a7bf-c620282f0fb2",
@@ -1082,7 +1011,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-01T00:46:28Z"
+   "detailAt": "2027-01-01T14:27:01Z"
   },
   {
    "id": "62505916-8ad3-4ef2-bba3-c31ea18c1172",
@@ -1152,7 +1081,7 @@
    "clarify": "2027-01-01T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2027-01-01T00:46:28Z"
+   "detailAt": "2027-01-01T14:27:01Z"
   },
   {
    "id": "2fd65fa4-8f7c-4834-9856-949160c19ce9",
@@ -1256,7 +1185,7 @@
    "clarify": "2027-01-01T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2027-01-01T00:46:28Z"
+   "detailAt": "2027-01-01T14:27:01Z"
   },
   {
    "id": "d49bfc6c-1223-4067-865b-fc4df1bf6c31",
@@ -1292,7 +1221,7 @@
    "clarify": "2027-01-03T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-01T00:46:28Z"
+   "detailAt": "2027-01-01T14:27:01Z"
   },
   {
    "id": "be094f66-2702-409c-bdd0-719565925fed",
@@ -1474,6 +1403,39 @@
    "detailAt": "2027-01-01T12:33:11Z"
   },
   {
+   "id": "6325f524-f4f6-4595-95df-b33836a78168",
+   "ref": "ESA-NCB-G-0039-2019-BID-Open-Re-bid",
+   "lot": "1",
+   "title": "Procurement of Sport Materials",
+   "desc": "PROCUREMENT OF SPORT WEAR FOR TRAINERS /የስፖርት ሠልጣኞች ትጥቅ አዲስ አበባ እና አሠላ አትሌት ጥሩነሽ ዲባባ ካምፓስ 2019 ግዥ ለሠልጣኝ ትጥቆች/በድጋሚ",
+   "entity": "Ethiopian sport Academy",
+   "branch": "Purchase and finance",
+   "area": "other",
+   "cat": "sport",
+   "kind": "tender",
+   "deadline": "2027-01-11T07:00:00Z",
+   "opening": "2027-01-11T08:00:00Z",
+   "invited": "2026-12-31T21:00:00Z",
+   "town": "Addis Ababa",
+   "street": "Imperial",
+   "room": "113",
+   "phone": "+251966666611",
+   "email": "eysaco@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/tendering/6325f524-f4f6-4595-95df-b33836a78168/open",
+   "fee": 500.0,
+   "security": 500000.0,
+   "forms": [
+    "CPO"
+   ],
+   "docs": [],
+   "terms": "ማሳሠቢያ፡-\n- መስሪያ ቤቱ ጨረታውን ሙሉ በሙሉ ወይም በከፊል የመሰረዝ መብቱ የተጠበቀ ነው፡፡\n- ማነኛውም ተጫራች ለተወዳደረበት የስፖርት ትጥቅ ናሙና የማቅረብ ግዴታ አለበት\n- ተጫራቾች በወቅቱ ኪ ሼር የማድረግ ግዴታ አለባቸው፡፡",
+   "clarify": "2027-01-02T14:00:00Z",
+   "sample": true,
+   "key": false,
+   "detailAt": "2027-01-01T14:27:01Z",
+   "firstSeen": "2027-01-01T14:27:01Z"
+  },
+  {
    "id": "d3a5d5f6-96cd-4bc7-ade7-d1a837d28932",
    "ref": "PSSSA-NCB-G-0006-2019-BID-Open",
    "lot": "1",
@@ -1506,7 +1468,7 @@
    "clarify": "2027-01-04T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-01T00:46:28Z"
+   "detailAt": "2027-01-01T14:27:01Z"
   },
   {
    "id": "35e2d17f-18f2-4428-a929-d187635969af",
@@ -1577,7 +1539,7 @@
    "clarify": "2027-01-04T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-01T00:46:28Z"
+   "detailAt": "2027-01-01T14:27:01Z"
   },
   {
    "id": "1fbca092-6fcd-45d7-bfa6-6ab1eeeecb15",
@@ -1718,7 +1680,7 @@
    "clarify": "2027-01-04T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-01T00:46:28Z"
+   "detailAt": "2027-01-01T14:27:01Z"
   },
   {
    "id": "ce5e31c6-8f96-424e-9401-34c8f937ab58",
@@ -1919,6 +1881,8 @@
    "phone": "+251115577027",
    "email": "info@opppds.et",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/d443fdd3-54f7-4e03-8deb-54e908cf0412/open",
+   "firstSeen": "2027-01-01T12:33:11Z",
+   "movedFrom": null,
    "fee": 0.0,
    "security": 200000.0,
    "forms": [
@@ -1930,8 +1894,7 @@
    "clarify": "2027-01-05T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-01T12:33:11Z",
-   "firstSeen": "2027-01-01T12:33:11Z"
+   "detailAt": "2027-01-01T12:33:11Z"
   },
   {
    "id": "80a7aa18-7eef-4fa7-b8c6-539798ee4331",
@@ -2007,6 +1970,80 @@
   }
  ],
  "closed": [
+  {
+   "id": "8519fec0-f02c-40ce-bc84-68c17fd83a80",
+   "ref": "BRU-NCB-G-0022-2019-BID-Open",
+   "lot": "1",
+   "title": "Procurement of Sport Materials",
+   "desc": "Procurement of Sport Materials",
+   "entity": "Borana Universty",
+   "branch": "",
+   "area": "other",
+   "cat": "sport",
+   "kind": "tender",
+   "deadline": "2027-01-01T13:00:00Z",
+   "opening": "2027-01-01T14:00:00Z",
+   "invited": "2026-12-22T21:00:00Z",
+   "town": "yabalo",
+   "street": "yabalo",
+   "room": "21",
+   "phone": "+251916901353",
+   "email": "kanashunu@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/tendering/8519fec0-f02c-40ce-bc84-68c17fd83a80/open",
+   "firstSeen": "2026-12-22T21:00:00Z",
+   "movedFrom": null,
+   "fee": 300.0,
+   "security": 150000.0,
+   "forms": [
+    "Bank Guarantee",
+    "Letter from Small and Micro Enterprise",
+    "CPO"
+   ],
+   "docs": [],
+   "terms": "1. the public body has a right to cancel this bid in wholly or partial\n2. the candidates have to present his original cpo to the Borana University procurement office before the closing date",
+   "clarify": "2026-12-27T14:00:00Z",
+   "sample": false,
+   "key": false,
+   "detailAt": "2027-01-01T12:33:11Z",
+   "withdrawn": false
+  },
+  {
+   "id": "418c801a-eb5f-4b0d-93ca-69aa652b6ae9",
+   "ref": "WU-NCB-G-0168-2019-BID-Open-Re-bid",
+   "lot": "1",
+   "title": "Procurement of Uniforms",
+   "desc": "ለሰራተኞች አገልግሎት የሚውል ደንብ ልብስ ግዥ",
+   "entity": "Wollo University",
+   "branch": "",
+   "area": "other",
+   "cat": "uniform",
+   "kind": "tender",
+   "deadline": "2027-01-01T13:00:00Z",
+   "opening": "2027-01-01T14:00:00Z",
+   "invited": "2026-12-21T21:00:00Z",
+   "town": "Dessie",
+   "street": "Tita",
+   "room": "31",
+   "phone": "+251998075404",
+   "email": "procurement.tcc@wu.edu.et",
+   "url": "https://production.egp.gov.et/egp/bids/all/tendering/418c801a-eb5f-4b0d-93ca-69aa652b6ae9/open",
+   "firstSeen": "2026-12-21T21:00:00Z",
+   "movedFrom": null,
+   "fee": 200.0,
+   "security": 50000.0,
+   "forms": [
+    "Bank Guarantee",
+    "Letter from Small and Micro Enterprise",
+    "CPO"
+   ],
+   "docs": [],
+   "terms": "8. ማሳሰቢያ 1. ከላይ በተጠቀሰው የዕቃ ዝርዝር መሰረት አሸናፊው ድርጅት የማጓጓዣ ወጪውን ሸፍኖ ወሎ ዩኒቨርሲቲ ህክምናና ጤና ሳይንስ ኮሌጅ ልዕለ ህክምና ካምፓስ ግዥ ቡድን ቢሮ ቁጥር 31 ድረስ ማቅረብ ይጠበቅበታል። 2. አሸናፊው ድርጅት ዩኒቨርሲቲው በሚመድበው ባለሙያ የዕቃውን ትክክለኛነት አስመርምሮ ያስረክባል፡፡ 3. ዩኒቨርሲቲው ካስቀመጠው ስፔስፊኬሽን (መስፈርት) ውጪ መሙላት ተቀባይነት የለውም። 4. ተጫራቾች ዋጋ ሲሞሉ ቫቱን ካላሳዩ ቫት እንደጨመሩ ተደርጎ ይወሰዳል። 5. ሁሉም ተጫራች ጨረታው ከመከፈቱ ከአንድ ቀን በፊት ሲፔኦ በአካል ቢሮ ቁጥር 31 ማቅረብ አለባቸው። 6. ስለጨረታው ማብራሪያ መጠየቅ የሚቻለው በሲስተም ብቻ ነው። 7. የጥቃቅንና አነስተኛ ተወዳዳሪዎች በዘርፉ ካደራጃችሁ ማህበር ማስረጃ ማቅረብ አለባችሁ 8. ዩኒቨርሲቲው ጨረታውን ሙሉ በሙሉ ወይም በከፊል የመሰረዝ መብቱ የተጠበቀ ነው።",
+   "clarify": "2026-12-26T14:00:00Z",
+   "sample": false,
+   "key": false,
+   "detailAt": "2027-01-01T12:33:11Z",
+   "withdrawn": false
+  },
   {
    "id": "20beec14-8732-4ca0-81b8-2118982b92bb",
    "ref": "ACSH-NCB-G-0204-2019-PUR",
