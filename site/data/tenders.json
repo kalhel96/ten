@@ -1,5 +1,5 @@
 {
- "checkedAt": "2027-01-01T02:30:28Z",
+ "checkedAt": "2027-01-01T04:29:58Z",
  "starter": false,
  "totalOpen": 535,
  "tenders": [
@@ -38,7 +38,7 @@
    "clarify": "2026-12-29T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-31T16:28:23Z"
+   "detailAt": "2027-01-01T04:29:58Z"
   },
   {
    "id": "19acdd0f-33d0-49f8-be21-82b8033c14e8",
@@ -76,7 +76,7 @@
    "clarify": "2026-12-29T21:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-31T16:28:23Z"
+   "detailAt": "2027-01-01T04:29:58Z"
   },
   {
    "id": "1cbe827c-21b4-4f39-8c40-d60223f89f78",
@@ -973,7 +973,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-31T16:28:23Z"
+   "detailAt": "2027-01-01T04:29:58Z"
   },
   {
    "id": "85dc3a5c-353e-4382-b06f-af960fee0717",
@@ -1641,7 +1641,7 @@
    "clarify": "2027-01-05T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-31T16:28:23Z"
+   "detailAt": "2027-01-01T04:29:58Z"
   },
   {
    "id": "b5e15bf7-d94c-4a03-9f67-d6ccb566610a",
@@ -1852,7 +1852,7 @@
    "clarify": "2027-01-09T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2026-12-31T16:28:23Z"
+   "detailAt": "2027-01-01T04:29:58Z"
   },
   {
    "id": "f635ebcc-915e-4a60-aef9-19fb491a6faa",
