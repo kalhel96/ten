@@ -1,31 +1,8 @@
 {
- "checkedAt": "2027-01-01T10:26:37Z",
+ "checkedAt": "2027-01-01T12:33:11Z",
  "starter": false,
- "totalOpen": 533,
+ "totalOpen": 543,
  "tenders": [
-  {
-   "id": "20beec14-8732-4ca0-81b8-2118982b92bb",
-   "ref": "ACSH-NCB-G-0204-2019-PUR",
-   "lot": "1",
-   "title": "Purchase of diiferent types of Uniform (Mr)",
-   "desc": "Purchase of diiferent types of Uniform (Mr)",
-   "entity": "Alert Comprhensive Specialized Hospital",
-   "branch": "Purchasing Executive",
-   "area": "other",
-   "cat": "uniform",
-   "kind": "quote",
-   "deadline": "2027-01-01T11:28:10Z",
-   "opening": null,
-   "invited": "2026-12-17T05:30:00Z",
-   "town": "A.A",
-   "street": "Zenebework square",
-   "room": "3rd",
-   "phone": "+251113471601",
-   "email": "mg@gmail.com",
-   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/918f8584-56c9-4fdc-b51d-d6970d87efe7/open",
-   "firstSeen": "2026-12-31T12:32:16Z",
-   "movedFrom": null
-  },
   {
    "id": "8519fec0-f02c-40ce-bc84-68c17fd83a80",
    "ref": "BRU-NCB-G-0022-2019-BID-Open",
@@ -60,7 +37,7 @@
    "clarify": "2026-12-27T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-31T22:27:15Z"
+   "detailAt": "2027-01-01T12:33:11Z"
   },
   {
    "id": "418c801a-eb5f-4b0d-93ca-69aa652b6ae9",
@@ -96,44 +73,7 @@
    "clarify": "2026-12-26T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-31T22:27:15Z"
-  },
-  {
-   "id": "feb3c407-c4e9-4f7d-9f1d-ea11ffe5b298",
-   "ref": "FTAC-NCB-G-0025-2019-PUR",
-   "lot": "1",
-   "title": "Procurement of Uniforms",
-   "desc": "Procurement of Uniforms",
-   "entity": "Federal Tax Appeal Commission",
-   "branch": "Procurement and Finance Directorate",
-   "area": "other",
-   "cat": "uniform",
-   "kind": "quote",
-   "deadline": "2027-01-01T14:00:25Z",
-   "opening": null,
-   "invited": "2026-12-31T05:30:00Z",
-   "town": "Addis Ababa",
-   "street": "Piassa",
-   "room": "Arada Court in front of Soramba Hotel",
-   "phone": "+251920908229",
-   "email": "wondimenehtse@gmail.com",
-   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/ea1650f5-c50f-47c4-bfde-b760731cf16b/open",
-   "firstSeen": "2026-12-31T12:32:16Z",
-   "movedFrom": "2027-01-01T11:01:25Z",
-   "fee": null,
-   "security": 0.0,
-   "forms": [],
-   "docs": [
-    "Valid Trade License",
-    "Vat Registration Certificate",
-    "Business Organization Registration Certificate",
-    "Other Documents"
-   ],
-   "terms": "The commission has right to cancel the shopping purchase fully or partially.",
-   "clarify": "2027-01-01T13:00:00Z",
-   "sample": false,
-   "key": false,
-   "detailAt": "2027-01-01T08:30:24Z"
+   "detailAt": "2027-01-01T12:33:11Z"
   },
   {
    "id": "74b004d7-c835-423f-bdc7-9c4c6f9b27a6",
@@ -172,6 +112,42 @@
    "sample": true,
    "key": false,
    "detailAt": "2027-01-01T08:30:24Z"
+  },
+  {
+   "id": "4497fee2-437a-451d-8496-62a399001583",
+   "ref": "RG-NCB-G-0033-2019-PUR",
+   "lot": "1",
+   "title": "Procurement of Uniforms",
+   "desc": "የባሕል አልባሳት ግዥ - LOT--023-2019",
+   "entity": "Republican Guard",
+   "branch": "RG-Command",
+   "area": "other",
+   "cat": "uniform",
+   "kind": "quote",
+   "deadline": "2027-01-04T05:30:00Z",
+   "opening": null,
+   "invited": "2027-01-01T12:25:00Z",
+   "town": "aa",
+   "street": "Tyite bet",
+   "room": "3",
+   "phone": "+251958450338",
+   "email": "-republicanguard11@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/f3ac7b01-bfd4-40a6-99e2-5b99bf53208f/open",
+   "fee": null,
+   "security": 0.0,
+   "forms": [],
+   "docs": [
+    "Valid Trade License",
+    "Vat Registration Certificate",
+    "Valid Tax Clearance Certificate",
+    "Other Documents"
+   ],
+   "terms": "1. ተጫራቾች አልባሳቶቹ አድቸኳይ ስለሆኑ በእጃቸው ላይ የሌለ ከሆነ በወቅቱ ማቅረብ ካልቻሉ እንዲሁም ያልሆነ ዋጋ በመሙላት ስራ የሚያስተጓጉሉ ከሆነ በህግ እንደሚጠየቁ ማወቅ አለባቸው፡፡ ምክንያቱም በስህተት ነው የሞላነው እያሉ ጨረታ በመስተጓል ላይ ለስራ እንቅፋት የሚሆኑ ብዙ ተጫራቾች ስላጋጠሙ በጥንቃቄ ይሞላ በህግ እንጠይቃለን፡፡",
+   "clarify": "2027-01-01T12:20:00Z",
+   "sample": false,
+   "key": false,
+   "detailAt": "2027-01-01T12:33:11Z",
+   "firstSeen": "2027-01-01T12:33:11Z"
   },
   {
    "id": "dcd6b4b3-5da3-445d-a790-6e17094bac8a",
@@ -392,7 +368,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-31T22:27:15Z"
+   "detailAt": "2027-01-01T12:33:11Z"
   },
   {
    "id": "f70a03a6-3183-4311-a1ac-4e733bff0f74",
@@ -464,7 +440,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-31T22:27:15Z"
+   "detailAt": "2027-01-01T12:33:11Z"
   },
   {
    "id": "4ece977c-f213-43b3-baa1-86cf73cd5690",
@@ -501,7 +477,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-31T22:27:15Z"
+   "detailAt": "2027-01-01T12:33:11Z"
   },
   {
    "id": "75c4e037-73ff-445f-a98d-bbb7a3282bd2",
@@ -607,7 +583,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-31T22:27:15Z"
+   "detailAt": "2027-01-01T12:33:11Z"
   },
   {
    "id": "334014cf-8790-47d0-aa50-89e369fac479",
@@ -643,7 +619,7 @@
    "clarify": "2026-12-22T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-31T22:27:15Z"
+   "detailAt": "2027-01-01T12:33:11Z"
   },
   {
    "id": "e80d954d-e3ab-419f-817a-b5d64da3428c",
@@ -825,6 +801,43 @@
    "detailAt": "2027-01-01T08:30:24Z"
   },
   {
+   "id": "feb3c407-c4e9-4f7d-9f1d-ea11ffe5b298",
+   "ref": "FTAC-NCB-G-0025-2019-PUR",
+   "lot": "1",
+   "title": "Procurement of Uniforms",
+   "desc": "Procurement of Uniforms",
+   "entity": "Federal Tax Appeal Commission",
+   "branch": "Procurement and Finance Directorate",
+   "area": "other",
+   "cat": "uniform",
+   "kind": "quote",
+   "deadline": "2027-01-04T08:30:00Z",
+   "opening": null,
+   "invited": "2026-12-31T05:30:00Z",
+   "town": "Addis Ababa",
+   "street": "Piassa",
+   "room": "Arada Court in front of Soramba Hotel",
+   "phone": "+251920908229",
+   "email": "wondimenehtse@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/ea1650f5-c50f-47c4-bfde-b760731cf16b/open",
+   "firstSeen": "2026-12-31T12:32:16Z",
+   "movedFrom": "2027-01-01T14:00:25Z",
+   "fee": null,
+   "security": 0.0,
+   "forms": [],
+   "docs": [
+    "Valid Trade License",
+    "Vat Registration Certificate",
+    "Business Organization Registration Certificate",
+    "Other Documents"
+   ],
+   "terms": "The commission has right to cancel the shopping purchase fully or partially.",
+   "clarify": "2027-01-04T08:30:00Z",
+   "sample": false,
+   "key": false,
+   "detailAt": "2027-01-01T12:33:11Z"
+  },
+  {
    "id": "c1680e46-7cd8-41bb-87ad-0903d514a5b8",
    "ref": "LK-NCB-G-0033-2019-PUR",
    "lot": "1",
@@ -844,6 +857,8 @@
    "phone": "+251116390052",
    "email": "yohannsedagim@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/284d6ffd-27ce-44b3-ac64-7f41c41eafd2/open",
+   "firstSeen": "2027-01-01T10:26:37Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -857,8 +872,7 @@
    "clarify": "2027-01-01T08:02:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-01T10:26:37Z",
-   "firstSeen": "2027-01-01T10:26:37Z"
+   "detailAt": "2027-01-01T10:26:37Z"
   },
   {
    "id": "6ab78a65-1e64-4620-a7bf-c620282f0fb2",
@@ -893,7 +907,7 @@
    "clarify": "2026-12-30T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-31T22:27:15Z"
+   "detailAt": "2027-01-01T12:33:11Z"
   },
   {
    "id": "e01da1e0-c0ab-468d-8ed6-624d6ba8acc6",
@@ -963,7 +977,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-31T22:27:15Z"
+   "detailAt": "2027-01-01T12:33:11Z"
   },
   {
    "id": "56e37f74-12c1-4ad1-a8bd-412fd9eeb1af",
@@ -1033,7 +1047,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-31T22:27:15Z"
+   "detailAt": "2027-01-01T12:33:11Z"
   },
   {
    "id": "af636425-ce45-4631-8f47-0be8bba92a7a",
@@ -1103,7 +1117,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-31T22:27:15Z"
+   "detailAt": "2027-01-01T12:33:11Z"
   },
   {
    "id": "7037cfdf-3fb9-445a-96b7-3bed9e630c20",
@@ -1172,7 +1186,7 @@
    "clarify": "2027-01-01T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-31T22:27:15Z"
+   "detailAt": "2027-01-01T12:33:11Z"
   },
   {
    "id": "adbc3e02-27aa-409b-9950-478edfe82cd7",
@@ -1206,7 +1220,7 @@
    "clarify": "2027-01-02T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-31T22:27:15Z"
+   "detailAt": "2027-01-01T12:33:11Z"
   },
   {
    "id": "53251d5d-0667-4846-aff6-7705de1f4ba8",
@@ -1313,7 +1327,7 @@
    "clarify": "2027-01-02T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-31T22:27:15Z"
+   "detailAt": "2027-01-01T12:33:11Z"
   },
   {
    "id": "d8462ed5-60d3-45a0-ab93-a8cb12e7416d",
@@ -1421,7 +1435,7 @@
    "clarify": "2027-01-04T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-31T22:27:15Z"
+   "detailAt": "2027-01-01T12:33:11Z"
   },
   {
    "id": "6ea8a31a-efd2-4b86-9763-b583f6ab7c9a",
@@ -1457,7 +1471,7 @@
    "clarify": "2027-01-04T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-31T22:27:15Z"
+   "detailAt": "2027-01-01T12:33:11Z"
   },
   {
    "id": "d3a5d5f6-96cd-4bc7-ade7-d1a837d28932",
@@ -1669,7 +1683,7 @@
    "clarify": "2027-01-04T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-31T22:27:15Z"
+   "detailAt": "2027-01-01T12:33:11Z"
   },
   {
    "id": "b04c2a4a-00f8-4d17-b7c1-fdc21a8ab855",
@@ -1740,7 +1754,7 @@
    "clarify": "2027-01-04T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-31T22:27:15Z"
+   "detailAt": "2027-01-01T12:33:11Z"
   },
   {
    "id": "f9e1945b-fae7-4dee-8fcc-65c1134d37d4",
@@ -1810,7 +1824,7 @@
    "clarify": "2027-01-03T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2026-12-31T22:27:15Z"
+   "detailAt": "2027-01-01T12:33:11Z"
   },
   {
    "id": "8e7c27f7-b18c-4cee-a424-f71af01c3fd5",
@@ -1886,6 +1900,40 @@
    "detailAt": "2027-01-01T08:30:24Z"
   },
   {
+   "id": "d443fdd3-54f7-4e03-8deb-54e908cf0412",
+   "ref": "OPPPDA-NCB-G-0014-2019-BID-Open",
+   "lot": "1",
+   "title": "Procurement of Uniforms",
+   "desc": "Procurement of uniform for regional public bodies 2019",
+   "entity": "Oromia Public Procurement and Property Disposal Agency",
+   "branch": "",
+   "area": "other",
+   "cat": "uniform",
+   "kind": "tender",
+   "deadline": "2027-01-12T11:00:00Z",
+   "opening": "2027-01-12T12:00:00Z",
+   "invited": "2026-12-31T21:00:00Z",
+   "town": "Addis Abeba /Finfinnee",
+   "street": "Lideta Sub City Behind of Balcha Hospital on Caffee Aannanii Building",
+   "room": "4th Floor Procurement Department. Room number: 24",
+   "phone": "+251115577027",
+   "email": "info@opppds.et",
+   "url": "https://production.egp.gov.et/egp/bids/all/tendering/d443fdd3-54f7-4e03-8deb-54e908cf0412/open",
+   "fee": 0.0,
+   "security": 200000.0,
+   "forms": [
+    "Bank Guarantee",
+    "CPO"
+   ],
+   "docs": [],
+   "terms": "The OPPPDS reserves the right to reject any bid and to annul the bidding process and reject all bids at any time prior to contract award, without thereby incurring any liability to bidders",
+   "clarify": "2027-01-05T14:00:00Z",
+   "sample": false,
+   "key": false,
+   "detailAt": "2027-01-01T12:33:11Z",
+   "firstSeen": "2027-01-01T12:33:11Z"
+  },
+  {
    "id": "80a7aa18-7eef-4fa7-b8c6-539798ee4331",
    "ref": "LSC-NCB-W-0056-2019-BID-Open",
    "lot": "1",
@@ -1955,10 +2003,34 @@
    "clarify": "2026-02-26T03:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2026-12-31T22:27:15Z"
+   "detailAt": "2027-01-01T12:33:11Z"
   }
  ],
  "closed": [
+  {
+   "id": "20beec14-8732-4ca0-81b8-2118982b92bb",
+   "ref": "ACSH-NCB-G-0204-2019-PUR",
+   "lot": "1",
+   "title": "Purchase of diiferent types of Uniform (Mr)",
+   "desc": "Purchase of diiferent types of Uniform (Mr)",
+   "entity": "Alert Comprhensive Specialized Hospital",
+   "branch": "Purchasing Executive",
+   "area": "other",
+   "cat": "uniform",
+   "kind": "quote",
+   "deadline": "2027-01-01T11:28:10Z",
+   "opening": null,
+   "invited": "2026-12-17T05:30:00Z",
+   "town": "A.A",
+   "street": "Zenebework square",
+   "room": "3rd",
+   "phone": "+251113471601",
+   "email": "mg@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/918f8584-56c9-4fdc-b51d-d6970d87efe7/open",
+   "firstSeen": "2026-12-31T12:32:16Z",
+   "movedFrom": null,
+   "withdrawn": false
+  },
   {
    "id": "c56d379a-43d3-405e-a9ae-12eaf4afeac6",
    "ref": "ENEC-NCB-G-0016-2019-PUR",
