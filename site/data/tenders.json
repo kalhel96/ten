@@ -1,7 +1,7 @@
 {
- "checkedAt": "2027-01-01T18:29:41Z",
+ "checkedAt": "2027-01-01T20:26:17Z",
  "starter": false,
- "totalOpen": 569,
+ "totalOpen": 568,
  "tenders": [
   {
    "id": "4497fee2-437a-451d-8496-62a399001583",
@@ -404,7 +404,7 @@
    "clarify": "2026-12-27T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-01T06:36:51Z"
+   "detailAt": "2027-01-01T20:26:17Z"
   },
   {
    "id": "f94e8028-fd56-4895-ba66-d810b487c352",
@@ -1823,7 +1823,7 @@
    "clarify": "2027-01-04T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-01T06:36:51Z"
+   "detailAt": "2027-01-01T20:26:17Z"
   },
   {
    "id": "71117f0d-e060-4526-a337-3b7568c07c07",
