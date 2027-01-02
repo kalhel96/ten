@@ -1,7 +1,7 @@
 {
- "checkedAt": "2027-01-02T12:29:56Z",
+ "checkedAt": "2027-01-02T14:27:10Z",
  "starter": false,
- "totalOpen": 636,
+ "totalOpen": 650,
  "tenders": [
   {
    "id": "4497fee2-437a-451d-8496-62a399001583",
@@ -38,7 +38,7 @@
    "clarify": "2027-01-01T12:20:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-02T00:40:37Z"
+   "detailAt": "2027-01-02T14:27:10Z"
   },
   {
    "id": "dcd6b4b3-5da3-445d-a790-6e17094bac8a",
@@ -291,7 +291,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-02T00:40:37Z"
+   "detailAt": "2027-01-02T14:27:10Z"
   },
   {
    "id": "f70a03a6-3183-4311-a1ac-4e733bff0f74",
@@ -363,7 +363,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-02T00:40:37Z"
+   "detailAt": "2027-01-02T14:27:10Z"
   },
   {
    "id": "4ece977c-f213-43b3-baa1-86cf73cd5690",
@@ -400,7 +400,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-02T00:40:37Z"
+   "detailAt": "2027-01-02T14:27:10Z"
   },
   {
    "id": "75c4e037-73ff-445f-a98d-bbb7a3282bd2",
@@ -506,7 +506,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-02T00:40:37Z"
+   "detailAt": "2027-01-02T14:27:10Z"
   },
   {
    "id": "334014cf-8790-47d0-aa50-89e369fac479",
@@ -542,7 +542,7 @@
    "clarify": "2026-12-22T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-02T00:40:37Z"
+   "detailAt": "2027-01-02T14:27:10Z"
   },
   {
    "id": "e80d954d-e3ab-419f-817a-b5d64da3428c",
@@ -792,7 +792,7 @@
    "clarify": "2027-01-04T08:30:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-02T00:40:37Z"
+   "detailAt": "2027-01-02T14:27:10Z"
   },
   {
    "id": "c1680e46-7cd8-41bb-87ad-0903d514a5b8",
@@ -829,7 +829,7 @@
    "clarify": "2027-01-01T08:02:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-02T00:40:37Z"
+   "detailAt": "2027-01-02T14:27:10Z"
   },
   {
    "id": "74b004d7-c835-423f-bdc7-9c4c6f9b27a6",
@@ -934,7 +934,7 @@
    "clarify": "2026-12-30T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-02T00:40:37Z"
+   "detailAt": "2027-01-02T14:27:10Z"
   },
   {
    "id": "e01da1e0-c0ab-468d-8ed6-624d6ba8acc6",
@@ -1004,7 +1004,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-02T00:40:37Z"
+   "detailAt": "2027-01-02T14:27:10Z"
   },
   {
    "id": "56e37f74-12c1-4ad1-a8bd-412fd9eeb1af",
@@ -1112,7 +1112,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-02T00:40:37Z"
+   "detailAt": "2027-01-02T14:27:10Z"
   },
   {
    "id": "af636425-ce45-4631-8f47-0be8bba92a7a",
@@ -1182,7 +1182,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-02T00:40:37Z"
+   "detailAt": "2027-01-02T14:27:10Z"
   },
   {
    "id": "7037cfdf-3fb9-445a-96b7-3bed9e630c20",
@@ -1251,7 +1251,7 @@
    "clarify": "2027-01-01T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-02T00:40:37Z"
+   "detailAt": "2027-01-02T14:27:10Z"
   },
   {
    "id": "adbc3e02-27aa-409b-9950-478edfe82cd7",
@@ -1285,7 +1285,7 @@
    "clarify": "2027-01-02T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-02T00:40:37Z"
+   "detailAt": "2027-01-02T14:27:10Z"
   },
   {
    "id": "53251d5d-0667-4846-aff6-7705de1f4ba8",
@@ -1392,7 +1392,7 @@
    "clarify": "2027-01-02T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-02T00:40:37Z"
+   "detailAt": "2027-01-02T14:27:10Z"
   },
   {
    "id": "d8462ed5-60d3-45a0-ab93-a8cb12e7416d",
@@ -1500,7 +1500,7 @@
    "clarify": "2027-01-04T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-02T00:40:37Z"
+   "detailAt": "2027-01-02T14:27:10Z"
   },
   {
    "id": "6ea8a31a-efd2-4b86-9763-b583f6ab7c9a",
@@ -1536,7 +1536,7 @@
    "clarify": "2027-01-04T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-02T00:40:37Z"
+   "detailAt": "2027-01-02T14:27:10Z"
   },
   {
    "id": "6325f524-f4f6-4595-95df-b33836a78168",
@@ -1782,7 +1782,7 @@
    "clarify": "2027-01-04T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-02T00:40:37Z"
+   "detailAt": "2027-01-02T14:27:10Z"
   },
   {
    "id": "b04c2a4a-00f8-4d17-b7c1-fdc21a8ab855",
@@ -1853,7 +1853,7 @@
    "clarify": "2027-01-04T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-02T00:40:37Z"
+   "detailAt": "2027-01-02T14:27:10Z"
   },
   {
    "id": "f9e1945b-fae7-4dee-8fcc-65c1134d37d4",
@@ -1909,6 +1909,8 @@
    "phone": "+251115575742",
    "email": "rahelwoldeyes12@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/tendering/5ecb1c4e-b90e-4659-befa-1764af3b0402/open",
+   "firstSeen": "2027-01-02T12:29:56Z",
+   "movedFrom": null,
    "fee": 200.0,
    "security": 2000000.0,
    "forms": [
@@ -1921,8 +1923,7 @@
    "clarify": "2027-01-06T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2027-01-02T12:29:56Z",
-   "firstSeen": "2027-01-02T12:29:56Z"
+   "detailAt": "2027-01-02T12:29:56Z"
   },
   {
    "id": "b337caab-e49d-4ec0-9923-e574d5bf55ea",
@@ -1958,7 +1959,7 @@
    "clarify": "2027-01-03T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-02T00:40:37Z"
+   "detailAt": "2027-01-02T14:27:10Z"
   },
   {
    "id": "8e7c27f7-b18c-4cee-a424-f71af01c3fd5",
@@ -2066,7 +2067,7 @@
    "clarify": "2027-01-05T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-02T00:40:37Z"
+   "detailAt": "2027-01-02T14:27:10Z"
   },
   {
    "id": "80a7aa18-7eef-4fa7-b8c6-539798ee4331",
@@ -2138,7 +2139,7 @@
    "clarify": "2026-02-26T03:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-02T00:40:37Z"
+   "detailAt": "2027-01-02T14:27:10Z"
   }
  ],
  "closed": [
