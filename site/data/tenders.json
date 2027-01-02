@@ -1,5 +1,5 @@
 {
- "checkedAt": "2027-01-02T16:26:53Z",
+ "checkedAt": "2027-01-02T18:28:06Z",
  "starter": false,
  "totalOpen": 658,
  "tenders": [
@@ -60,6 +60,8 @@
    "phone": "",
    "email": "yohann@GMAIL.CO",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/4b73301a-b4f5-4ecd-825c-066b5b61f5a5/open",
+   "firstSeen": "2027-01-02T16:26:53Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -72,8 +74,7 @@
    "clarify": "2026-12-31T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-02T16:26:53Z",
-   "firstSeen": "2027-01-02T16:26:53Z"
+   "detailAt": "2027-01-02T16:26:53Z"
   },
   {
    "id": "dcd6b4b3-5da3-445d-a790-6e17094bac8a",
@@ -222,7 +223,7 @@
    "clarify": "2027-01-04T00:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-02T04:28:02Z"
+   "detailAt": "2027-01-02T18:28:06Z"
   },
   {
    "id": "241df5e7-f72d-4c51-a23a-b69b0fa2e346",
@@ -1074,7 +1075,7 @@
    "clarify": "2026-12-26T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-02T04:28:02Z"
+   "detailAt": "2027-01-02T18:28:06Z"
   },
   {
    "id": "dfabb307-d2c4-4514-9fc8-d28839417500",
@@ -1462,7 +1463,7 @@
    "clarify": "2027-01-03T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-02T04:28:02Z"
+   "detailAt": "2027-01-02T18:28:06Z"
   },
   {
    "id": "05bdb755-4e44-41f5-aa9d-357886bfdc7f",
@@ -1499,7 +1500,7 @@
    "clarify": "2027-01-08T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-02T04:28:02Z"
+   "detailAt": "2027-01-02T18:28:06Z"
   },
   {
    "id": "abcd0351-eb62-428c-9f73-923f7d693bca",
@@ -1676,7 +1677,7 @@
    "clarify": "2027-01-08T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-02T04:28:02Z"
+   "detailAt": "2027-01-02T18:28:06Z"
   },
   {
    "id": "8213b9dc-fbe0-4cd2-8a45-f375e301c8a7",
@@ -1922,7 +1923,7 @@
    "clarify": "2027-01-03T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-02T04:28:02Z"
+   "detailAt": "2027-01-02T18:28:06Z"
   },
   {
    "id": "5ecb1c4e-b90e-4659-befa-1764af3b0402",
