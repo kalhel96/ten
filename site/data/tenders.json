@@ -1,5 +1,5 @@
 {
- "checkedAt": "2027-01-02T00:40:37Z",
+ "checkedAt": "2027-01-02T02:29:59Z",
  "starter": false,
  "totalOpen": 568,
  "tenders": [
@@ -75,7 +75,7 @@
    "clarify": "2026-12-30T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-01T14:27:01Z"
+   "detailAt": "2027-01-02T02:29:59Z"
   },
   {
    "id": "7c2a271c-74d3-4572-b805-a541068c297d",
@@ -112,7 +112,7 @@
    "clarify": "2026-12-30T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-01T14:27:01Z"
+   "detailAt": "2027-01-02T02:29:59Z"
   },
   {
    "id": "1ab7c2a7-695c-47cb-80e5-f9823f4ad1e5",
@@ -294,7 +294,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-01T14:27:01Z"
+   "detailAt": "2027-01-02T02:29:59Z"
   },
   {
    "id": "9deae8bf-cd4c-477b-acd6-c5212a9759e2",
@@ -439,7 +439,7 @@
    "clarify": "2026-12-27T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2027-01-01T14:27:01Z"
+   "detailAt": "2027-01-02T02:29:59Z"
   },
   {
    "id": "86d4063a-bc33-45f0-82c2-2196ea748aba",
@@ -545,7 +545,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2027-01-01T14:27:01Z"
+   "detailAt": "2027-01-02T02:29:59Z"
   },
   {
    "id": "4a2f0429-b5a5-466c-b528-ac13dd3e10a2",
@@ -581,7 +581,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-01T14:27:01Z"
+   "detailAt": "2027-01-02T02:29:59Z"
   },
   {
    "id": "d6aaac9c-b854-4af3-a755-e6a2ee9bc6aa",
@@ -615,7 +615,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2027-01-01T14:27:01Z"
+   "detailAt": "2027-01-02T02:29:59Z"
   },
   {
    "id": "085db592-819c-47f7-9b39-a78e471edf6d",
@@ -651,7 +651,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-01T14:27:01Z"
+   "detailAt": "2027-01-02T02:29:59Z"
   },
   {
    "id": "dfabb307-d2c4-4514-9fc8-d28839417500",
@@ -801,7 +801,7 @@
    "clarify": "2026-12-30T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-01T14:27:01Z"
+   "detailAt": "2027-01-02T02:29:59Z"
   },
   {
    "id": "6ab78a65-1e64-4620-a7bf-c620282f0fb2",
@@ -1011,7 +1011,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-01T14:27:01Z"
+   "detailAt": "2027-01-02T02:29:59Z"
   },
   {
    "id": "62505916-8ad3-4ef2-bba3-c31ea18c1172",
@@ -1081,7 +1081,7 @@
    "clarify": "2027-01-01T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2027-01-01T14:27:01Z"
+   "detailAt": "2027-01-02T02:29:59Z"
   },
   {
    "id": "2fd65fa4-8f7c-4834-9856-949160c19ce9",
@@ -1185,7 +1185,7 @@
    "clarify": "2027-01-01T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2027-01-01T14:27:01Z"
+   "detailAt": "2027-01-02T02:29:59Z"
   },
   {
    "id": "d49bfc6c-1223-4067-865b-fc4df1bf6c31",
@@ -1221,7 +1221,7 @@
    "clarify": "2027-01-03T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-01T14:27:01Z"
+   "detailAt": "2027-01-02T02:29:59Z"
   },
   {
    "id": "be094f66-2702-409c-bdd0-719565925fed",
@@ -1434,7 +1434,7 @@
    "clarify": "2027-01-02T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-01T14:27:01Z"
+   "detailAt": "2027-01-02T02:29:59Z"
   },
   {
    "id": "d3a5d5f6-96cd-4bc7-ade7-d1a837d28932",
@@ -1469,7 +1469,7 @@
    "clarify": "2027-01-04T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-01T14:27:01Z"
+   "detailAt": "2027-01-02T02:29:59Z"
   },
   {
    "id": "35e2d17f-18f2-4428-a929-d187635969af",
@@ -1540,7 +1540,7 @@
    "clarify": "2027-01-04T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-01T14:27:01Z"
+   "detailAt": "2027-01-02T02:29:59Z"
   },
   {
    "id": "1fbca092-6fcd-45d7-bfa6-6ab1eeeecb15",
@@ -1681,7 +1681,7 @@
    "clarify": "2027-01-04T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-01T14:27:01Z"
+   "detailAt": "2027-01-02T02:29:59Z"
   },
   {
    "id": "ce5e31c6-8f96-424e-9401-34c8f937ab58",
