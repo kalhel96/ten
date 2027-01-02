@@ -1,7 +1,7 @@
 {
- "checkedAt": "2027-01-02T04:28:02Z",
+ "checkedAt": "2027-01-02T06:33:58Z",
  "starter": false,
- "totalOpen": 568,
+ "totalOpen": 588,
  "tenders": [
   {
    "id": "4497fee2-437a-451d-8496-62a399001583",
@@ -548,6 +548,41 @@
    "detailAt": "2027-01-02T02:29:59Z"
   },
   {
+   "id": "352f000a-091e-4796-9af1-5e3d633c990d",
+   "ref": "ECC-NCB-G-0653-2019-PUR",
+   "lot": "1",
+   "title": "Procurement of Uniforms",
+   "desc": "Addis Ababa Airport Custom -Procurement of Uniform (ሌዘር ቦርሳ; የፀሐይና ንፋስ መከላከያ መነፅር & ሌዘር ጃኬት)",
+   "entity": "Ethiopian Customs Commission",
+   "branch": "Addis Ababa Airport Branch Capacity & Support Deputy Manager",
+   "area": "other",
+   "cat": "uniform",
+   "kind": "quote",
+   "deadline": "2027-01-04T07:20:00Z",
+   "opening": null,
+   "invited": "2027-01-01T12:15:00Z",
+   "town": "A.A",
+   "street": "Bole Cargo",
+   "room": "2nd floor",
+   "phone": "+251930862704",
+   "email": "aaarportad@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/aa97eb7d-c265-47f2-8eab-ff21314ec3fc/open",
+   "fee": null,
+   "security": 0.0,
+   "forms": [],
+   "docs": [
+    "Valid Trade License",
+    "Vat Registration Certificate",
+    "Business Organization Registration Certificate"
+   ],
+   "terms": "በተገለጸዉ specification መሰረት ዋጋ መሙላት ግደታ ነዉ\nአቅራቢዉ ወይም ተወዳዳሪዉ እቃዉን መስሪያ ቤት ድረስ ማድረስ አለበት\nእቃዉ ሲገባ በመስሪያ ቤት ባለሙያዎች እና በተጠቃሚዉ ክፍል ይረጋገጣል\nእቃዉ stock ለይ ሳይኖር ዋጋ መሙላት አይቻልም\nበተጠቀሰዉ ቀን እቃዉ መግባት አለበት",
+   "clarify": "2027-01-04T07:00:00Z",
+   "sample": false,
+   "key": false,
+   "detailAt": "2027-01-02T06:33:58Z",
+   "firstSeen": "2027-01-02T06:33:58Z"
+  },
+  {
    "id": "4a2f0429-b5a5-466c-b528-ac13dd3e10a2",
    "ref": "GMH-NCB-G-0011-2019-BID-Open",
    "lot": "1",
@@ -804,6 +839,37 @@
    "detailAt": "2027-01-02T02:29:59Z"
   },
   {
+   "id": "38791c8e-4208-4e88-9d85-a67f465e0896",
+   "ref": "ECC-NCB-G-0627-2019-PUR",
+   "lot": "1",
+   "title": "AAA- የተለያዩ የፅዳት እቃዎች (የተሽከርካሪ ማጽጃ ፎጣ፣ ፈሳሽ ሳሙና ባለ 5 ሊትር፣ የተሽከርካሪ ማጽጃ ቡርሽ እና አልኮል) ግዥ",
+   "desc": "AAA- የተለያዩ የፅዳት እቃዎች (የተሽከርካሪ ማጽጃ ፎጣ፣ ፈሳሽ ሳሙና ባለ 5 ሊትር፣ የተሽከርካሪ ማጽጃ ቡርሽ እና አልኮል) ግዥ",
+   "entity": "Ethiopian Customs Commission",
+   "branch": "Addis Ababa Airport Customs Branch Office",
+   "area": "other",
+   "cat": "home",
+   "kind": "quote",
+   "deadline": "2027-01-04T10:00:00Z",
+   "opening": null,
+   "invited": "2027-01-01T07:00:00Z",
+   "town": "Addis Ababa",
+   "street": "Bole Michael",
+   "room": "2nd floor, Cargo",
+   "phone": "+251913581848",
+   "email": "aaairportop@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/34f453d6-171e-46bd-b694-9217e0b3b4a2/open",
+   "fee": null,
+   "security": 0.0,
+   "forms": [],
+   "docs": [],
+   "terms": "አሸናፊው ድርጅት እቃውን ከማስገባቱ በፊት ሳምፕል ማሳየት ይኖርበታል፡፡\nአሸናፊው ድርጅት እቃውን መ/ቤቱ ድረስ በመምጣት ማስረከብ ይኖርበታል፡፡",
+   "clarify": "2027-01-01T12:00:00Z",
+   "sample": true,
+   "key": false,
+   "detailAt": "2027-01-02T06:33:58Z",
+   "firstSeen": "2027-01-02T06:33:58Z"
+  },
+  {
    "id": "6ab78a65-1e64-4620-a7bf-c620282f0fb2",
    "ref": "WSU-NCB-G-0030-2019-BID-Open",
    "lot": "1",
@@ -872,7 +938,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-01T18:29:41Z"
+   "detailAt": "2027-01-02T06:33:58Z"
   },
   {
    "id": "85dc3a5c-353e-4382-b06f-af960fee0717",
@@ -1574,7 +1640,7 @@
    "clarify": "2027-01-05T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-01T18:29:41Z"
+   "detailAt": "2027-01-02T06:33:58Z"
   },
   {
    "id": "82171cdb-b7fb-4066-ae40-330c32b91456",
@@ -1930,7 +1996,7 @@
    "clarify": "2027-01-09T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2027-01-01T18:29:41Z"
+   "detailAt": "2027-01-02T06:33:58Z"
   },
   {
    "id": "f635ebcc-915e-4a60-aef9-19fb491a6faa",
