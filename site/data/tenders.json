@@ -1,7 +1,7 @@
 {
- "checkedAt": "2027-01-02T14:27:10Z",
+ "checkedAt": "2027-01-02T16:26:53Z",
  "starter": false,
- "totalOpen": 650,
+ "totalOpen": 658,
  "tenders": [
   {
    "id": "4497fee2-437a-451d-8496-62a399001583",
@@ -41,6 +41,41 @@
    "detailAt": "2027-01-02T14:27:10Z"
   },
   {
+   "id": "04459b7d-b6fe-4ef7-9ec7-85c344ade317",
+   "ref": "MoPD-NCB-G-0061-2019-PUR",
+   "lot": "1",
+   "title": "Procurement of Furniture",
+   "desc": "purchasing black out window curtain",
+   "entity": "Ministry of Planning and Development",
+   "branch": "Ministry of Planning and Development",
+   "area": "other",
+   "cat": "home",
+   "kind": "quote",
+   "deadline": "2027-01-04T05:30:00Z",
+   "opening": null,
+   "invited": "2027-01-01T05:30:00Z",
+   "town": "AA",
+   "street": "6 KILO",
+   "room": "002",
+   "phone": "",
+   "email": "yohann@GMAIL.CO",
+   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/4b73301a-b4f5-4ecd-825c-066b5b61f5a5/open",
+   "fee": null,
+   "security": 0.0,
+   "forms": [],
+   "docs": [
+    "Valid Trade License",
+    "Vat Registration Certificate",
+    "Business Organization Registration Certificate"
+   ],
+   "terms": "based on photo sampled",
+   "clarify": "2026-12-31T21:00:00Z",
+   "sample": false,
+   "key": false,
+   "detailAt": "2027-01-02T16:26:53Z",
+   "firstSeen": "2027-01-02T16:26:53Z"
+  },
+  {
    "id": "dcd6b4b3-5da3-445d-a790-6e17094bac8a",
    "ref": "ASTU-NCB-G-0339-2019-PUR",
    "lot": "1",
@@ -75,7 +110,7 @@
    "clarify": "2026-12-30T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-02T02:29:59Z"
+   "detailAt": "2027-01-02T16:26:53Z"
   },
   {
    "id": "7c2a271c-74d3-4572-b805-a541068c297d",
@@ -112,7 +147,7 @@
    "clarify": "2026-12-30T21:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-02T02:29:59Z"
+   "detailAt": "2027-01-02T16:26:53Z"
   },
   {
    "id": "1ab7c2a7-695c-47cb-80e5-f9823f4ad1e5",
@@ -326,7 +361,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-02T02:29:59Z"
+   "detailAt": "2027-01-02T16:26:53Z"
   },
   {
    "id": "9deae8bf-cd4c-477b-acd6-c5212a9759e2",
@@ -471,7 +506,7 @@
    "clarify": "2026-12-27T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2027-01-02T02:29:59Z"
+   "detailAt": "2027-01-02T16:26:53Z"
   },
   {
    "id": "86d4063a-bc33-45f0-82c2-2196ea748aba",
@@ -577,7 +612,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": false,
    "key": true,
-   "detailAt": "2027-01-02T02:29:59Z"
+   "detailAt": "2027-01-02T16:26:53Z"
   },
   {
    "id": "352f000a-091e-4796-9af1-5e3d633c990d",
@@ -685,7 +720,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-02T02:29:59Z"
+   "detailAt": "2027-01-02T16:26:53Z"
   },
   {
    "id": "d6aaac9c-b854-4af3-a755-e6a2ee9bc6aa",
@@ -719,7 +754,7 @@
    "clarify": "2026-12-28T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2027-01-02T02:29:59Z"
+   "detailAt": "2027-01-02T16:26:53Z"
   },
   {
    "id": "085db592-819c-47f7-9b39-a78e471edf6d",
@@ -755,7 +790,7 @@
    "clarify": "2026-12-25T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-02T02:29:59Z"
+   "detailAt": "2027-01-02T16:26:53Z"
   },
   {
    "id": "feb3c407-c4e9-4f7d-9f1d-ea11ffe5b298",
@@ -867,7 +902,7 @@
    "clarify": "2026-12-30T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-02T02:29:59Z"
+   "detailAt": "2027-01-02T16:26:53Z"
   },
   {
    "id": "38791c8e-4208-4e88-9d85-a67f465e0896",
@@ -1147,7 +1182,7 @@
    "clarify": "2026-12-29T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-02T02:29:59Z"
+   "detailAt": "2027-01-02T16:26:53Z"
   },
   {
    "id": "62505916-8ad3-4ef2-bba3-c31ea18c1172",
@@ -1217,7 +1252,7 @@
    "clarify": "2027-01-01T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2027-01-02T02:29:59Z"
+   "detailAt": "2027-01-02T16:26:53Z"
   },
   {
    "id": "2fd65fa4-8f7c-4834-9856-949160c19ce9",
@@ -1321,7 +1356,7 @@
    "clarify": "2027-01-01T14:00:00Z",
    "sample": true,
    "key": true,
-   "detailAt": "2027-01-02T02:29:59Z"
+   "detailAt": "2027-01-02T16:26:53Z"
   },
   {
    "id": "d49bfc6c-1223-4067-865b-fc4df1bf6c31",
@@ -1357,7 +1392,7 @@
    "clarify": "2027-01-03T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-02T02:29:59Z"
+   "detailAt": "2027-01-02T16:26:53Z"
   },
   {
    "id": "be094f66-2702-409c-bdd0-719565925fed",
@@ -1570,7 +1605,7 @@
    "clarify": "2027-01-02T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-02T02:29:59Z"
+   "detailAt": "2027-01-02T16:26:53Z"
   },
   {
    "id": "d3a5d5f6-96cd-4bc7-ade7-d1a837d28932",
@@ -1605,7 +1640,7 @@
    "clarify": "2027-01-04T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-02T02:29:59Z"
+   "detailAt": "2027-01-02T16:26:53Z"
   },
   {
    "id": "35e2d17f-18f2-4428-a929-d187635969af",
@@ -1676,7 +1711,7 @@
    "clarify": "2027-01-04T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-02T02:29:59Z"
+   "detailAt": "2027-01-02T16:26:53Z"
   },
   {
    "id": "1fbca092-6fcd-45d7-bfa6-6ab1eeeecb15",
@@ -1817,7 +1852,7 @@
    "clarify": "2027-01-04T14:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-02T02:29:59Z"
+   "detailAt": "2027-01-02T16:26:53Z"
   },
   {
    "id": "ce5e31c6-8f96-424e-9401-34c8f937ab58",
