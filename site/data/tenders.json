@@ -1,7 +1,7 @@
 {
- "checkedAt": "2027-01-02T06:33:58Z",
+ "checkedAt": "2027-01-02T08:27:34Z",
  "starter": false,
- "totalOpen": 588,
+ "totalOpen": 607,
  "tenders": [
   {
    "id": "4497fee2-437a-451d-8496-62a399001583",
@@ -188,6 +188,37 @@
    "sample": false,
    "key": false,
    "detailAt": "2027-01-02T04:28:02Z"
+  },
+  {
+   "id": "241df5e7-f72d-4c51-a23a-b69b0fa2e346",
+   "ref": "ECC-NCB-G-0644-2019-PUR",
+   "lot": "1",
+   "title": "Procurement of Office Equipment",
+   "desc": "AAA Procurement of የመጋረጃ መስቀያ አክሰሰሪዎች (የቱቦ ዘንግ እና ቀለበት)",
+   "entity": "Ethiopian Customs Commission",
+   "branch": "Addis Ababa Airport Customs Branch Office",
+   "area": "other",
+   "cat": "home",
+   "kind": "quote",
+   "deadline": "2027-01-04T06:30:00Z",
+   "opening": null,
+   "invited": "2027-01-01T08:00:00Z",
+   "town": "Addis Ababa",
+   "street": "bole cargo",
+   "room": "2nd floor",
+   "phone": "+251991137433",
+   "email": "aaairportop@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/9c242272-0def-4d0e-a8d3-2b5ba2e48608/open",
+   "fee": null,
+   "security": 0.0,
+   "forms": [],
+   "docs": [],
+   "terms": "መ/ቤቱ ባዘጋጀው የመጋረጃ ጨርቅ መሰረት ታይቶ የረዘመ ካለ አስተካክሎ(መቆረጥ መስፈት) አክሰሰሪውን ገጥሞ የእጅ ዋጋም ጨምሮ\nለ 30 meter መጋረጃ የሚሆን የቱቦ ዘንግ እና ቀለበት\nተወዳዳሪ ድርጀቱ የሚሰራበትን ቦታ እና የተዘጋጀውን መረጃ በአካል መጥቶ ማየት አለበት\nአሸናፊ ድርጅት ዋጋ ስሞላ የእጅ (የሙያ) ጭምር መሆን አለበት",
+   "clarify": "2027-01-01T06:00:00Z",
+   "sample": false,
+   "key": false,
+   "detailAt": "2027-01-02T08:27:34Z",
+   "firstSeen": "2027-01-02T08:27:34Z"
   },
   {
    "id": "4c8ad58a-610d-41de-be80-248a60245abb",
@@ -404,7 +435,7 @@
    "clarify": "2026-12-27T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-01T20:26:17Z"
+   "detailAt": "2027-01-02T08:27:34Z"
   },
   {
    "id": "f94e8028-fd56-4895-ba66-d810b487c352",
@@ -567,6 +598,8 @@
    "phone": "+251930862704",
    "email": "aaarportad@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/aa97eb7d-c265-47f2-8eab-ff21314ec3fc/open",
+   "firstSeen": "2027-01-02T06:33:58Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -579,8 +612,7 @@
    "clarify": "2027-01-04T07:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-02T06:33:58Z",
-   "firstSeen": "2027-01-02T06:33:58Z"
+   "detailAt": "2027-01-02T06:33:58Z"
   },
   {
    "id": "4a2f0429-b5a5-466c-b528-ac13dd3e10a2",
@@ -687,44 +719,6 @@
    "sample": true,
    "key": false,
    "detailAt": "2027-01-02T02:29:59Z"
-  },
-  {
-   "id": "dfabb307-d2c4-4514-9fc8-d28839417500",
-   "ref": "HUU-NCB-G-1016-2019-PUR",
-   "lot": "1",
-   "title": "Procurement of Sport Materials",
-   "desc": "Original Slipper shoes & T-Shirt. //MC//",
-   "entity": "Hawassa University",
-   "branch": "Hawassa University",
-   "area": "south",
-   "cat": "shoes",
-   "kind": "quote",
-   "deadline": "2027-01-04T08:06:00Z",
-   "opening": null,
-   "invited": "2027-01-01T05:30:00Z",
-   "town": "Hawassa",
-   "street": "Addis to Moyale",
-   "room": "1st Floor, Block 133, Room No.03",
-   "phone": "+251462212647",
-   "email": "girmaali.w@gmail.com",
-   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/35cd4ae1-85d1-483e-a82f-b88bd1f54e9a/open",
-   "firstSeen": "2027-01-01T08:30:24Z",
-   "movedFrom": null,
-   "fee": null,
-   "security": 0.0,
-   "forms": [],
-   "docs": [
-    "Valid Trade License",
-    "Vat Registration Certificate",
-    "Valid Tax Clearance Certificate",
-    "Business Organization Registration Certificate",
-    "Other Documents"
-   ],
-   "terms": "Hawassa University reserves the right to accept or reject any or all bids\nSample of the Original Slipper shoes & T-Shirt Shall be to Hawassa University Main Campus still closing Date,\n Sample Selection will be done according to the given Specification & goes to financial evaluation!\nThe winner Supplier Shall Deliver the Goods at Hawassa University Main Campus Store.\n Payment is after Delivery, Technical evaluation & Financial Processing",
-   "clarify": "2027-01-01T08:00:00Z",
-   "sample": true,
-   "key": false,
-   "detailAt": "2027-01-01T22:26:35Z"
   },
   {
    "id": "feb3c407-c4e9-4f7d-9f1d-ea11ffe5b298",
@@ -858,6 +852,8 @@
    "phone": "+251913581848",
    "email": "aaairportop@gmail.com",
    "url": "https://production.egp.gov.et/egp/bids/all/purchasing/34f453d6-171e-46bd-b694-9217e0b3b4a2/open",
+   "firstSeen": "2027-01-02T06:33:58Z",
+   "movedFrom": null,
    "fee": null,
    "security": 0.0,
    "forms": [],
@@ -866,8 +862,7 @@
    "clarify": "2027-01-01T12:00:00Z",
    "sample": true,
    "key": false,
-   "detailAt": "2027-01-02T06:33:58Z",
-   "firstSeen": "2027-01-02T06:33:58Z"
+   "detailAt": "2027-01-02T06:33:58Z"
   },
   {
    "id": "6ab78a65-1e64-4620-a7bf-c620282f0fb2",
@@ -1008,6 +1003,44 @@
    "sample": true,
    "key": false,
    "detailAt": "2027-01-02T04:28:02Z"
+  },
+  {
+   "id": "dfabb307-d2c4-4514-9fc8-d28839417500",
+   "ref": "HUU-NCB-G-1016-2019-PUR",
+   "lot": "1",
+   "title": "Procurement of Sport Materials",
+   "desc": "Original Slipper shoes & T-Shirt. //MC//",
+   "entity": "Hawassa University",
+   "branch": "Hawassa University",
+   "area": "south",
+   "cat": "shoes",
+   "kind": "quote",
+   "deadline": "2027-01-04T17:00:00Z",
+   "opening": null,
+   "invited": "2027-01-01T05:30:00Z",
+   "town": "Hawassa",
+   "street": "Addis to Moyale",
+   "room": "1st Floor, Block 133, Room No.03",
+   "phone": "+251462212647",
+   "email": "girmaali.w@gmail.com",
+   "url": "https://production.egp.gov.et/egp/bids/all/purchasing/35cd4ae1-85d1-483e-a82f-b88bd1f54e9a/open",
+   "firstSeen": "2027-01-01T08:30:24Z",
+   "movedFrom": "2027-01-04T08:06:00Z",
+   "fee": null,
+   "security": 0.0,
+   "forms": [],
+   "docs": [
+    "Valid Trade License",
+    "Vat Registration Certificate",
+    "Valid Tax Clearance Certificate",
+    "Business Organization Registration Certificate",
+    "Other Documents"
+   ],
+   "terms": "Hawassa University reserves the right to accept or reject any or all bids\nSample of the Original Slipper shoes & T-Shirt Shall be to Hawassa University Main Campus still closing Date,\n Sample Selection will be done according to the given Specification & goes to financial evaluation!\nThe winner Supplier Shall Deliver the Goods at Hawassa University Main Campus Store.\n Payment is after Delivery, Technical evaluation & Financial Processing",
+   "clarify": "2027-01-01T08:00:00Z",
+   "sample": true,
+   "key": false,
+   "detailAt": "2027-01-02T08:27:34Z"
   },
   {
    "id": "7d87b987-b298-4c12-833c-e2612b5c5929",
@@ -1889,7 +1922,7 @@
    "clarify": "2027-01-04T14:00:00Z",
    "sample": false,
    "key": false,
-   "detailAt": "2027-01-01T20:26:17Z"
+   "detailAt": "2027-01-02T08:27:34Z"
   },
   {
    "id": "71117f0d-e060-4526-a337-3b7568c07c07",
